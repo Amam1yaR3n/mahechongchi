@@ -1,0 +1,144 @@
+{
+  "262325": {
+    "author": "coltures",
+    "downloads": 4630,
+    "file": "motorcar/source/fs_262325_Squeaky-Car-Door.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/coltures/sounds/262325/",
+    "preview": "https://cdn.freesound.org/previews/262/262325_3387559-hq.mp3",
+    "sha256": "6cd0317093dd236ac76d8ed1e989b69f287490cdf8e4ad28ab7a70cff7b73131",
+    "stats": "↓4630 ★4.8(66)",
+    "title": "Squeaky Car Door",
+    "used": true
+  },
+  "406197": {
+    "LUFS_I": -16.7,
+    "audio": {
+      "channels": 1,
+      "duration": "3.000000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "kyles",
+    "dBTP": -1.9,
+    "desc": "door metal big heavy close kinda slam thud echo offmic.wav",
+    "downloads": 6084,
+    "dur": "3.0s",
+    "file": "turbine/source/fs_406197_door-metal-big-heavy-close-kinda-slam-th.mp3",
+    "key": "fs:406197",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kyles/sounds/406197/",
+    "preview": "https://cdn.freesound.org/previews/406/406197_612689-hq.mp3",
+    "sha256": "7d47db3055687043178bbfa73f930ff99eb5a04ea70c2d29feacda520ebcbad4",
+    "stats": "↓6084 ★4.7(62)",
+    "title": "door metal big heavy close kinda slam thud echo offmic.wav",
+    "url": "https://cdn.freesound.org/previews/406/406197_612689-hq.mp3",
+    "used": true
+  },
+  "420392": {
+    "author": "Magdaadga",
+    "downloads": 954,
+    "file": "ice-floe/source/fs_420392_Sliding-on-a-frozen-asphalt-road-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Magdaadga/sounds/420392/",
+    "preview": "https://cdn.freesound.org/previews/420/420392_8376753-hq.mp3",
+    "sha256": "fa37421e1c086b9777f9295f2c230090f11ac2d196dd6609a0613200c7a59958",
+    "stats": "↓954 ★4.8(25)",
+    "title": "Sliding on a frozen asphalt road.wav",
+    "used": true
+  },
+  "511766": {
+    "author": "jerry.berumen",
+    "downloads": 1499,
+    "file": "motorcar/source/fs_511766_old_car_start_stop-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/jerry.berumen/sounds/511766/",
+    "preview": "https://cdn.freesound.org/previews/511/511766_6753194-hq.mp3",
+    "sha256": "48d3ada942de8d157d37a5aedc6a0102a8ff7726afd389c2eca063f67a361f8d",
+    "stats": "↓1499 ★4.6(15)",
+    "title": "old_car_start_stop.wav",
+    "used": true
+  },
+  "562198": {
+    "LUFS_I": -15.6,
+    "audio": {
+      "channels": 2,
+      "duration": "1.704000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "gristi",
+    "dBTP": 2.9,
+    "desc": "A hard, metallic crash, like a metal object being smashed to pieces on impact.",
+    "downloads": 2218,
+    "dur": "1.7s",
+    "file": "turbine/source/fs_562198_snd_metal_smash-wav.mp3",
+    "key": "fs:562198",
+    "license": "CC0",
+    "page": "https://freesound.org/people/gristi/sounds/562198/",
+    "preview": "https://cdn.freesound.org/previews/562/562198_12618935-hq.mp3",
+    "sha256": "db93667da02cd09e0ac569ffbc8a4e6521193ff657ad10985a90897ff5422dac",
+    "stats": "↓2218 ★4.9(32)",
+    "title": "snd_metal_smash.wav",
+    "url": "https://cdn.freesound.org/previews/562/562198_12618935-hq.mp3",
+    "used": true
+  },
+  "587443": {
+    "LUFS_I": -13.3,
+    "audio": {
+      "channels": 2,
+      "duration": "17.737143",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "SamsterBirdies",
+    "dBTP": 2.8,
+    "desc": "",
+    "downloads": 7791,
+    "dur": "17.7s",
+    "file": "turbine/source/fs_587443_Scrap-metal-dropping-crashing.mp3",
+    "key": "fs:587443",
+    "license": "CC0",
+    "page": "https://freesound.org/people/SamsterBirdies/sounds/587443/",
+    "preview": "https://cdn.freesound.org/previews/587/587443_5487341-hq.mp3",
+    "sha256": "81f7685390fe1e17d1a9f59fbc6420fc40c27b2f2516c1ed2576990a649c9d19",
+    "stats": "↓7791 ★4.7(141)",
+    "title": "Scrap metal dropping / crashing",
+    "url": "https://cdn.freesound.org/previews/587/587443_5487341-hq.mp3",
+    "used": true
+  },
+  "76804": {
+    "author": "audible-edge",
+    "desc": "The sound of a car approaching then performing a handbrake/e-brake turn. The car is an ear",
+    "downloads": 42939,
+    "dur": "10.4s",
+    "file": "contacts/source/fs_76804_AE0090-Volvo-740-GLE-handbrake-turn-01-f.mp3",
+    "key": "fs:76804",
+    "license": "CC0",
+    "page": "https://freesound.org/people/audible-edge/sounds/76804/",
+    "preview": "https://cdn.freesound.org/previews/76/76804_995351-hq.mp3",
+    "sha256": "758be778ef9f538ab08f3026cdf69c2e032efcd4d3f57b8606d81b573daebeea",
+    "stats": "↓42939 ★4.3(369)",
+    "title": "AE0090 Volvo 740 GLE handbrake turn 01.flac",
+    "url": "https://cdn.freesound.org/previews/76/76804_995351-hq.mp3",
+    "used": true
+  },
+  "870601": {
+    "author": "CHallSmith",
+    "downloads": 56,
+    "file": "ships/source/fs_870601_Flag-Rustle-1-Foley-Close-Active.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/CHallSmith/sounds/870601/",
+    "preview": "https://cdn.freesound.org/previews/870/870601_18412227-hq.mp3",
+    "sha256": "d741c81e4014e20cdac07a3568f0e5ff6bc556f930393929c9c352174cbbb1fd",
+    "stats": "↓56 ★-",
+    "title": "Flag Rustle 1, Foley, Close, Active",
+    "used": true
+  }
+}

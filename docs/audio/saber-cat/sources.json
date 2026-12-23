@@ -1,0 +1,64 @@
+{
+  "439280": {
+    "title": "Angry tiger.wav",
+    "author": "schots",
+    "license": "CC0",
+    "downloads": 8830,
+    "stats": "↓8830 ★4.4(112)",
+    "preview": "https://cdn.freesound.org/previews/439/439280_954919-hq.mp3",
+    "page": "https://freesound.org/people/schots/sounds/439280/",
+    "file": "saber-cat/source/fs_439280_Angry-tiger-wav.mp3",
+    "sha256": "b09c5db77b4fb00bd66b7cce12e2c8cd6b045a18f150cb53b49f85de9732970b"
+  },
+  "263115": {
+    "title": "Tiger Roar",
+    "author": "lauramellis",
+    "license": "CC0",
+    "downloads": 3885,
+    "stats": "↓3885 ★3.7(48)",
+    "preview": "https://cdn.freesound.org/previews/263/263115_672090-hq.mp3",
+    "page": "https://freesound.org/people/lauramellis/sounds/263115/",
+    "file": "saber-cat/source/fs_263115_Tiger-Roar.mp3",
+    "sha256": "38a0c9603e5dd819f8140dd637d0521d52609c2304654a28dedd481fd36f974a"
+  },
+  "167080": {
+    "title": "JM_IMPACT_01c - Snow on cement.wav",
+    "author": "Julien_Matthey",
+    "downloads": 3862,
+    "license": "CC0",
+    "page": "https://freesound.org/people/Julien_Matthey/sounds/167080/",
+    "preview": "https://cdn.freesound.org/previews/167/167080_1535323-hq.mp3",
+    "file": "wildlife/source/fs_167080_JM_IMPACT_01c-Snow-on-cement-wav.mp3",
+    "sha256": "02629d97260b854a55ab2554e904b44a9bd947381f1bdec585fc2aa0aaaa2a6d"
+  },
+  "543385": {
+    "title": "FOOT_STEPS_SNOW_HEAVY.wav",
+    "author": "alexo400",
+    "downloads": 3545,
+    "license": "CC0",
+    "page": "https://freesound.org/people/alexo400/sounds/543385/",
+    "preview": "https://cdn.freesound.org/previews/543/543385_9067890-hq.mp3",
+    "file": "wildlife/source/fs_543385_FOOT_STEPS_SNOW_HEAVY-wav.mp3",
+    "sha256": "b70c714b71c7a3954b96db7634f5b295738700892ec036d5e43a5af3b789fe18"
+  },
+  "504626": {
+    "title": "BODY FALL - V HVY - DIRT",
+    "author": "leonelmail",
+    "downloads": 16964,
+    "license": "CC0",
+    "page": "https://freesound.org/people/leonelmail/sounds/504626/",
+    "preview": "https://cdn.freesound.org/previews/504/504626_4437257-hq.mp3",
+    "file": "wildlife/source/fs_504626_BODY-FALL-V-HVY-DIRT.mp3",
+    "sha256": "336a44d95279173764073a9b2d4d7e12f4167cfb0c1ad5c58e316895e129c6bb"
+  },
+  "215162": {
+    "title": "thud.wav",
+    "author": "OtisJames",
+    "downloads": 34867,
+    "license": "CC0",
+    "page": "https://freesound.org/people/OtisJames/sounds/215162/",
+    "preview": "https://cdn.freesound.org/previews/215/215162_4027196-hq.mp3",
+    "file": "giants/source/fs_215162_thud-wav.mp3",
+    "sha256": "75bdc3c309fd2403a6f3091d79b9a8bb5ed49762a957e7f6704999be8020d31f"
+  }
+}

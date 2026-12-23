@@ -1,0 +1,224 @@
+{
+  "109360": {
+    "author": "SoundCollectah",
+    "downloads": 9273,
+    "file": "rock/raw/fs_109360_stone-falls-and-breaks-low-pitch-aiff.mp3",
+    "format": "48000,2,4.632000",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -29.6,
+      -0.0
+    ],
+    "page": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "sha256": "e4527bd8cec2045f4d84fad1cb59c34c295ad748d62c538256ccf134799056aa",
+    "source": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "stats": "↓9273 ★4.5(76)",
+    "used": true
+  },
+  "264206": {
+    "author": "kessir",
+    "downloads": 445,
+    "file": "paifang/source/fs_264206_Metal-belt-buckle-draping-on-stone-floor.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kessir/sounds/264206/",
+    "preview": "https://cdn.freesound.org/previews/264/264206_4521595-hq.mp3",
+    "sha256": "e49b91c7e7306d320ed157911d1d0f74bb4977d0bf0b2994277ef643da850064",
+    "stats": "↓445 ★3.3(3)",
+    "title": "Metal belt buckle draping on stone floor and clanging",
+    "used": true
+  },
+  "369981": {
+    "author": "northern87",
+    "downloads": 1961,
+    "file": "paifang/source/fs_369981_Stone-dropping-to-ground_northern87.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/northern87/sounds/369981/",
+    "preview": "https://cdn.freesound.org/previews/369/369981_1196518-hq.mp3",
+    "sha256": "9b14695665c8e2098086e3aa918a3a082aa7856e32deb4405e0d85da7339d763",
+    "stats": "↓1961 ★4.9(15)",
+    "title": "Stone dropping to ground_northern87",
+    "used": true
+  },
+  "383720": {
+    "LUFS_I": -11.0,
+    "audio": {
+      "channels": 2,
+      "duration": "13.505306",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "deleted_user_7146007",
+    "dBTP": 1.1,
+    "desc": "Breaking Ceramic Tile",
+    "downloads": 1908,
+    "dur": "13.5s",
+    "file": "ancient/source/fs_383720_Breaking-Ceramic-Tile.mp3",
+    "key": "fs:383720",
+    "license": "CC0",
+    "page": "https://freesound.org/people/deleted_user_7146007/sounds/383720/",
+    "preview": "https://cdn.freesound.org/previews/383/383720_7146007-hq.mp3",
+    "sha256": "d7266f7de63e7bf75d4356569121c465ee4196db150378a4c9ae812d8ee33ee5",
+    "stats": "↓1908 ★4.7(21)",
+    "title": "Breaking Ceramic Tile",
+    "url": "https://cdn.freesound.org/previews/383/383720_7146007-hq.mp3",
+    "used": true
+  },
+  "467014": {
+    "LUFS_I": -24.2,
+    "audio": {
+      "channels": 2,
+      "duration": "105.064490",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "audioninja001",
+    "dBTP": -5.0,
+    "desc": "Recorded with zoom h5 and sennheizer mk600",
+    "downloads": 2069,
+    "dur": "105.0s",
+    "file": "ancient/source/fs_467014_Wood-break-stress-wav.mp3",
+    "key": "fs:467014",
+    "license": "CC0",
+    "page": "https://freesound.org/people/audioninja001/sounds/467014/",
+    "preview": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "sha256": "1de4e744718b578041b6278166bf11a8fa56a340f860627ea6633a8130b88012",
+    "stats": "↓2069 ★4.9(39)",
+    "title": "Wood-break-stress.wav",
+    "url": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "used": true
+  },
+  "502511": {
+    "LUFS_I": -33.5,
+    "audio": {
+      "channels": 2,
+      "duration": "1.227755",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Rudmer_Rotteveel",
+    "dBTP": -11.0,
+    "desc": "",
+    "downloads": 3484,
+    "dur": "1.2s",
+    "file": "ancient/source/fs_502511_Wood-Creak-Single-V3.mp3",
+    "key": "fs:502511",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/",
+    "preview": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "sha256": "88dfbeb46402c1de10b9425cd1794b6ae916deb96610434e29b6be6e80d572f0",
+    "stats": "↓3484 ★4.9(58)",
+    "title": "Wood Creak Single V3",
+    "url": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "used": true
+  },
+  "589866": {
+    "LUFS_I": -27.2,
+    "audio": {
+      "channels": 1,
+      "duration": "17.472000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "TheLittleCrow",
+    "dBTP": -0.4,
+    "desc": "Wooden planks getting tossed around my backyard. Recorded on an NTG-3.",
+    "downloads": 956,
+    "dur": "17.4s",
+    "file": "ancient/source/fs_589866_Wooden-Planks-Dropping-on-Concrete-Break.mp3",
+    "key": "fs:589866",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+    "preview": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "sha256": "deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e",
+    "stats": "↓956 ★4.9(25)",
+    "title": "Wooden Planks Dropping on Concrete, Breaking Wood",
+    "url": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "used": true
+  },
+  "675967": {
+    "LUFS_I": -24.3,
+    "audio": {
+      "channels": 1,
+      "duration": "49.080000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "craigsmith",
+    "dBTP": -9.6,
+    "desc": "Falling wooden beam; big interior crash; house collapses; long",
+    "downloads": 425,
+    "dur": "49.0s",
+    "file": "ancient/source/fs_675967_S10-19-Falling-wooden-beam-big-interior-.mp3",
+    "key": "fs:675967",
+    "license": "CC0",
+    "page": "https://freesound.org/people/craigsmith/sounds/675967/",
+    "preview": "https://cdn.freesound.org/previews/675/675967_2524442-hq.mp3",
+    "sha256": "5e538bb93372e406ff59bb55a264c36d3aed218f06ab443f42deb5934b41e422",
+    "stats": "↓425 ★4.3(15)",
+    "title": "S10-19 Falling wooden beam; big interior crash; house collapses; long.wav",
+    "url": "https://cdn.freesound.org/previews/675/675967_2524442-hq.mp3",
+    "used": true
+  },
+  "676730": {
+    "LUFS_I": -22.1,
+    "audio": {
+      "channels": 2,
+      "duration": "44.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "obbus",
+    "dBTP": -0.1,
+    "desc": "Hammers and mallets on wood beams, planks and timbers",
+    "downloads": 265,
+    "dur": "44.0s",
+    "file": "ancient/source/fs_676730_Wooden-Impacts-aiff.mp3",
+    "key": "fs:676730",
+    "license": "CC0",
+    "page": "https://freesound.org/people/obbus/sounds/676730/",
+    "preview": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "sha256": "349a4c40077bdf33affed5c3052c46312794f18dc24ee45a5bab8849eff6b8e9",
+    "stats": "↓265 ★4.6(8)",
+    "title": "Wooden Impacts.aiff",
+    "url": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "used": true
+  },
+  "734610": {
+    "LUFS_I": -23.1,
+    "audio": {
+      "channels": 1,
+      "duration": "14.262857",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Vrymaa",
+    "dBTP": 0.3,
+    "desc": "",
+    "downloads": 193,
+    "dur": "14.2s",
+    "file": "ancient/source/fs_734610_Debris-Jar-clay-tiles.mp3",
+    "key": "fs:734610",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Vrymaa/sounds/734610/",
+    "preview": "https://cdn.freesound.org/previews/734/734610_13973196-hq.mp3",
+    "sha256": "c47f91c39425ef904273504a57c8676680a21248497aae5c86edaa8b9af1c1db",
+    "stats": "↓193 ★5.0(7)",
+    "title": "Debris - Jar & clay tiles",
+    "url": "https://cdn.freesound.org/previews/734/734610_13973196-hq.mp3",
+    "used": true
+  }
+}

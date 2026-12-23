@@ -1,0 +1,58 @@
+[
+  {
+    "key": "orbit",
+    "time": 0.10133333333333333,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "bank",
+    "time": 4.133333333333334,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "fusion",
+    "time": 4.634666666666667,
+    "level": 0.91,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "ring",
+    "time": 5.9013333333333335,
+    "level": 0.99,
+    "loop": false,
+    "pan": -0.56
+  },
+  {
+    "key": "eclipse",
+    "time": 14.434666666666667,
+    "level": 0.7171649894791912,
+    "loop": false,
+    "pan": 0.620250117851742
+  },
+  {
+    "key": "plasma",
+    "time": 16.234666666666666,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "plasma",
+    "time": 17.8,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "plasma",
+    "time": 20.434666666666665,
+    "level": 0,
+    "loop": false,
+    "pan": 0
+  }
+]

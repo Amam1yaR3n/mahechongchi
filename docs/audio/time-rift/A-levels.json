@@ -1,0 +1,96 @@
+{
+  "game PCM (3 s window)": {
+    "stereo": {
+      "LUFS-I": -19.3,
+      "dBTP": -5.8
+    },
+    "mono": {
+      "LUFS-I": -25.2,
+      "dBTP": -10.1
+    },
+    "format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "3.000000"
+    }
+  },
+  "A-vortex-tuned.wav": {
+    "stereo": {
+      "LUFS-I": -22.0,
+      "dBTP": -8.5
+    },
+    "mono": {
+      "LUFS-I": -27.9,
+      "dBTP": -12.8
+    },
+    "format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "3.000000"
+    }
+  },
+  "A-game.wav": {
+    "stereo": {
+      "LUFS-I": -19.6,
+      "dBTP": -5.9
+    },
+    "mono": {
+      "LUFS-I": -23.6,
+      "dBTP": -8.1
+    },
+    "format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "9.000000"
+    }
+  },
+  "A-game.mp4": {
+    "stereo": {
+      "LUFS-I": -19.7,
+      "dBTP": -6.2
+    },
+    "mono": {
+      "LUFS-I": -23.7,
+      "dBTP": -8.2
+    },
+    "format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 0,
+      "duration": "9.000000"
+    }
+  },
+  "crossings": {
+    "35": {
+      "LUFS-I": -19.8,
+      "dBTP": -6.0
+    },
+    "60": {
+      "LUFS-I": -20.0,
+      "dBTP": -6.2
+    },
+    "85": {
+      "LUFS-I": -20.2,
+      "dBTP": -5.9
+    },
+    "110": {
+      "LUFS-I": -19.9,
+      "dBTP": -5.9
+    },
+    "135": {
+      "LUFS-I": -18.2,
+      "dBTP": -6.1
+    },
+    "160": {
+      "LUFS-I": -19.1,
+      "dBTP": -6.1
+    },
+    "185": {
+      "LUFS-I": -18.7,
+      "dBTP": -5.9
+    }
+  }
+}

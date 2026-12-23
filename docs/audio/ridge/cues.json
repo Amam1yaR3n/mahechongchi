@@ -1,0 +1,196 @@
+[
+  {
+    "label": "A",
+    "id": 530589,
+    "title": "Footsteps_Boots_Gritty_Ground_(Gravel).wav",
+    "author": "Nox_Sound",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/530589/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/530/530589_9250976-hq.mp3",
+    "downloads": 5541,
+    "startSeconds": [
+      6.335,
+      7.344,
+      8.376,
+      9.395,
+      10.367
+    ],
+    "durationSeconds": 0.212,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "file": "preview/A.wav",
+      "gainDb": 0.3,
+      "lufs": -29.0,
+      "truePeakDbtp": -5.3
+    }
+  },
+  {
+    "label": "B",
+    "id": 456038,
+    "title": "Footsteps of a runner on gravel",
+    "author": "florianreichelt",
+    "page": "https://freesound.org/people/florianreichelt/sounds/456038/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/456/456038_6253486-hq.mp3",
+    "downloads": 5537,
+    "startSeconds": [
+      1.329,
+      1.685,
+      2.064,
+      2.432,
+      2.795,
+      3.146,
+      3.488,
+      3.865
+    ],
+    "durationSeconds": 0.195,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "file": "preview/B.wav",
+      "gainDb": -5.4,
+      "lufs": -29.0,
+      "truePeakDbtp": -4.0
+    }
+  },
+  {
+    "label": "C",
+    "id": 591533,
+    "title": "Footsteps - Exterior - running and stop, dirty, stony path",
+    "author": "TILIADESIGN",
+    "page": "https://freesound.org/people/TILIADESIGN/sounds/591533/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/591/591533_2735094-hq.mp3",
+    "downloads": 1513,
+    "startSeconds": [
+      3.683,
+      4.078,
+      4.47,
+      4.827,
+      5.644,
+      6.017,
+      6.495,
+      6.818
+    ],
+    "durationSeconds": 0.219,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        -2,
+        0,
+        -3
+      ],
+      "file": "preview/C.wav",
+      "gainDb": 13.0,
+      "lufs": -29.0,
+      "truePeakDbtp": -3.1
+    }
+  },
+  {
+    "label": "D",
+    "id": 750797,
+    "title": "Gravel Footsteps 1",
+    "author": "simonjeffery13",
+    "page": "https://freesound.org/people/simonjeffery13/sounds/750797/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/750/750797_1326393-hq.mp3",
+    "downloads": 2832,
+    "startSeconds": [
+      1.292,
+      1.764,
+      2.333,
+      2.98,
+      4.233,
+      4.877,
+      5.525,
+      6.109
+    ],
+    "durationSeconds": 0.23,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        2,
+        -1.5,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "file": "preview/D.wav",
+      "gainDb": 12.1,
+      "lufs": -29.0,
+      "truePeakDbtp": -8.4
+    }
+  }
+]

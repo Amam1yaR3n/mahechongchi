@@ -1,0 +1,57 @@
+{
+  "name": "burst",
+  "sources": {
+    "251401": {
+      "file": "docs/audio/space/passage/originals/fs_251401_Dynamite-explosion-in-the-mountain.mp3",
+      "sha256": "03ede4462a6657fdd181fa65f9aab9d6fcc181be6cdbb2fb461ee2aa638da318",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "30.240000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "560510": {
+      "file": "docs/audio/pressure/source/fs_560510_Explosion_Debris_Short_Stereo-wav.mp3",
+      "sha256": "1dc08bbb882a0e2d1539d3cab76455eba444efc4016c9fd9607e1af256bbc909",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.536000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "446753": {
+      "file": "docs/audio/space/passage/originals/fs_446753_Heavy-Thunder-Strike-no-Rain-QUADRO-wav.mp3",
+      "sha256": "343c8e7a6d24b7f71fd65117cb0120bb01460127cbfdf00668c42a0b69ad9c00",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "62.040000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "512243": {
+      "file": "docs/audio/rock/raw/fs_512243_Rock-Smash.mp3",
+      "sha256": "1626b73acf51ed2dc86667bca72a7e0a916c0e0baf33768ca8a6bb1509abfe6a",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "8.952000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -14.8,
+    -2.1
+  ],
+  "gain": -0.25,
+  "lufs": -15.0,
+  "dBTP": -2.4,
+  "sample_rate": "48000",
+  "channels": 2,
+  "duration": "3.580000",
+  "pcm": "fc2ddd8a395840676fd16ef26e3bfc472bbc436b8c5ca6f424e925e35b6a56cc",
+  "recipe": "57fe49b34a810ad462057d4d42553cfaced37cedc843775e5dea849696ea55f4"
+}

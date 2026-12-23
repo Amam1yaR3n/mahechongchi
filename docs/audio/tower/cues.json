@@ -1,0 +1,310 @@
+{
+  "sources": {
+    "438323": {
+      "file": "tower-438323.mp3",
+      "title": "G26-06-Cement Crashes.wav",
+      "author": "craigsmith",
+      "page": "https://freesound.org/people/craigsmith/sounds/438323/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/438/438323_2524442-hq.mp3",
+      "reportedDownloads": 393,
+      "stats": null
+    },
+    "321143": {
+      "file": "tower-321143.mp3",
+      "title": "Concrete and Glass breaking in dumpster",
+      "author": "OverlookHotelRecords",
+      "page": "https://freesound.org/people/OverlookHotelRecords/sounds/321143/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/321/321143_4709749-hq.mp3",
+      "reportedDownloads": 4206,
+      "stats": "↓4206 ★4.5(53)"
+    },
+    "550342": {
+      "file": "tower-550342.mp3",
+      "title": "Foley_Stones_Falls_Debris_Stereo_DR05.wav",
+      "author": "Nox_Sound",
+      "page": "https://freesound.org/people/Nox_Sound/sounds/550342/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/550/550342_9250976-hq.mp3",
+      "reportedDownloads": "3.0K",
+      "stats": null
+    },
+    "452667": {
+      "file": "tower-452667.mp3",
+      "title": "window break with axe glass shatter in trailer.wav",
+      "author": "kyles",
+      "page": "https://freesound.org/people/kyles/sounds/452667/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/452/452667_612689-hq.mp3",
+      "reportedDownloads": 3214,
+      "stats": "↓3214 ★4.8(46)"
+    },
+    "675741": {
+      "file": "tower-675741.mp3",
+      "title": "S10-20 Heavy stone falling onto stone.wav",
+      "author": "craigsmith",
+      "page": "https://freesound.org/people/craigsmith/sounds/675741/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/675/675741_2524442-hq.mp3",
+      "reportedDownloads": 171,
+      "stats": null
+    },
+    "703247": {
+      "file": "tower-703247.mp3",
+      "title": "Big falling debris (crash)",
+      "author": "xkeril",
+      "page": "https://freesound.org/people/xkeril/sounds/703247/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/703/703247_13504080-hq.mp3",
+      "reportedDownloads": "2.2K",
+      "stats": null
+    }
+  },
+  "sampleRate": 48000,
+  "channels": 1,
+  "highpassHz": 42,
+  "timelineSeconds": [
+    0.18,
+    1.36,
+    2.85
+  ],
+  "variants": [
+    {
+      "label": "A",
+      "blocked": [
+        {
+          "id": 438323,
+          "startSeconds": 0.245,
+          "durationSeconds": 0.235,
+          "gainDb": 0,
+          "fadeOutSeconds": 0.07,
+          "rate": 0.9,
+          "delayMs": 0,
+          "fadeInSeconds": 0.004,
+          "lowpassHz": 2700
+        }
+      ],
+      "breakthrough": [
+        [
+          {
+            "id": 321143,
+            "startSeconds": 0.005,
+            "durationSeconds": 0.69,
+            "gainDb": -6,
+            "fadeOutSeconds": 0.18,
+            "rate": 0.93,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 550342,
+            "startSeconds": 0.003,
+            "durationSeconds": 0.63,
+            "gainDb": -7,
+            "fadeOutSeconds": 0.18,
+            "rate": 1,
+            "delayMs": 155,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ],
+        [
+          {
+            "id": 321143,
+            "startSeconds": 0.008,
+            "durationSeconds": 0.66,
+            "gainDb": -6,
+            "fadeOutSeconds": 0.16,
+            "rate": 1.035,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 550342,
+            "startSeconds": 0.426,
+            "durationSeconds": 0.68,
+            "gainDb": -3,
+            "fadeOutSeconds": 0.17,
+            "rate": 0.96,
+            "delayMs": 116,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ]
+      ],
+      "audition": {
+        "file": "preview/A.wav",
+        "levelDb": -2.14,
+        "lufs": -25.3,
+        "truePeakDbtp": -6.7
+      }
+    },
+    {
+      "label": "B",
+      "blocked": [
+        {
+          "id": 438323,
+          "startSeconds": 0.245,
+          "durationSeconds": 0.235,
+          "gainDb": 0,
+          "fadeOutSeconds": 0.07,
+          "rate": 0.99,
+          "delayMs": 0,
+          "fadeInSeconds": 0.004,
+          "lowpassHz": 2700
+        }
+      ],
+      "breakthrough": [
+        [
+          {
+            "id": 438323,
+            "startSeconds": 0.243,
+            "durationSeconds": 0.26,
+            "gainDb": 0,
+            "fadeOutSeconds": 0.09,
+            "rate": 0.95,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 452667,
+            "startSeconds": 0.281,
+            "durationSeconds": 0.88,
+            "gainDb": -6,
+            "fadeOutSeconds": 0.26,
+            "rate": 1.04,
+            "delayMs": 40,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ],
+        [
+          {
+            "id": 438323,
+            "startSeconds": 0.247,
+            "durationSeconds": 0.26,
+            "gainDb": -0.5,
+            "fadeOutSeconds": 0.09,
+            "rate": 1.01,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 452667,
+            "startSeconds": 0.284,
+            "durationSeconds": 0.79,
+            "gainDb": -6,
+            "fadeOutSeconds": 0.25,
+            "rate": 0.95,
+            "delayMs": 24,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ]
+      ],
+      "audition": {
+        "file": "preview/B.wav",
+        "levelDb": -0.63,
+        "lufs": -25.1,
+        "truePeakDbtp": -6.8
+      }
+    },
+    {
+      "label": "C",
+      "blocked": [
+        {
+          "id": 438323,
+          "startSeconds": 0.245,
+          "durationSeconds": 0.235,
+          "gainDb": 0,
+          "fadeOutSeconds": 0.07,
+          "rate": 0.87,
+          "delayMs": 0,
+          "fadeInSeconds": 0.004,
+          "lowpassHz": 2700
+        }
+      ],
+      "breakthrough": [
+        [
+          {
+            "id": 675741,
+            "startSeconds": 2.63,
+            "durationSeconds": 0.48,
+            "gainDb": -5,
+            "fadeOutSeconds": 0.19,
+            "rate": 0.92,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 703247,
+            "startSeconds": 0.016,
+            "durationSeconds": 0.92,
+            "gainDb": -11,
+            "fadeOutSeconds": 0.31,
+            "rate": 0.96,
+            "delayMs": 54,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ],
+        [
+          {
+            "id": 675741,
+            "startSeconds": 4.53,
+            "durationSeconds": 0.5,
+            "gainDb": -5,
+            "fadeOutSeconds": 0.2,
+            "rate": 0.99,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 703247,
+            "startSeconds": 0.09,
+            "durationSeconds": 0.91,
+            "gainDb": -11,
+            "fadeOutSeconds": 0.32,
+            "rate": 1.025,
+            "delayMs": 44,
+            "fadeInSeconds": 0.015,
+            "lowpassHz": null
+          }
+        ]
+      ],
+      "audition": {
+        "file": "preview/C.wav",
+        "levelDb": -1.08,
+        "lufs": -25.1,
+        "truePeakDbtp": -9.3
+      }
+    }
+  ],
+  "cityComparison": {
+    "file": "preview/city-ABC.wav",
+    "background": "../city/preview/city-run.wav",
+    "backgroundDb": -7,
+    "impactDb": -1.5,
+    "impactIndex": 0,
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "timesSeconds": [
+      1.4,
+      3.7,
+      6.0
+    ],
+    "levelDb": 2.23,
+    "lufs": -26.0,
+    "truePeakDbtp": -5.9
+  }
+}

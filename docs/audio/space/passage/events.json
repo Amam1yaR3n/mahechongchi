@@ -1,0 +1,191 @@
+[
+  {
+    "key": "orbit",
+    "time": 0.10133333333333333,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "bank",
+    "time": 4.101333333333334,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "fusion",
+    "time": 4.634666666666667,
+    "level": 0.91,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "ring",
+    "time": 5.866666666666666,
+    "level": 0.99,
+    "loop": false,
+    "pan": -0.56
+  },
+  {
+    "key": "ablaze",
+    "time": 9.768,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "cloud",
+    "time": 10.034666666666666,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "plunge",
+    "time": 12.768,
+    "level": 0.91,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "impact",
+    "time": 13.234666666666667,
+    "level": 0.9083765643687509,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "wave",
+    "time": 13.309666666666667,
+    "level": 0.85,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "lift",
+    "time": 13.901333333333334,
+    "level": 0.86,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "bore",
+    "time": 14.533333333333333,
+    "level": 0.92,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "fault",
+    "time": 14.968,
+    "level": 0.91,
+    "loop": false,
+    "pan": -0.21248276112055212
+  },
+  {
+    "key": "tension",
+    "time": 14.968,
+    "level": 0,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "branches",
+    "time": 15.434666666666667,
+    "level": 0.86,
+    "loop": false,
+    "pan": 0.30965919958453153
+  },
+  {
+    "key": "breakout",
+    "time": 16.034666666666666,
+    "level": 1.08,
+    "loop": false,
+    "pan": 0.518565161977754
+  },
+  {
+    "key": "strain",
+    "time": 16.034666666666666,
+    "level": 0.94,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "burst",
+    "time": 16.6,
+    "level": 0.9489669045982961,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "shock",
+    "time": 16.682000000000002,
+    "level": 0.53,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "fallout",
+    "time": 16.76,
+    "level": 0.91,
+    "loop": false,
+    "pan": -0.686793661349057
+  },
+  {
+    "key": "rejoin",
+    "time": 17.568,
+    "level": 0.88,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "comet",
+    "time": 17.568,
+    "level": 0.92,
+    "loop": false,
+    "pan": 0.5823906527982148
+  },
+  {
+    "key": "horizon",
+    "time": 19.266666666666666,
+    "level": 0.64,
+    "loop": false,
+    "pan": -0.5404805267532271
+  },
+  {
+    "key": "eclipse",
+    "time": 21.501333333333335,
+    "level": 0.76,
+    "loop": false,
+    "pan": -0.4768859196595711
+  },
+  {
+    "key": "magma",
+    "time": 23.768,
+    "level": 0.64,
+    "loop": false,
+    "pan": 0.3944524369515853
+  },
+  {
+    "key": "pulsar",
+    "time": 26.933333333333334,
+    "level": 0.75,
+    "loop": false,
+    "pan": -0.4638628639300563
+  },
+  {
+    "key": "binary",
+    "time": 28.634666666666668,
+    "level": 0.78,
+    "loop": false,
+    "pan": -0.49923912106314255
+  },
+  {
+    "key": "aurora",
+    "time": 30.4,
+    "level": 0.77,
+    "loop": false,
+    "pan": -0.5123750127371178
+  }
+]

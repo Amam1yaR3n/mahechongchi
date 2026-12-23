@@ -1,0 +1,65 @@
+[
+  {
+    "key": "orbit",
+    "time": 0.11733333333333333,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "bank",
+    "time": 4.101333333333334,
+    "level": 0,
+    "loop": true,
+    "pan": 0
+  },
+  {
+    "key": "fusion",
+    "time": 4.650666666666667,
+    "level": 0.91,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "ring",
+    "time": 5.8853333333333335,
+    "level": 0.99,
+    "loop": false,
+    "pan": -0.56
+  },
+  {
+    "key": "capture",
+    "time": 10,
+    "level": 0.88,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "spiral",
+    "time": 10.818666666666667,
+    "level": 0.92,
+    "loop": false,
+    "pan": 0.3508482832258726
+  },
+  {
+    "key": "pinch",
+    "time": 16.018666666666668,
+    "level": 0.91,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "recoil",
+    "time": 18.168,
+    "level": 0.9,
+    "loop": false,
+    "pan": 0
+  },
+  {
+    "key": "escape",
+    "time": 18.568,
+    "level": 1,
+    "loop": false,
+    "pan": 0
+  }
+]

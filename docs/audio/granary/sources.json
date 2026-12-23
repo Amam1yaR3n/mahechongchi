@@ -1,0 +1,295 @@
+{
+  "108274": {
+    "LUFS_I": -30.7,
+    "audio": {
+      "channels": 1,
+      "duration": "22.560000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "klakmart",
+    "dBTP": 0.6,
+    "desc": "Snapping a piece of bamboo. Mono recording from shotgun mic and solid state recorder.",
+    "downloads": 1151,
+    "dur": "22.5s",
+    "file": "turbine/source/fs_108274_SnappingBamboo-aif.mp3",
+    "key": "fs:108274",
+    "license": "CC0",
+    "page": "https://freesound.org/people/klakmart/sounds/108274/",
+    "preview": "https://cdn.freesound.org/previews/108/108274_179679-hq.mp3",
+    "sha256": "29f0d8f42d3fff0fbc93434ed90140d10c9a2c6388920de509b48dc7f2fb4bb8",
+    "stats": "↓1151 ★4.8(11)",
+    "title": "SnappingBamboo.aif",
+    "url": "https://cdn.freesound.org/previews/108/108274_179679-hq.mp3",
+    "used": true
+  },
+  "234863": {
+    "author": "mlsulli",
+    "downloads": 2842,
+    "file": "ice-camp/source/fs_234863_Leather-Belt-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/mlsulli/sounds/234863/",
+    "preview": "https://cdn.freesound.org/previews/234/234863_3883507-hq.mp3",
+    "sha256": "5fab7bb71e7cd7cfc92640b69184f87a3adbc3754b50c02c3f29beadb7dab767",
+    "stats": "↓2842 ★4.8(24)",
+    "title": "Leather Belt.wav",
+    "used": true
+  },
+  "264123": {
+    "author": "kessir",
+    "downloads": 1670,
+    "file": "ox-cart/source/fs_264123_Pouring-rice-on-a-clay-pot.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kessir/sounds/264123/",
+    "preview": "https://cdn.freesound.org/previews/264/264123_4521595-hq.mp3",
+    "sha256": "56307643e37e1634b7505a3d868713573e6ecc3d35a1493713697d6dd21b5f51",
+    "stats": "↓1670 ★4.7(18)",
+    "title": "Pouring rice on a clay pot",
+    "used": true
+  },
+  "319206": {
+    "author": "worthahep88",
+    "downloads": 1610,
+    "file": "granary/source/fs_319206_Dry-Grass-Crunch-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/worthahep88/sounds/319206/",
+    "preview": "https://cdn.freesound.org/previews/319/319206_3443504-hq.mp3",
+    "sha256": "a4e53596dda459e9b8414355e3e1de13a12176557ff3c241e589e4e6230031c4",
+    "stats": "↓1610 ★4.8(13)",
+    "title": "Dry Grass Crunch.wav",
+    "used": true
+  },
+  "330635": {
+    "author": "leonelmail",
+    "downloads": 8167,
+    "file": "granary/source/fs_330635_Padlock-Chain-Lock-Unlock.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/leonelmail/sounds/330635/",
+    "preview": "https://cdn.freesound.org/previews/330/330635_4437257-hq.mp3",
+    "sha256": "ceb1e1cbf2fcab6409258981be220fe179d4b9730d275f9bcfcb1a9cf44944d4",
+    "stats": "↓8167 ★4.5(63)",
+    "title": "Padlock Chain Lock Unlock",
+    "used": true
+  },
+  "369981": {
+    "author": "northern87",
+    "downloads": 1961,
+    "file": "paifang/source/fs_369981_Stone-dropping-to-ground_northern87.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/northern87/sounds/369981/",
+    "preview": "https://cdn.freesound.org/previews/369/369981_1196518-hq.mp3",
+    "sha256": "9b14695665c8e2098086e3aa918a3a082aa7856e32deb4405e0d85da7339d763",
+    "stats": "↓1961 ★4.9(15)",
+    "title": "Stone dropping to ground_northern87",
+    "used": true
+  },
+  "437356": {
+    "author": "giddster",
+    "downloads": 6523,
+    "file": "granary/source/fs_437356_Rustling-leaves.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/giddster/sounds/437356/",
+    "preview": "https://cdn.freesound.org/previews/437/437356_1738686-hq.mp3",
+    "sha256": "86d26191a37bc0692d6b27048868fd520b6caead1dc685d9ae9048128b6c83fd",
+    "stats": "↓6523 ★4.5(68)",
+    "title": "Rustling leaves",
+    "used": true
+  },
+  "467014": {
+    "LUFS_I": -24.2,
+    "audio": {
+      "channels": 2,
+      "duration": "105.064490",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "audioninja001",
+    "dBTP": -5.0,
+    "desc": "Recorded with zoom h5 and sennheizer mk600",
+    "downloads": 2069,
+    "dur": "105.0s",
+    "file": "ancient/source/fs_467014_Wood-break-stress-wav.mp3",
+    "key": "fs:467014",
+    "license": "CC0",
+    "page": "https://freesound.org/people/audioninja001/sounds/467014/",
+    "preview": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "sha256": "1de4e744718b578041b6278166bf11a8fa56a340f860627ea6633a8130b88012",
+    "stats": "↓2069 ★4.9(39)",
+    "title": "Wood-break-stress.wav",
+    "url": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "used": true
+  },
+  "502511": {
+    "LUFS_I": -33.5,
+    "audio": {
+      "channels": 2,
+      "duration": "1.227755",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Rudmer_Rotteveel",
+    "dBTP": -11.0,
+    "desc": "",
+    "downloads": 3484,
+    "dur": "1.2s",
+    "file": "ancient/source/fs_502511_Wood-Creak-Single-V3.mp3",
+    "key": "fs:502511",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/",
+    "preview": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "sha256": "88dfbeb46402c1de10b9425cd1794b6ae916deb96610434e29b6be6e80d572f0",
+    "stats": "↓3484 ★4.9(58)",
+    "title": "Wood Creak Single V3",
+    "url": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "used": true
+  },
+  "518791": {
+    "LUFS_I": -20.8,
+    "audio": {
+      "channels": 2,
+      "duration": "60.936000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Sonicquinn",
+    "dBTP": 3.2,
+    "desc": "Breaking wooden plywood",
+    "downloads": 337,
+    "dur": "60.9s",
+    "file": "ancient/source/fs_518791_Foley_Elements_Wood_Breaking-Ply_StereoS.mp3",
+    "key": "fs:518791",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Sonicquinn/sounds/518791/",
+    "preview": "https://cdn.freesound.org/previews/518/518791_8913961-hq.mp3",
+    "sha256": "6af93912de50835d56a9b1b9607ef0b8813106b6a6349803f9cffb83d27c9645",
+    "stats": "↓337 ★4.2(6)",
+    "title": "Foley_Elements_Wood_Breaking-Ply_StereoSP_192000.wav",
+    "url": "https://cdn.freesound.org/previews/518/518791_8913961-hq.mp3",
+    "used": true
+  },
+  "532787": {
+    "author": "timonunderwater",
+    "downloads": 324,
+    "file": "granary/source/fs_532787_School-door-with-metal-latch-aif.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/timonunderwater/sounds/532787/",
+    "preview": "https://cdn.freesound.org/previews/532/532787_4682347-hq.mp3",
+    "sha256": "d0f1f338da24243fd7e5055084d77bf3f69b773d500622d0fc073c69a2feae28",
+    "stats": "↓324 ★-",
+    "title": "School door with metal latch.aif",
+    "used": true
+  },
+  "589866": {
+    "LUFS_I": -27.2,
+    "audio": {
+      "channels": 1,
+      "duration": "17.472000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "TheLittleCrow",
+    "dBTP": -0.4,
+    "desc": "Wooden planks getting tossed around my backyard. Recorded on an NTG-3.",
+    "downloads": 956,
+    "dur": "17.4s",
+    "file": "ancient/source/fs_589866_Wooden-Planks-Dropping-on-Concrete-Break.mp3",
+    "key": "fs:589866",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+    "preview": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "sha256": "deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e",
+    "stats": "↓956 ★4.9(25)",
+    "title": "Wooden Planks Dropping on Concrete, Breaking Wood",
+    "url": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "used": true
+  },
+  "59315": {
+    "author": "vibe_crc",
+    "downloads": 6876,
+    "file": "wildlife/source/fs_59315_looking_in_bushes-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/vibe_crc/sounds/59315/",
+    "preview": "https://cdn.freesound.org/previews/59/59315_333536-hq.mp3",
+    "sha256": "353e8f1baaae858b760eb7735a1803021db8cfb58bf714adaa1abe419ee62e49",
+    "title": "looking_in_bushes.wav",
+    "used": true,
+    "usedBy": [
+      "sauropod.land",
+      "sauropod.lift"
+    ]
+  },
+  "675967": {
+    "LUFS_I": -24.3,
+    "audio": {
+      "channels": 1,
+      "duration": "49.080000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "craigsmith",
+    "dBTP": -9.6,
+    "desc": "Falling wooden beam; big interior crash; house collapses; long",
+    "downloads": 425,
+    "dur": "49.0s",
+    "file": "ancient/source/fs_675967_S10-19-Falling-wooden-beam-big-interior-.mp3",
+    "key": "fs:675967",
+    "license": "CC0",
+    "page": "https://freesound.org/people/craigsmith/sounds/675967/",
+    "preview": "https://cdn.freesound.org/previews/675/675967_2524442-hq.mp3",
+    "sha256": "5e538bb93372e406ff59bb55a264c36d3aed218f06ab443f42deb5934b41e422",
+    "stats": "↓425 ★4.3(15)",
+    "title": "S10-19 Falling wooden beam; big interior crash; house collapses; long.wav",
+    "url": "https://cdn.freesound.org/previews/675/675967_2524442-hq.mp3",
+    "used": true
+  },
+  "676730": {
+    "LUFS_I": -22.1,
+    "audio": {
+      "channels": 2,
+      "duration": "44.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "obbus",
+    "dBTP": -0.1,
+    "desc": "Hammers and mallets on wood beams, planks and timbers",
+    "downloads": 265,
+    "dur": "44.0s",
+    "file": "ancient/source/fs_676730_Wooden-Impacts-aiff.mp3",
+    "key": "fs:676730",
+    "license": "CC0",
+    "page": "https://freesound.org/people/obbus/sounds/676730/",
+    "preview": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "sha256": "349a4c40077bdf33affed5c3052c46312794f18dc24ee45a5bab8849eff6b8e9",
+    "stats": "↓265 ★4.6(8)",
+    "title": "Wooden Impacts.aiff",
+    "url": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "used": true
+  },
+  "98794": {
+    "author": "davahey",
+    "downloads": 4619,
+    "file": "granary/source/fs_98794_pouring-sugar-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/davahey/sounds/98794/",
+    "preview": "https://cdn.freesound.org/previews/98/98794_917901-hq.mp3",
+    "sha256": "b4a2ec1206ddb71f86f295716d70229ee86899fc59ddd618aeab6dc0c93ec1f9",
+    "stats": "↓4619 ★4.4(39)",
+    "title": "pouring sugar.wav",
+    "used": true
+  }
+}

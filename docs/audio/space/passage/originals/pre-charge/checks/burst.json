@@ -1,0 +1,47 @@
+{
+  "name": "burst",
+  "sources": {
+    "251401": {
+      "file": "docs/audio/space/passage/originals/fs_251401_Dynamite-explosion-in-the-mountain.mp3",
+      "sha256": "03ede4462a6657fdd181fa65f9aab9d6fcc181be6cdbb2fb461ee2aa638da318",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "30.240000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "560510": {
+      "file": "docs/audio/pressure/source/fs_560510_Explosion_Debris_Short_Stereo-wav.mp3",
+      "sha256": "1dc08bbb882a0e2d1539d3cab76455eba444efc4016c9fd9607e1af256bbc909",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.536000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "512243": {
+      "file": "docs/audio/rock/raw/fs_512243_Rock-Smash.mp3",
+      "sha256": "1626b73acf51ed2dc86667bca72a7e0a916c0e0baf33768ca8a6bb1509abfe6a",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "8.952000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -22.2,
+    -7.5
+  ],
+  "gain": 3.9,
+  "lufs": -18.3,
+  "dBTP": -3.5,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "3.580000",
+  "pcm": "5cc74fb955eb4efc2ed3b29d4987e3e72a72e5d2e8bd65515b59575c49ba47fd",
+  "recipe": "d36bdd9f87436e4dc996c02513e06396e74861bfdef7f0d03f4bacbb1694a605"
+}

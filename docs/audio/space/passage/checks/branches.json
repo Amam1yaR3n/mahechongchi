@@ -1,0 +1,57 @@
+{
+  "name": "branches",
+  "sources": {
+    "342546": {
+      "file": "docs/audio/glacier/source/fs_342546_Ice-cracking.mp3",
+      "sha256": "b0fc5db758c884ed597de16c9c9093d3d91741dc02891f0f02ec0485861e8546",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "7.680000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "677230": {
+      "file": "docs/audio/glacier/source/fs_677230_Break-Ice.mp3",
+      "sha256": "3e60a2f936aee66963f01effb0c9cdb03f18dd640a3750659c93294f1655b3e4",
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "19.032000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "109360": {
+      "file": "docs/audio/rock/raw/fs_109360_stone-falls-and-breaks-low-pitch-aiff.mp3",
+      "sha256": "e4527bd8cec2045f4d84fad1cb59c34c295ad748d62c538256ccf134799056aa",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "4.632000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "268862": {
+      "file": "docs/audio/glacier/source/fs_268862_Slow-Cracking-Ice.mp3",
+      "sha256": "225236e0079d12e3f552ec49d31ae35f3db58d9d70581c6039a0326e02e3b1be",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "64.026122",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -23.9,
+    -11.2
+  ],
+  "gain": 0.9,
+  "lufs": -23.0,
+  "dBTP": -10.0,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "0.580000",
+  "pcm": "225aed078fc94eb4f1b89a6567df1160ba8d0a362cbd083dc962e76c54099bcf",
+  "recipe": "6458ef497d2138ef3baedf41217f4875d80125bbc0ef012bb904bb56b5d7dfe1"
+}

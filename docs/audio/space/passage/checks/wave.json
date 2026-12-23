@@ -1,0 +1,47 @@
+{
+  "name": "wave",
+  "sources": {
+    "730959": {
+      "file": "docs/audio/turbine/source/fs_730959_Heavy-Whoosh.mp3",
+      "sha256": "4fcd399e968a623ad49ca0e0ad4a09401aef3363c71e97e76f3281effe41ca33",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "26.618776",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "567249": {
+      "file": "docs/audio/rock/raw/fs_567249_Bricks-Stones-Rocks-Gravel-Falling.mp3",
+      "sha256": "6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "4.231837",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "512126": {
+      "file": "docs/audio/wake/source/fs_512126_Sailboat-wake_hissing-light_breeze-wav.mp3",
+      "sha256": "2ef6095b2ee2345e26fe555184e3c19da312f484cff49a7fdd250ba3ecf70d04",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "91.248000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -24.9,
+    -7.4
+  ],
+  "gain": -0.6,
+  "lufs": -25.5,
+  "dBTP": -8.0,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "1.370000",
+  "pcm": "ea0c829219052e1722b88aee19672ef938339f914ce15d0d3931a9556535f849",
+  "recipe": "b6fa80b9b4ba88fb2927036798726cc9b03c801ef32817d07dd8146217d7277e"
+}

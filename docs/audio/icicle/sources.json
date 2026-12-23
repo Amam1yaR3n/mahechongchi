@@ -1,0 +1,160 @@
+{
+  "264420": {
+    "title": "ICICLES breaking series.wav",
+    "author": "RMSound",
+    "license": "CC0",
+    "downloads": 1010,
+    "stats": "↓1010 ★4.7(12)",
+    "preview": "https://cdn.freesound.org/previews/264/264420_4582664-hq.mp3",
+    "page": "https://freesound.org/people/RMSound/sounds/264420/",
+    "file": "icicle/source/fs_264420_ICICLES-breaking-series-wav.mp3",
+    "sha256": "39d999d28958f0e7b5075fa09578a1e9d9796467aff6a3d059905138b12bbf03",
+    "used": true
+  },
+  "677716": {
+    "title": "Breaking icicles 2",
+    "author": "AugustSandberg",
+    "license": "CC0",
+    "downloads": 343,
+    "stats": "↓343 ★4.9(14)",
+    "preview": "https://cdn.freesound.org/previews/677/677716_1934171-hq.mp3",
+    "page": "https://freesound.org/people/AugustSandberg/sounds/677716/",
+    "file": "icicle/source/fs_677716_Breaking-icicles-2.mp3",
+    "sha256": "283145fda0a16099042ef0963072857eadadbbab00b7611f5ecccb3153e7ee23",
+    "used": true
+  },
+  "677717": {
+    "title": "Breaking icicles 3",
+    "author": "AugustSandberg",
+    "license": "CC0",
+    "downloads": 264,
+    "stats": "↓264 ★4.8(8)",
+    "preview": "https://cdn.freesound.org/previews/677/677717_1934171-hq.mp3",
+    "page": "https://freesound.org/people/AugustSandberg/sounds/677717/",
+    "file": "icicle/source/fs_677717_Breaking-icicles-3.mp3",
+    "sha256": "011faacd0a6704a15de67f28b9b2c0cd50a8f6e6cad9bf59f5de6abf9e9fece0",
+    "used": true
+  },
+  "114253": {
+    "title": "Icicles breaking.wav",
+    "author": "GodofPH",
+    "license": "CC0",
+    "downloads": 236,
+    "stats": "↓236 ★4.3(3)",
+    "preview": "https://cdn.freesound.org/previews/114/114253_2022447-hq.mp3",
+    "page": "https://freesound.org/people/GodofPH/sounds/114253/",
+    "file": "icicle/source/fs_114253_Icicles-breaking-wav.mp3",
+    "sha256": "16dd5394cfbccebba03a0b4ef19b0b9fa406079869a0b90a62dd18dd9d83ba20",
+    "used": true
+  },
+  "368620": {
+    "title": "Icicles Breaking.wav",
+    "author": "cribbler",
+    "license": "CC0",
+    "downloads": 117,
+    "stats": "↓117 ★4.7(3)",
+    "preview": "https://cdn.freesound.org/previews/368/368620_3728489-hq.mp3",
+    "page": "https://freesound.org/people/cribbler/sounds/368620/",
+    "file": "icicle/source/fs_368620_Icicles-Breaking-wav.mp3",
+    "sha256": "2f9d98ad0f60f57213e0191dd47f61a3304515b0f2f20977eafa0139e868cd3f",
+    "used": true
+  },
+  "677718": {
+    "file": "glacier/source/fs_677718_Breaking-icicles-4.mp3",
+    "title": "Breaking icicles 4",
+    "author": "AugustSandberg",
+    "page": "https://freesound.org/people/AugustSandberg/sounds/677718/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/677/677718_1934171-hq.mp3",
+    "downloads": 536,
+    "stats": "↓536 ★4.8(19)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "13.176000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "f69c37f18b1c894de99bb3ecf514e31c7d4951895ea925f06c726d5d960fc2c4",
+    "used": true
+  },
+  "342546": {
+    "file": "glacier/source/fs_342546_Ice-cracking.mp3",
+    "title": "Ice cracking",
+    "author": "timbreknight",
+    "page": "https://freesound.org/people/timbreknight/sounds/342546/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/342/342546_3562222-hq.mp3",
+    "downloads": 6050,
+    "stats": "↓6050 ★4.8(66)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "7.680000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "b0fc5db758c884ed597de16c9c9093d3d91741dc02891f0f02ec0485861e8546",
+    "used": true
+  },
+  "625740": {
+    "file": "glacier/source/fs_625740_Foley_Natural_Ice_Breaking_Sequence_Ster.mp3",
+    "title": "Foley_Natural_Ice_Breaking_Sequence_Stereo.wav",
+    "author": "Nox_Sound",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/625740/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/625/625740_9250976-hq.mp3",
+    "downloads": 663,
+    "stats": "↓663 ★4.7(14)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "43.440000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "388b6988c4cc021bbecce195e2c067edf721fd245064c4a895f4c03d54b16ff1",
+    "used": true
+  },
+  "380493": {
+    "file": "glacier/source/fs_380493_SFX_Destruction_Ice_x04-wav.mp3",
+    "title": "SFX_Destruction_Ice_x04.wav",
+    "author": "Euphrosyyn",
+    "page": "https://freesound.org/people/Euphrosyyn/sounds/380493/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/380/380493_5051822-hq.mp3",
+    "downloads": 8040,
+    "stats": "↓8040 ★4.8(128)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "13.704000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "5a6bf2ad0699cef3316125ae7f43c7b0f93c2fdeee723ffa33eac6b1aa13ba45",
+    "used": true
+  },
+  "167080": {
+    "title": "JM_IMPACT_01c - Snow on cement.wav",
+    "author": "Julien_Matthey",
+    "downloads": 3862,
+    "license": "CC0",
+    "page": "https://freesound.org/people/Julien_Matthey/sounds/167080/",
+    "preview": "https://cdn.freesound.org/previews/167/167080_1535323-hq.mp3",
+    "file": "wildlife/source/fs_167080_JM_IMPACT_01c-Snow-on-cement-wav.mp3",
+    "sha256": "02629d97260b854a55ab2554e904b44a9bd947381f1bdec585fc2aa0aaaa2a6d",
+    "used": true
+  },
+  "215162": {
+    "title": "thud.wav",
+    "author": "OtisJames",
+    "downloads": 34867,
+    "license": "CC0",
+    "page": "https://freesound.org/people/OtisJames/sounds/215162/",
+    "preview": "https://cdn.freesound.org/previews/215/215162_4027196-hq.mp3",
+    "file": "giants/source/fs_215162_thud-wav.mp3",
+    "sha256": "75bdc3c309fd2403a6f3091d79b9a8bb5ed49762a957e7f6704999be8020d31f",
+    "used": true
+  }
+}

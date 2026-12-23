@@ -1,0 +1,47 @@
+{
+  "name": "strain",
+  "sources": {
+    "496836": {
+      "file": "docs/audio/turbine/source/fs_496836_Metallic-Groan.mp3",
+      "sha256": "6338c39f45ae7407ae4a388822a011e8849816549df4d74dbcd77662816a4f8c",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "9.404082",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "543627": {
+      "file": "docs/audio/ships/source/fs_543627_Deep-Metal-Hull-Scrape-mp3.mp3",
+      "sha256": "35680dfead01422aa0f6bfa88c3f1b39d1cb2a3cdbb5dee6bb59d3bfdb0f10c7",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "89.887347",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "737896": {
+      "file": "docs/audio/glacier/source/fs_737896_Ice-Lake-fractures.mp3",
+      "sha256": "54e53658a5feb0e4667b9f691d82f9cd7055a21230b4a3ab94a51cf12eceebe5",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "58.174694",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -15.8,
+    -0.8
+  ],
+  "gain": -8.2,
+  "lufs": -24.0,
+  "dBTP": -9.0,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "0.466000",
+  "pcm": "9bce4555ca3580d8189cb9e5ad5d695bbf88c611833c49d4dddb9d9a854c0c05",
+  "recipe": "3d45d48384c6bfa01dcb0a5c3de7ff899ce9bedec5b28d9fd077f8853557fe4c"
+}

@@ -1,0 +1,257 @@
+{
+  "342448": {
+    "title": "icebergs 01",
+    "author": "rucisko",
+    "license": "CC0",
+    "downloads": 760,
+    "stats": "↓760 ★4.9(10)",
+    "preview": "https://cdn.freesound.org/previews/342/342448_2978883-hq.mp3",
+    "page": "https://freesound.org/people/rucisko/sounds/342448/",
+    "file": "ice-floe/source/fs_342448_icebergs-01.mp3",
+    "sha256": "95a5dd62f8d7dd257bb5a6deb66ddb4eff2e04b38efca7cda9bd4c797c06da23",
+    "used": true
+  },
+  "420392": {
+    "title": "Sliding on a frozen asphalt road.wav",
+    "author": "Magdaadga",
+    "license": "CC0",
+    "downloads": 954,
+    "stats": "↓954 ★4.8(25)",
+    "preview": "https://cdn.freesound.org/previews/420/420392_8376753-hq.mp3",
+    "page": "https://freesound.org/people/Magdaadga/sounds/420392/",
+    "file": "ice-floe/source/fs_420392_Sliding-on-a-frozen-asphalt-road-wav.mp3",
+    "sha256": "fa37421e1c086b9777f9295f2c230090f11ac2d196dd6609a0613200c7a59958",
+    "used": true
+  },
+  "488508": {
+    "title": "slide.wav",
+    "author": "03Thib",
+    "license": "CC0",
+    "downloads": 479,
+    "stats": "↓479 ★4.6(12)",
+    "preview": "https://cdn.freesound.org/previews/488/488508_9195864-hq.mp3",
+    "page": "https://freesound.org/people/03Thib/sounds/488508/",
+    "file": "ice-floe/source/fs_488508_slide-wav.mp3",
+    "sha256": "798ae93f6e8470bd30ef5f35d85ec38fc0bbf282fdf1bc7e388fca15c1c34fbf",
+    "used": false
+  },
+  "418545": {
+    "key": "fs:418545",
+    "title": "Running on concrete.WAV",
+    "dur": "12.6s",
+    "author": "14FPanskaBubik_Lukas",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/418/418545_8333239-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/418/418545_8333239-hq.mp3",
+    "downloads": 4339,
+    "stats": "↓4339 ★4.7(49)",
+    "desc": "Child running outdoors in boots. Recorded outside for a short distance. Recorded with Zoom",
+    "file": "foley/ice/source/fs_418545_Running-on-concrete-WAV.mp3",
+    "page": "https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418545/",
+    "sha256": "890fef468a8f62d82e0895959d66083a31c9a2ea4a189732e2489962f4a0a864",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "12.624000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "used": true
+  },
+  "213579": {
+    "key": "fs:213579",
+    "title": "Ice Break Crunch Crack Foott 02",
+    "dur": "50.5s",
+    "author": "JackMenhorn",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/213/213579_154322-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/213/213579_154322-hq.mp3",
+    "downloads": 916,
+    "stats": "↓916 ★4.8(9)",
+    "desc": "",
+    "file": "foley/ice/source/fs_213579_Ice-Break-Crunch-Crack-Foott-02.mp3",
+    "page": "https://freesound.org/people/JackMenhorn/sounds/213579/",
+    "sha256": "8f6113038bbb019b2076d034753f3795902412d69010e5a374848a2c5239bdad",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "50.544000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "used": true
+  },
+  "268862": {
+    "file": "glacier/source/fs_268862_Slow-Cracking-Ice.mp3",
+    "title": "Slow Cracking Ice",
+    "author": "PhilllChabbb",
+    "page": "https://freesound.org/people/PhilllChabbb/sounds/268862/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/268/268862_4205952-hq.mp3",
+    "downloads": 3663,
+    "stats": "↓3663 ★4.9(36)",
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "64.026122",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "225236e0079d12e3f552ec49d31ae35f3db58d9d70581c6039a0326e02e3b1be",
+    "used": true
+  },
+  "369982": {
+    "file": "glacier/source/fs_369982_Ice-cracking_northern87.mp3",
+    "title": "Ice cracking_northern87",
+    "author": "northern87",
+    "page": "https://freesound.org/people/northern87/sounds/369982/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/369/369982_1196518-hq.mp3",
+    "downloads": 4024,
+    "stats": "↓4024 ★4.9(62)",
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "59.088980",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "09c18972003f501748501894c7acc48c375472ac92bf370d0c1ffe4c6267eac3",
+    "used": true
+  },
+  "452645": {
+    "file": "glacier/source/fs_452645_ice-grinding-cracking-freezing-designed-.mp3",
+    "title": "ice grinding cracking freezing designed.wav",
+    "author": "kyles",
+    "page": "https://freesound.org/people/kyles/sounds/452645/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/452/452645_612689-hq.mp3",
+    "downloads": 5922,
+    "stats": "↓5922 ★4.9(96)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 1,
+    "duration": "7.032000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "fbce968d974ffa4644d10bc93da951e79bd3a978382f99909aabffac65fa0053",
+    "used": true
+  },
+  "621138": {
+    "file": "glacier/source/fs_621138_Ice_Bending_01-flac.mp3",
+    "title": "Ice_Bending_01.flac",
+    "author": "wwstudioswastaken",
+    "page": "https://freesound.org/people/wwstudioswastaken/sounds/621138/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/621/621138_13582756-hq.mp3",
+    "downloads": 273,
+    "stats": "↓273 ★4.5(11)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 1,
+    "duration": "0.480000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "59b56f21fd5ac539bc1b5ec1323ebe8ac0e86ea3f7a1ce31ceff729d1aa4ca5d",
+    "used": true
+  },
+  "625740": {
+    "file": "glacier/source/fs_625740_Foley_Natural_Ice_Breaking_Sequence_Ster.mp3",
+    "title": "Foley_Natural_Ice_Breaking_Sequence_Stereo.wav",
+    "author": "Nox_Sound",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/625740/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/625/625740_9250976-hq.mp3",
+    "downloads": 663,
+    "stats": "↓663 ★4.7(14)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "43.440000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "388b6988c4cc021bbecce195e2c067edf721fd245064c4a895f4c03d54b16ff1",
+    "used": true
+  },
+  "677230": {
+    "file": "glacier/source/fs_677230_Break-Ice.mp3",
+    "title": "Break Ice",
+    "author": "davilca",
+    "page": "https://freesound.org/people/davilca/sounds/677230/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/677/677230_1177772-hq.mp3",
+    "downloads": 868,
+    "stats": "↓868 ★4.8(30)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 1,
+    "duration": "19.032000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "3e60a2f936aee66963f01effb0c9cdb03f18dd640a3750659c93294f1655b3e4",
+    "used": true
+  },
+  "737896": {
+    "file": "glacier/source/fs_737896_Ice-Lake-fractures.mp3",
+    "title": "Ice - Lake fractures",
+    "author": "Vrymaa",
+    "page": "https://freesound.org/people/Vrymaa/sounds/737896/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/737/737896_13973196-hq.mp3",
+    "downloads": 754,
+    "stats": "↓754 ★4.7(47)",
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 1,
+    "duration": "58.174694",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "54e53658a5feb0e4667b9f691d82f9cd7055a21230b4a3ab94a51cf12eceebe5",
+    "used": true
+  },
+  "342546": {
+    "file": "glacier/source/fs_342546_Ice-cracking.mp3",
+    "title": "Ice cracking",
+    "author": "timbreknight",
+    "page": "https://freesound.org/people/timbreknight/sounds/342546/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/342/342546_3562222-hq.mp3",
+    "downloads": 6050,
+    "stats": "↓6050 ★4.8(66)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "7.680000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "b0fc5db758c884ed597de16c9c9093d3d91741dc02891f0f02ec0485861e8546",
+    "used": true
+  },
+  "380493": {
+    "file": "glacier/source/fs_380493_SFX_Destruction_Ice_x04-wav.mp3",
+    "title": "SFX_Destruction_Ice_x04.wav",
+    "author": "Euphrosyyn",
+    "page": "https://freesound.org/people/Euphrosyyn/sounds/380493/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/380/380493_5051822-hq.mp3",
+    "downloads": 8040,
+    "stats": "↓8040 ★4.8(128)",
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "13.704000",
+    "side_data_list": [
+      {}
+    ],
+    "sha256": "5a6bf2ad0699cef3316125ae7f43c7b0f93c2fdeee723ffa33eac6b1aa13ba45",
+    "used": true
+  }
+}

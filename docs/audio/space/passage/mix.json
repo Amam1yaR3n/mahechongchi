@@ -1,0 +1,85 @@
+{
+  "first": {
+    "input_i": "-14.81",
+    "input_tp": "-1.83",
+    "input_lra": "10.90",
+    "input_thresh": "-25.45",
+    "output_i": "-15.39",
+    "output_tp": "-1.60",
+    "output_lra": "10.80",
+    "output_thresh": "-25.86",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.61"
+  },
+  "second": {
+    "input_i": "-14.56",
+    "input_tp": "-1.83",
+    "input_lra": "11.80",
+    "input_thresh": "-25.18",
+    "output_i": "-15.75",
+    "output_tp": "-3.02",
+    "output_lra": "11.80",
+    "output_thresh": "-26.37",
+    "normalization_type": "linear",
+    "target_offset": "-0.25"
+  },
+  "game": {
+    "LUFS": -20.9,
+    "LU": 15.8,
+    "dBTP": -2.2,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "33.000000"
+  },
+  "mono": {
+    "LUFS": -24.2,
+    "LU": 15.7,
+    "dBTP": -2.8
+  },
+  "preview": {
+    "LUFS": -15.7,
+    "LU": 11.8,
+    "dBTP": -3.0,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "33.000000"
+  },
+  "strike": {
+    "LUFS": -16.4,
+    "LU": 4.0,
+    "dBTP": -2.2,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "7.500000"
+  },
+  "movie": {
+    "LUFS": -15.7,
+    "LU": 11.8,
+    "dBTP": -2.6,
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "33.000000"
+  },
+  "previous": {
+    "LUFS": -16.4,
+    "LU": 3.6,
+    "dBTP": -2.0,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "7.500000"
+  },
+  "close": {
+    "LUFS": -16.4,
+    "LU": 4.1,
+    "dBTP": -2.2,
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "7.500000"
+  }
+}

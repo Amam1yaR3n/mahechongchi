@@ -1,0 +1,773 @@
+[
+  {
+    "key": "fs:133440",
+    "title": "cloth_ripping.wav",
+    "dur": "5.3s",
+    "author": "reg7783",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/133/133440_2394357-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/133/133440_2394357-hq.mp3",
+    "downloads": 7644,
+    "stats": "↓7644 ★4.8(99)",
+    "desc": "",
+    "file": "source/fs_133440_cloth_ripping-wav.mp3",
+    "sha256": "35bede68d8bfd06246dd2d2491d6ebc95454e8e1dcefd91eee719edfa1105b63",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "5.302857",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -19.1,
+    "dBTP": 1.8,
+    "page": "https://freesound.org/people/reg7783/sounds/133440/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:157300",
+    "title": "Crushed Can.wav",
+    "dur": "2.5s",
+    "author": "husky70",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/157/157300_2840087-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/157/157300_2840087-hq.mp3",
+    "downloads": 1885,
+    "stats": "↓1885 ★4.8(17)",
+    "desc": "Crushing a can. Noise Reduction used. Recorded at home by crushing a soda can on Conexant ",
+    "file": "source/fs_157300_Crushed-Can-wav.mp3",
+    "sha256": "467a7198d992dc42e23c578456121b4063b8d11725fac5f4b31ff3593bb58c9e",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "2.533878",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -17.3,
+    "dBTP": 1.0,
+    "page": "https://freesound.org/people/husky70/sounds/157300/",
+    "used_in": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:161717",
+    "title": "waterFLOSH.wav",
+    "dur": "29.7s",
+    "author": "PPWEISS",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/161/161717_720116-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/161/161717_720116-hq.mp3",
+    "downloads": 2012,
+    "stats": "↓2012 ★4.7(31)",
+    "desc": "A collage of sampled water sounds - emerging to a big splasch-gulp-whoosh and releasing wi",
+    "file": "source/fs_161717_waterFLOSH-wav.mp3",
+    "sha256": "2d650db5c7df18bd78cd4d1662def8fa5f8189e06d923deda0a729063a4b502d",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "29.753469",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -18.2,
+    "dBTP": 0.9,
+    "page": "https://freesound.org/people/PPWEISS/sounds/161717/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:257752",
+    "title": "Wooden Ship Break",
+    "dur": "4.1s",
+    "author": "Kodack",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/257/257752_2276808-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/257/257752_2276808-hq.mp3",
+    "downloads": 5386,
+    "stats": "↓5386 ★4.4(38)",
+    "desc": "Here is a simulated wooden ship colliding sound I made up Recorded with Sony HDR-PJ260V th",
+    "file": "source/fs_257752_Wooden-Ship-Break.mp3",
+    "sha256": "41a8f21db11fd3b189374116f4b076a9a457da27a9cadd6ed1b06ed693acd348",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "4.179592",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -10.4,
+    "dBTP": 5.4,
+    "page": "https://freesound.org/people/Kodack/sounds/257752/",
+    "used_in": [
+      "B"
+    ]
+  },
+  {
+    "key": "fs:320330",
+    "title": "jump into water splash sound.wav",
+    "dur": "12.8s",
+    "author": "NIkhill Kumar",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/320/320330_1589106-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/320/320330_1589106-hq.mp3",
+    "downloads": 14379,
+    "stats": "↓14379 ★4.7(123)",
+    "desc": "The sound of someone jumping in the water pool.",
+    "file": "source/fs_320330_jump-into-water-splash-sound-wav.mp3",
+    "sha256": "2a3cd23b366c7abd3cadbe88c0828fc7c78a1fe47bf0b52ea2b9c1b43a5b7a10",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "12.800000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -16.7,
+    "dBTP": -1.3,
+    "page": "https://freesound.org/people/NIkhill%20Kumar/sounds/320330/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:351422",
+    "title": "Wood crack",
+    "dur": "2.8s",
+    "author": "Diramus",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/351/351422_5690194-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/351/351422_5690194-hq.mp3",
+    "downloads": 2424,
+    "stats": "↓2424 ★4.6(35)",
+    "desc": "",
+    "file": "source/fs_351422_Wood-crack.mp3",
+    "sha256": "67d175b3d5846329ca0d98fbfa699f91987804028a6f549aca4ca812e324abef",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "2.784000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -22.6,
+    "dBTP": 1.5,
+    "page": "https://freesound.org/people/Diramus/sounds/351422/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:397620",
+    "title": "Wood Creaking.wav",
+    "dur": "60.4s",
+    "author": "laft2k",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/397/397620_2063984-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/397/397620_2063984-hq.mp3",
+    "downloads": 4474,
+    "stats": "↓4474 ★4.8(57)",
+    "desc": "Creaking sound, useful for ships or ghostly effects",
+    "file": "source/fs_397620_Wood-Creaking-wav.mp3",
+    "sha256": "2f64e0c94cf97b695578ec72010d12f5f1a6d4fafe3fe9f4029f7d2c6f3a516b",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "60.447347",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -22.9,
+    "dBTP": 2.6,
+    "page": "https://freesound.org/people/laft2k/sounds/397620/",
+    "used_in": []
+  },
+  {
+    "key": "fs:445778",
+    "title": "Metal creaking.WAV",
+    "dur": "16.2s",
+    "author": "DDT197",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/445/445778_8292592-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/445/445778_8292592-hq.mp3",
+    "downloads": 437,
+    "stats": "↓437 ★5.0(3)",
+    "desc": "",
+    "file": "source/fs_445778_Metal-creaking-WAV.mp3",
+    "sha256": "837275a7468b2541a69da65e8530e4ece15c31378d8774acd4d20e735da05a59",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "16.274286",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -33.2,
+    "dBTP": -9.3,
+    "page": "https://freesound.org/people/DDT197/sounds/445778/",
+    "used_in": [
+      "C"
+    ]
+  },
+  {
+    "key": "fs:448975",
+    "title": "flag.wav",
+    "dur": "23.0s",
+    "author": "GeorgeHopkins",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/448/448975_1920058-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/448/448975_1920058-hq.mp3",
+    "downloads": 8984,
+    "stats": "↓8984 ★4.6(97)",
+    "desc": "A flapping sound perfect for sails or flags in the wind. Recorded by flapping a rug out of",
+    "file": "source/fs_448975_flag-wav.mp3",
+    "sha256": "ef10748c95b31654d5e269f37965b2beafc7ad0b57f797b3c6f4b225b3b6f6b2",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "23.066122",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -29.7,
+    "dBTP": 2.6,
+    "page": "https://freesound.org/people/GeorgeHopkins/sounds/448975/",
+    "used_in": []
+  },
+  {
+    "key": "fs:467014",
+    "title": "Wood-break-stress.wav",
+    "dur": "105.0s",
+    "author": "audioninja001",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "downloads": 2069,
+    "stats": "↓2069 ★4.9(39)",
+    "desc": "Recorded with zoom h5 and sennheizer mk600",
+    "file": "source/fs_467014_Wood-break-stress-wav.mp3",
+    "sha256": "1de4e744718b578041b6278166bf11a8fa56a340f860627ea6633a8130b88012",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "105.064490",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -24.2,
+    "dBTP": -2.0,
+    "page": "https://freesound.org/people/audioninja001/sounds/467014/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:479071",
+    "title": "Foley_Impact_Stone_Water_01.wav",
+    "dur": "1.7s",
+    "author": "Nox_Sound",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/479/479071_9250976-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/479/479071_9250976-hq.mp3",
+    "downloads": 634,
+    "stats": "↓634 ★5.0(15)",
+    "desc": "Sound of stone impacting water. Gears: Zoom H5 File: 48khz, 24 bit, Mono, Wav.",
+    "file": "source/fs_479071_Foley_Impact_Stone_Water_01-wav.mp3",
+    "sha256": "bda71e23353072352d29d44e0615a37af8791b7c93dbc2205b5e560a1315f0cb",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "1.728000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -31.4,
+    "dBTP": -4.4,
+    "page": "https://freesound.org/people/Nox_Sound/sounds/479071/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:500008",
+    "title": "liner gangplank groaning.WAV",
+    "dur": "98.9s",
+    "author": "phonoflora",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/500/500008_401348-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/500/500008_401348-hq.mp3",
+    "downloads": 488,
+    "stats": "↓488 ★5.0(12)",
+    "desc": "The metal gangplank of a cruise liner groaning as it moves with the water and rubs against",
+    "file": "source/fs_500008_liner-gangplank-groaning-WAV.mp3",
+    "sha256": "d1988dce5de941bfcc7f8355e3a45712f20fa6c614caf4b4569fbff95a4360d0",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "98.951837",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -16.9,
+    "dBTP": 0.4,
+    "page": "https://freesound.org/people/phonoflora/sounds/500008/",
+    "used_in": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "key": "fs:504921",
+    "title": "265.wav",
+    "dur": "0.7s",
+    "author": "fiezewarthog",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/504/504921_10950637-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/504/504921_10950637-hq.mp3",
+    "downloads": 434,
+    "stats": "↓434 ★4.3(3)",
+    "desc": "Metal Crush Crash",
+    "file": "source/fs_504921_265-wav.mp3",
+    "sha256": "babd8f723e503c1f6e3a98ffe8d036b5fefa68829481bb35f8fc30650f316482",
+    "audio": {
+      "sample_rate": "22050",
+      "channels": 1,
+      "duration": "0.757551",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -22.6,
+    "dBTP": -6.4,
+    "page": "https://freesound.org/people/fiezewarthog/sounds/504921/",
+    "used_in": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:507756",
+    "title": "cloth_rip.mp3",
+    "dur": "0.5s",
+    "author": "Johnny2810",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/507/507756_9742122-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/507/507756_9742122-hq.mp3",
+    "downloads": 2187,
+    "stats": "↓2187 ★4.2(29)",
+    "desc": "Tearing cloth sound.",
+    "file": "source/fs_507756_cloth_rip-mp3.mp3",
+    "sha256": "56dcc7158ef985139f6c043bbfb95083ac3b66c5fc4768e35e742f76f91276a2",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "0.574694",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -21.3,
+    "dBTP": 3.0,
+    "page": "https://freesound.org/people/Johnny2810/sounds/507756/",
+    "used_in": []
+  },
+  {
+    "key": "fs:521950",
+    "title": "Water Impact",
+    "dur": "2.6s",
+    "author": "Kastenfrosch",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/521/521950_311243-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/521/521950_311243-hq.mp3",
+    "downloads": 536,
+    "stats": "↓536 ★4.4(14)",
+    "desc": "Muffled impact in Water / of something wet",
+    "file": "source/fs_521950_Water-Impact.mp3",
+    "sha256": "af59fde0d75c1faf2b622dd7dc90c54c833b94d1098ff1a9acc36046b71a0e19",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "2.638367",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -25.0,
+    "dBTP": -3.6,
+    "page": "https://freesound.org/people/Kastenfrosch/sounds/521950/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:529794",
+    "title": "5 meters dive.wav",
+    "dur": "11.1s",
+    "author": "bruno.auzet",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/529/529794_11519060-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/529/529794_11519060-hq.mp3",
+    "downloads": 4851,
+    "stats": "↓4851 ★4.8(76)",
+    "desc": "",
+    "file": "source/fs_529794_5-meters-dive-wav.mp3",
+    "sha256": "5df211fc32764bc738569bd2f8c58c05d1e26db93340e686f35d4062e4632c9c",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "11.160000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -26.5,
+    "dBTP": -4.2,
+    "page": "https://freesound.org/people/bruno.auzet/sounds/529794/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:543627",
+    "title": "Deep Metal Hull Scrape.mp3",
+    "dur": "89.8s",
+    "author": "belanhud",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/543/543627_11979494-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/543/543627_11979494-hq.mp3",
+    "downloads": 631,
+    "stats": "↓631 ★5.0(14)",
+    "desc": "Hull scrape",
+    "file": "source/fs_543627_Deep-Metal-Hull-Scrape-mp3.mp3",
+    "sha256": "35680dfead01422aa0f6bfa88c3f1b39d1cb2a3cdbb5dee6bb59d3bfdb0f10c7",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "89.887347",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -19.5,
+    "dBTP": 1.4,
+    "page": "https://freesound.org/people/belanhud/sounds/543627/",
+    "used_in": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "key": "fs:569694",
+    "title": "Wood Break Planks Multiple 9",
+    "dur": "1.7s",
+    "author": "Sheyvan",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/569/569694_3248005-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/569/569694_3248005-hq.mp3",
+    "downloads": 89,
+    "stats": "↓89 ★-",
+    "desc": "MixPre3 + MKH416",
+    "file": "source/fs_569694_Wood-Break-Planks-Multiple-9.mp3",
+    "sha256": "6b2c942e7370f078bc154da541d40b3427e659d22feecca5383bdf662bf26932",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "1.752000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -30.9,
+    "dBTP": -2.2,
+    "page": "https://freesound.org/people/Sheyvan/sounds/569694/",
+    "used_in": []
+  },
+  {
+    "key": "fs:589866",
+    "title": "Wooden Planks Dropping on Concrete, Breaking Wood",
+    "dur": "17.4s",
+    "author": "TheLittleCrow",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "downloads": 956,
+    "stats": "↓956 ★4.9(25)",
+    "desc": "Wooden planks getting tossed around my backyard. Recorded on an NTG-3.",
+    "file": "source/fs_589866_Wooden-Planks-Dropping-on-Concrete-Break.mp3",
+    "sha256": "deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "17.472000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -27.2,
+    "dBTP": -0.4,
+    "page": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+    "used_in": []
+  },
+  {
+    "key": "fs:616858",
+    "title": "Wood, banging, breaking (2012).wav",
+    "dur": "45.9s",
+    "author": "TRP",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/616/616858_97550-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/616/616858_97550-hq.mp3",
+    "downloads": 832,
+    "stats": "↓832 ★4.8(15)",
+    "desc": "Breaking, banging, various pieces of wood. Sony M10. 2012.",
+    "file": "source/fs_616858_Wood-banging-breaking-2012-wav.mp3",
+    "sha256": "81f08bdc8b519cd5e76b681b304167b58adcb3f76c6cdb10683ed1eda2ad83eb",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "45.888000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -24.4,
+    "dBTP": 0.8,
+    "page": "https://freesound.org/people/TRP/sounds/616858/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:624150",
+    "title": "snapped wood",
+    "dur": "1.6s",
+    "author": "markdalderup",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/624/624150_4447831-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/624/624150_4447831-hq.mp3",
+    "downloads": 728,
+    "stats": "↓728 ★3.5(24)",
+    "desc": "I combined the sound of three pieces of wood snapped in half to make a somewhat believable",
+    "file": "source/fs_624150_snapped-wood.mp3",
+    "sha256": "95ac47eb8b878e0110a738642e0807a6a6c125bba833e0da86da0d91f861a5a9",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "1.671837",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -8.7,
+    "dBTP": 3.9,
+    "page": "https://freesound.org/people/markdalderup/sounds/624150/",
+    "used_in": []
+  },
+  {
+    "key": "fs:625616",
+    "title": "Metal creaks.mp3",
+    "dur": "13.1s",
+    "author": "hannahbelle144",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/625/625616_11835707-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/625/625616_11835707-hq.mp3",
+    "downloads": 334,
+    "stats": "↓334 ★4.6(7)",
+    "desc": "",
+    "file": "source/fs_625616_Metal-creaks-mp3.mp3",
+    "sha256": "2e3a7dc9e8a35e59d18f3253df0d40dbb9b8f540a0e2123c65d003e39642fff6",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.104000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -21.6,
+    "dBTP": -3.1,
+    "page": "https://freesound.org/people/hannahbelle144/sounds/625616/",
+    "used_in": []
+  },
+  {
+    "key": "fs:705629",
+    "title": "Destruction_misc1.wav",
+    "dur": "8.5s",
+    "author": "AirwaveXV",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/705/705629_15253774-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/705/705629_15253774-hq.mp3",
+    "downloads": 1145,
+    "stats": "↓1145 ★4.7(30)",
+    "desc": "A somewhat heavy smash sound, supposedly metal, plastic, and wood objects being smashed an",
+    "file": "source/fs_705629_Destruction_misc1-wav.mp3",
+    "sha256": "8709bc192019760b6ad2518e65d38fd135395a6fa99db947951d114a5d242cff",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "8.515918",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -7.9,
+    "dBTP": 1.9,
+    "page": "https://freesound.org/people/AirwaveXV/sounds/705629/",
+    "used_in": [
+      "B"
+    ]
+  },
+  {
+    "key": "fs:859154",
+    "title": "Loud Bang Crashing Metal Chunk Dropped in Metal Dumpster",
+    "dur": "3.0s",
+    "author": "qubodup",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/859/859154_71257-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/859/859154_71257-hq.mp3",
+    "downloads": 582,
+    "stats": "↓582 ★4.5(13)",
+    "desc": "",
+    "file": "source/fs_859154_Loud-Bang-Crashing-Metal-Chunk-Dropped-i.mp3",
+    "sha256": "b5bb51ef4c2a590082f111cfdc86b4454aff7aaa3fd842d243762b0d4b3c1a7e",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "3.024000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -17.5,
+    "dBTP": -0.2,
+    "page": "https://freesound.org/people/qubodup/sounds/859154/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:870601",
+    "title": "Flag Rustle 1, Foley, Close, Active",
+    "dur": "7.1s",
+    "author": "CHallSmith",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/870/870601_18412227-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/870/870601_18412227-hq.mp3",
+    "downloads": 56,
+    "stats": "↓56 ★-",
+    "desc": "Heavy fabric fast rustling. Foley for flag in wind. Close.",
+    "file": "source/fs_870601_Flag-Rustle-1-Foley-Close-Active.mp3",
+    "sha256": "d741c81e4014e20cdac07a3568f0e5ff6bc556f930393929c9c352174cbbb1fd",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "7.128000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -26.9,
+    "dBTP": -0.8,
+    "page": "https://freesound.org/people/CHallSmith/sounds/870601/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:873248",
+    "title": "WOODBrk_Layered Cracking Thin Plywood Board Splinters x 7",
+    "dur": "17.5s",
+    "author": "harrisonlace",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/873/873248_9839964-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/873/873248_9839964-hq.mp3",
+    "downloads": 281,
+    "stats": "↓281 ★4.6(7)",
+    "desc": "broke a thin piece of plywood in my studio and layered some of the results in different wa",
+    "file": "source/fs_873248_WOODBrk_Layered-Cracking-Thin-Plywood-Bo.mp3",
+    "sha256": "20031603231c2cc6a93258cb7547c8d8077230442b3ff406ed1486b5b9590184",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "17.554286",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -22.3,
+    "dBTP": 1.8,
+    "page": "https://freesound.org/people/harrisonlace/sounds/873248/",
+    "used_in": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "key": "fs:93346",
+    "title": "Fabric Rip.wav",
+    "dur": "5.0s",
+    "author": "fotoshop",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/93/93346_428447-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/93/93346_428447-hq.mp3",
+    "downloads": 4054,
+    "stats": "↓4054 ★4.5(52)",
+    "desc": "Ripping a rag made out of an old T-shirt, recorded with a Samson CO1U condenser, unfortuna",
+    "file": "source/fs_93346_Fabric-Rip-wav.mp3",
+    "sha256": "fba5b950398b77c7e7c087fd8e094a35f78e3f4b8b015fb3617d8b8a44c71873",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "5.041633",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": -22.5,
+    "dBTP": 0.8,
+    "page": "https://freesound.org/people/fotoshop/sounds/93346/",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+]

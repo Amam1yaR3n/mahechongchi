@@ -1,0 +1,35 @@
+{
+  "AB-push-off.wav": {
+    "info": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "1.750000"
+    },
+    "LUFS_I": -19.1,
+    "dBTP": -4.5,
+    "mono_LUFS_I": -23.2
+  },
+  "AB-before-after.wav": {
+    "info": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "4.800000"
+    },
+    "LUFS_I": -20.3,
+    "dBTP": -5.4,
+    "mono_LUFS_I": -23.5
+  },
+  "AB-game.mp4": {
+    "info": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 0,
+      "duration": "12.000000"
+    },
+    "LUFS_I": -20.6,
+    "dBTP": -5.1,
+    "mono_LUFS_I": -24.0
+  }
+}

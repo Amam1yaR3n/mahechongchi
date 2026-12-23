@@ -1,0 +1,48 @@
+[
+  {
+    "key": "fs:521590",
+    "title": "Hiking Boot Footsteps on Stone",
+    "dur": "3.5s",
+    "author": "Fission9",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/521/521590_9395330-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/521/521590_9395330-hq.mp3",
+    "downloads": 11332,
+    "stats": "↓11332 ★4.8(244)",
+    "desc": "Six footsteps on stone with hiking boots. Each step is separated by about 250 ms of silenc",
+    "file": "source/fs_521590_Hiking-Boot-Footsteps-on-Stone.mp3",
+    "page": "https://freesound.org/people/Fission9/sounds/521590/",
+    "sha256": "62a89ab50b329495d917a553846795f967c76391aaed5a28419781adcd41efdf",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "3.576000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  {
+    "key": "fs:813622",
+    "title": "Footsteps - Stone, Rock, Concrete, Cement",
+    "dur": "6.7s",
+    "author": "SecureSubset",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/813/813622_16752880-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/813/813622_16752880-hq.mp3",
+    "downloads": 6213,
+    "stats": "↓6213 ★4.8(108)",
+    "desc": "Sounds of footsteps on a stone material. Recorded in a foley pit with the sennheiser MKH41",
+    "file": "source/fs_813622_Footsteps-Stone-Rock-Concrete-Cement.mp3",
+    "page": "https://freesound.org/people/SecureSubset/sounds/813622/",
+    "sha256": "096ad8bc9a4cd8b7f1cdd2526f5dc6aa49a90d996f3332a43ae58219cc5f3b30",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "6.744000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  }
+]

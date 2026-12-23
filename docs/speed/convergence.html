@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马赫冲驰 · 同速画面对比</title>
+<style>
+*{box-sizing:border-box}
+body{background:#080e1c;color:#eff3ff;margin:0;min-height:100svh;display:grid;place-items:center;font:15px/1.5 system-ui,sans-serif}
+main{width:min(94vw,1400px,calc((100svh - 136px)*1.824));min-width:min(94vw,500px)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{flex-wrap:wrap}
+@media(max-width:540px){header nav{width:100%;gap:4px}header button{flex:1;padding:6px 4px}}
+h1{font-size:clamp(17px,2vw,24px);margin:0}
+button,span{background:#121e35;color:inherit;padding:6px 14px;border:0;border-radius:6px;font:inherit}
+button{cursor:pointer}
+button[aria-pressed=true]{color:#071327;background:#91f2ff}
+figure{margin:16px 0;position:relative;aspect-ratio:1240/680;--split:38%;overflow:hidden;border-radius:10px}
+img,input,figure:after,span{position:absolute}
+img,input{width:100%;height:100%;inset:0;margin:0}
+img:first-of-type{clip-path:inset(0 calc(100% - var(--split)) 0 0);z-index:1}
+input{cursor:ew-resize;touch-action:pan-y;opacity:0;z-index:3}
+figure:after{content:"";top:0;bottom:0;left:var(--split);width:2px;background:#fff;z-index:2}
+figure:focus-within{outline:2px solid #91f2ff}
+span{top:3%;background:#070d18bf;font-size:13px;z-index:2}
+span:first-of-type{left:2%}span:last-of-type{right:2%}
+footer{flex-wrap:wrap;font-size:14px;color:#b4c6e1}
+a{color:#91f2ff;text-underline-offset:4px}
+</style>
+<main>
+<header><h1>马赫冲驰 · 同速画面对比</h1><nav aria-label="场景">
+<button aria-pressed="true" data-key="forest">林地</button>
+<button aria-pressed="false" data-key="city">城市</button>
+<button aria-pressed="false" data-key="water">海面</button>
+<button aria-pressed="false" data-key="ridge">山地</button>
+</nav></header>
+<figure>
+<img src="forest-before.jpg" alt="上版林地"><img src="forest.jpg" alt="新版林地">
+<span>上版</span><span>新版</span>
+<input type="range" min="0" max="100" value="38" aria-label="上版画面占比">
+</figure>
+<footer>左右拖动分隔线，比较近景拖影和远处景物的轮廓。<nav><a href="scenery.mp4">动态预览</a><a href="../../dist/index.html">进入游戏</a></nav></footer>
+</main>
+<script>
+const slider=document.querySelector('input')
+const labels=document.querySelectorAll('figure span')
+slider.oninput=()=>{
+  slider.parentElement.style.setProperty('--split',slider.value+'%')
+  const width=slider.clientWidth
+  labels[0].hidden=width*slider.value/100 < 60+width*.03
+  labels[1].hidden=width*(100-slider.value)/100 < 60+width*.03
+}
+slider.oninput()
+window.addEventListener('resize',slider.oninput)
+const buttons=document.querySelectorAll('button')
+for(const button of buttons)button.onclick=()=>{
+  for(const item of buttons)item.setAttribute('aria-pressed',String(item===button))
+  const [before,after]=document.images
+  before.src=button.dataset.key+'-before.jpg'
+  after.src=button.dataset.key+'.jpg'
+  before.alt='上版'+button.textContent
+  after.alt='新版'+button.textContent
+}
+</script>
+</html>

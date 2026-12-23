@@ -1,0 +1,57 @@
+{
+  "name": "tension",
+  "sources": {
+    "496836": {
+      "file": "docs/audio/turbine/source/fs_496836_Metallic-Groan.mp3",
+      "sha256": "6338c39f45ae7407ae4a388822a011e8849816549df4d74dbcd77662816a4f8c",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "9.404082",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "73678": {
+      "file": "docs/audio/giants/source/fs_73678_TollBell-wav.mp3",
+      "sha256": "b543a96bf788ac932f2dbf0a0d5fe47bad6a2ea5d23b5a56d798e8cd19f1a615",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "7.915102",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "543627": {
+      "file": "docs/audio/ships/source/fs_543627_Deep-Metal-Hull-Scrape-mp3.mp3",
+      "sha256": "35680dfead01422aa0f6bfa88c3f1b39d1cb2a3cdbb5dee6bb59d3bfdb0f10c7",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "89.887347",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "48325": {
+      "file": "docs/audio/space/passage/originals/fs_48325_SingingBowl-wav.mp3",
+      "sha256": "5904d72718efbd683e9722187336d7bc8695fabbac3e08d580c6f835f5106deb",
+      "sample_rate": "22050",
+      "channels": 2,
+      "duration": "60.055510",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -13.6,
+    -0.8
+  ],
+  "gain": -6.9,
+  "lufs": -20.5,
+  "dBTP": -7.7,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "1.520000",
+  "pcm": "90c5c1c4f7c9d8eec903304f875fdcc151e7ba586996b9aaa4cae58cf25fdd93",
+  "recipe": "124b6f8b6033ff4adbe5d9437d736140a8ee2d5e22393700e26f2986c32105c9"
+}

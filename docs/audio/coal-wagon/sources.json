@@ -1,0 +1,176 @@
+{
+  "245714": {
+    "LUFS_I": -24.6,
+    "audio": {
+      "channels": 1,
+      "duration": "3.866122",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Feedbackdesignz",
+    "dBTP": -2.3,
+    "desc": "Various metals clashing. Recorded with AKG-C414 microphone. (24bit/48khz)",
+    "downloads": 1592,
+    "dur": "3.8s",
+    "file": "turbine/source/fs_245714_Metal_Crash-wav.mp3",
+    "key": "fs:245714",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Feedbackdesignz/sounds/245714/",
+    "preview": "https://cdn.freesound.org/previews/245/245714_3601976-hq.mp3",
+    "sha256": "48de2d735d5e933c3a1b6dc6917a0414e573c60b91b7faad8cf10d7eb8ec5129",
+    "stats": "↓1592 ★4.6(12)",
+    "title": "Metal_Crash.wav",
+    "url": "https://cdn.freesound.org/previews/245/245714_3601976-hq.mp3",
+    "used": true
+  },
+  "387240": {
+    "author": "nettimato",
+    "downloads": 11106,
+    "file": "giants/source/fs_387240_chain.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/nettimato/sounds/387240/",
+    "preview": "https://cdn.freesound.org/previews/387/387240_1815993-hq.mp3",
+    "rating": "★4.6(95)",
+    "sha256": "74e8b77a267ff5c155d17cf73521a292f1f26554ee3f8c37d838aa41286fe835",
+    "title": "chain",
+    "used": true,
+    "usedBy": [
+      "airship",
+      "bell",
+      "train",
+      "wheel"
+    ]
+  },
+  "395876": {
+    "author": "jokallset",
+    "downloads": 640,
+    "file": "coal-wagon/source/fs_395876_Shoveling-coal-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/jokallset/sounds/395876/",
+    "preview": "https://cdn.freesound.org/previews/395/395876_2808036-hq.mp3",
+    "sha256": "9e378d73a907c244ede8a8a4e31ef25c14c330fd02914e2ea3f7e05e16cfd9b3",
+    "stats": "↓640 ★5.0(7)",
+    "title": "Shoveling coal.wav",
+    "used": true
+  },
+  "453333": {
+    "LUFS_I": -17.4,
+    "audio": {
+      "channels": 2,
+      "duration": "3.240000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "kyles",
+    "dBTP": -4.2,
+    "desc": "metal crank groan.flac",
+    "downloads": 1441,
+    "dur": "3.2s",
+    "file": "turbine/source/fs_453333_metal-crank-groan-flac.mp3",
+    "key": "fs:453333",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kyles/sounds/453333/",
+    "preview": "https://cdn.freesound.org/previews/453/453333_612689-hq.mp3",
+    "sha256": "3e6b3e1432e1b5a4541168e150a3639a246fd4bb81d695d3841a7acfb6b85774",
+    "stats": "↓1441 ★4.5(19)",
+    "title": "metal crank groan.flac",
+    "url": "https://cdn.freesound.org/previews/453/453333_612689-hq.mp3",
+    "used": true
+  },
+  "504156": {
+    "author": "rabbydaw",
+    "downloads": 496,
+    "file": "coal-wagon/source/fs_504156_Tsamp1_Te_Papa_Dropping_Rocks-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/rabbydaw/sounds/504156/",
+    "preview": "https://cdn.freesound.org/previews/504/504156_7708176-hq.mp3",
+    "sha256": "b421e90ffb6d32fa9d1049ac169730372ead2a6d737273a4655cda992747408d",
+    "stats": "↓496 ★5.0(3)",
+    "title": "Tsamp1_Te_Papa_Dropping_Rocks.wav",
+    "used": true
+  },
+  "556708": {
+    "LUFS_I": -15.8,
+    "audio": {
+      "channels": 2,
+      "duration": "3.082449",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "NachtmahrTV",
+    "dBTP": 0.8,
+    "desc": "punshing metal plate",
+    "downloads": 1426,
+    "dur": "3.0s",
+    "file": "turbine/source/fs_556708_Metal-Hit.mp3",
+    "key": "fs:556708",
+    "license": "CC0",
+    "page": "https://freesound.org/people/NachtmahrTV/sounds/556708/",
+    "preview": "https://cdn.freesound.org/previews/556/556708_5620304-hq.mp3",
+    "sha256": "d23c6e64d8eea0a8a9a562dd28383bf723a54cd9291a514349cef04c27fc48a4",
+    "stats": "↓1426 ★3.7(12)",
+    "title": "Metal Hit",
+    "url": "https://cdn.freesound.org/previews/556/556708_5620304-hq.mp3",
+    "used": true
+  },
+  "567251": {
+    "author": "iwanPlays",
+    "desc": "Rocks, bricks, stones falling, rolling. Made for: https://www.youtube.com/watch?v=yOEg9VbB",
+    "downloads": 9043,
+    "dur": "4.2s",
+    "file": "rock/raw/fs_567251_Stones-Falling.mp3",
+    "key": "fs:567251",
+    "license": "CC0",
+    "page": "https://freesound.org/people/iwanPlays/sounds/567251/",
+    "preview": "https://cdn.freesound.org/previews/567/567251_7108319-hq.mp3",
+    "sha256": "591a2edf260c2d5a59af34f41f9d0920a901a0c97f009f9d8687b3b7e37dc24a",
+    "stats": "↓9043 ★4.8(134)",
+    "title": "Stones Falling",
+    "url": "https://cdn.freesound.org/previews/567/567251_7108319-hq.mp3",
+    "used": true
+  },
+  "570004": {
+    "LUFS_I": -27.9,
+    "audio": {
+      "channels": 1,
+      "duration": "6.984000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Sheyvan",
+    "dBTP": -5.0,
+    "desc": "MixPre3 + MKH416",
+    "downloads": 345,
+    "dur": "6.9s",
+    "file": "turbine/source/fs_570004_Metal-Door-Slam-Heavy-Reverb-1.mp3",
+    "key": "fs:570004",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Sheyvan/sounds/570004/",
+    "preview": "https://cdn.freesound.org/previews/570/570004_3248005-hq.mp3",
+    "sha256": "e9d25e61aa598db1871219481352e1717bf47e112497e0a276777bc03190dc81",
+    "stats": "↓345 ★4.9(7)",
+    "title": "Metal Door Slam Heavy Reverb 1",
+    "url": "https://cdn.freesound.org/previews/570/570004_3248005-hq.mp3",
+    "used": true
+  },
+  "746473": {
+    "author": "OutbreakProtocol",
+    "downloads": 300,
+    "file": "coal-wagon/source/fs_746473_Dropping-Rock-1.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/OutbreakProtocol/sounds/746473/",
+    "preview": "https://cdn.freesound.org/previews/746/746473_15607324-hq.mp3",
+    "sha256": "b3f1ad6e4c089b9ffd6197848084ef1685e2e224fc3fb8b02429bd36ea76f555",
+    "stats": "↓300 ★4.2(5)",
+    "title": "Dropping Rock 1",
+    "used": true
+  }
+}

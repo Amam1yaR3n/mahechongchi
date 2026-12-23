@@ -1,0 +1,61 @@
+[
+  {
+    "id": 257700,
+    "title": "RUNNING 1.wav",
+    "author": "vmgraw",
+    "page": "https://freesound.org/people/vmgraw/sounds/257700/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/257/257700_4028838-hq.mp3",
+    "downloads": 5580,
+    "startSeconds": [
+      0.965,
+      1.276,
+      1.602,
+      1.934,
+      2.254,
+      2.597,
+      2.895,
+      3.207
+    ],
+    "durationSeconds": 0.16
+  },
+  {
+    "id": 470126,
+    "title": "Concrete Sneaker Run Exterior",
+    "author": "roman2343",
+    "page": "https://freesound.org/people/roman2343/sounds/470126/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/470/470126_2210212-hq.mp3",
+    "downloads": 576,
+    "startSeconds": [
+      6.661,
+      6.93,
+      7.189,
+      7.45,
+      7.698,
+      7.975,
+      8.23
+    ],
+    "durationSeconds": 0.15
+  },
+  {
+    "id": 476697,
+    "title": "footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav",
+    "author": "EricsSoundschmiede",
+    "page": "https://freesound.org/people/EricsSoundschmiede/sounds/476697/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/476/476697_1106446-hq.mp3",
+    "downloads": 1498,
+    "startSeconds": [
+      54.684,
+      54.978,
+      55.3,
+      55.614,
+      55.906,
+      56.243,
+      56.537,
+      56.817
+    ],
+    "durationSeconds": 0.2
+  }
+]

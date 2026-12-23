@@ -1,0 +1,57 @@
+{
+  "name": "breakout",
+  "sources": {
+    "350750": {
+      "file": "docs/audio/rock/raw/fs_350750_stonehit1-wav.mp3",
+      "sha256": "3395dc9a8b8c554d7316d1995f6c44fb053d128c5bb8f4456bd5f166d6cb58df",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.552653",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "560510": {
+      "file": "docs/audio/pressure/source/fs_560510_Explosion_Debris_Short_Stereo-wav.mp3",
+      "sha256": "1dc08bbb882a0e2d1539d3cab76455eba444efc4016c9fd9607e1af256bbc909",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.536000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "563765": {
+      "file": "docs/audio/space/passage/originals/fs_563765_Fire-Auto-car-on-fire.mp3",
+      "sha256": "6e93733141b2ed0ad468aed617eacb664538bbac2dc783b09667713c6bce62c5",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "18.168000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "625740": {
+      "file": "docs/audio/glacier/source/fs_625740_Foley_Natural_Ice_Breaking_Sequence_Ster.mp3",
+      "sha256": "388b6988c4cc021bbecce195e2c067edf721fd245064c4a895f4c03d54b16ff1",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "43.440000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -22.9,
+    -6.5
+  ],
+  "gain": 0.5,
+  "lufs": -22.4,
+  "dBTP": -6.0,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "0.316000",
+  "pcm": "9d3d6170015a6064b160d7ee0535dafd5b8340aca40a767d276ad8e9f529a77f",
+  "recipe": "7128a72f6b37fb29949b8a48504fa291c21d171e2357f6f7a8227dec92da2859"
+}

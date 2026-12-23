@@ -1,0 +1,47 @@
+{
+  "name": "comet",
+  "sources": {
+    "199395": {
+      "file": "docs/audio/sandstorm/source/fs_199395_sand-slide-on-glass-FF676-aif.mp3",
+      "sha256": "d4ebf52203a5d3564f8cf6d22dffd3b7e635c4b0ec72e8d91c6de9a297839e83",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "9.648000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "625740": {
+      "file": "docs/audio/glacier/source/fs_625740_Foley_Natural_Ice_Breaking_Sequence_Ster.mp3",
+      "sha256": "388b6988c4cc021bbecce195e2c067edf721fd245064c4a895f4c03d54b16ff1",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "43.440000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "621138": {
+      "file": "docs/audio/glacier/source/fs_621138_Ice_Bending_01-flac.mp3",
+      "sha256": "59b56f21fd5ac539bc1b5ec1323ebe8ac0e86ea3f7a1ce31ceff729d1aa4ca5d",
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "0.480000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -28.1,
+    -6.9
+  ],
+  "gain": -3.1,
+  "lufs": -31.3,
+  "dBTP": -10.1,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "1.460000",
+  "pcm": "6f6e97b3568a239a8518a2760b65262115ee446ff0a1fc936d47afa933a9986c",
+  "recipe": "0297ccb54159c25617760561a10a156c72f79da845ad1458f8122edebeb0df07"
+}

@@ -1,0 +1,47 @@
+{
+  "name": "pulsar",
+  "sources": {
+    "73678": {
+      "file": "docs/audio/giants/source/fs_73678_TollBell-wav.mp3",
+      "sha256": "b543a96bf788ac932f2dbf0a0d5fe47bad6a2ea5d23b5a56d798e8cd19f1a615",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "7.915102",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "350750": {
+      "file": "docs/audio/rock/raw/fs_350750_stonehit1-wav.mp3",
+      "sha256": "3395dc9a8b8c554d7316d1995f6c44fb053d128c5bb8f4456bd5f166d6cb58df",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.552653",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "94024": {
+      "file": "docs/audio/giants/source/fs_94024_BurmaBell-aif.mp3",
+      "sha256": "fa752a0d9ede31dca08de2c1060d4c848b5c0f3460b4f8cc6458b7371460bfc7",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "5.955918",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -16.3,
+    -2.5
+  ],
+  "gain": -11.2,
+  "lufs": -27.5,
+  "dBTP": -13.7,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "1.410000",
+  "pcm": "fc50c6fb1b08f5afccb5684ed7e7a6db546042b4fdcb525066d087113ae93f22",
+  "recipe": "b6542c673d92d0ab1c6955d5061b817ebc465e1b75cf43131fb8b8b4745aeec2"
+}

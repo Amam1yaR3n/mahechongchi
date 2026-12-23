@@ -1,0 +1,166 @@
+[
+  {
+    "label": "A",
+    "id": 545681,
+    "title": "RUNNING ON GRASS.wav",
+    "author": "Bandslam33",
+    "page": "https://freesound.org/people/Bandslam33/sounds/545681/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/545/545681_6182900-hq.mp3",
+    "downloads": 546,
+    "startSeconds": [
+      3.212,
+      3.573,
+      3.943,
+      4.302,
+      4.652,
+      5.012,
+      5.373,
+      5.732
+    ],
+    "durationSeconds": 0.17,
+    "audition": {
+      "file": "preview/A.wav",
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "highPassHz": null,
+      "gainDb": 22.4,
+      "lufs": -29,
+      "truePeakDbtp": -6.9
+    }
+  },
+  {
+    "label": "B",
+    "id": 491485,
+    "title": "29pasos corriendo en cesped.wav",
+    "author": "fabianacarmonas",
+    "page": "https://freesound.org/people/fabianacarmonas/sounds/491485/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/491/491485_10618610-hq.mp3",
+    "downloads": 211,
+    "startSeconds": [
+      1.003,
+      1.208,
+      1.415,
+      1.619,
+      1.816,
+      2.018,
+      2.224,
+      2.429
+    ],
+    "durationSeconds": 0.17,
+    "audition": {
+      "file": "preview/B.wav",
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "highPassHz": 75,
+      "gainDb": 23.2,
+      "lufs": -29,
+      "truePeakDbtp": -5.1
+    }
+  },
+  {
+    "label": "C",
+    "id": 556042,
+    "title": "Footsteps_Mountain_Boots_Grass_Mono.wav",
+    "author": "Nox_Sound",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/556042/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/556/556042_9250976-hq.mp3",
+    "downloads": 3485,
+    "startSeconds": [
+      26.146,
+      26.573,
+      27.003,
+      27.461,
+      27.912,
+      29.198,
+      29.601,
+      30.023
+    ],
+    "durationSeconds": 0.218,
+    "audition": {
+      "file": "preview/C.wav",
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "highPassHz": null,
+      "gainDb": 12.7,
+      "lufs": -29,
+      "truePeakDbtp": -2.8
+    }
+  },
+  {
+    "label": "D",
+    "id": 781080,
+    "title": "running on wet grass",
+    "author": "saangosu",
+    "page": "https://freesound.org/people/saangosu/sounds/781080/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/781/781080_13216015-hq.mp3",
+    "downloads": 647,
+    "startSeconds": [
+      0.267,
+      0.558,
+      0.841,
+      1.129,
+      1.411,
+      1.686,
+      1.964,
+      2.212
+    ],
+    "durationSeconds": 0.223,
+    "audition": {
+      "file": "preview/D.wav",
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "highPassHz": null,
+      "gainDb": 3,
+      "lufs": -29,
+      "truePeakDbtp": -4.3
+    }
+  }
+]

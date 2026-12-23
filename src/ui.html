@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>马赫冲驰 · 超光速奔跑</title><meta name="theme-color" content="#161c32"><link rel="icon" href="data:,">
+<style>
+/* The first screen is independent of the atlas and the game bundle. */
+#loading {
+  position: fixed; inset: 0; z-index: 10; display: grid; place-items: center;
+  color: #fff; background: radial-gradient(ellipse at 50% 56%, #25355a, #161c32 75%);
+  font: 500 13px/1.5 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  touch-action: none; user-select: none; pointer-events: none;
+}
+#screen { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; }
+#loading > div { width: min(70vw, 320px); }
+#loading strong {
+  display: flex; align-items: center; justify-content: center; gap: .24em;
+  font-size: clamp(30px, 6vw, 42px); font-weight: 900; letter-spacing: .04em;
+  transform: skewX(-11deg); margin-bottom: 24px;
+}
+#loading svg { width: 1.45em; fill: #ffda56; stroke: none; transform: skewX(11deg); }
+#loadTrack { height: 4px; background: #ffffff30; border-radius: 4px; overflow: hidden; }
+#loadTrack::before {
+  content: ''; display: block; height: 100%; background: #ffda56;
+  transform-origin: left; transform: scaleX(var(--progress, .32));
+}
+#loadTrack:not([aria-valuenow])::before { animation: sweep 1.1s infinite ease-in-out; }
+@media (prefers-reduced-motion: no-preference) {
+  #loadTrack[aria-valuenow]:not([aria-valuenow="100"])::before { transition: transform .13s ease-out; }
+}
+@keyframes sweep {
+  from { transform: translateX(-32%) scaleX(.32) }
+  to { transform: translateX(100%) scaleX(.32) }
+}
+@media (prefers-reduced-motion: reduce) {
+  #loadTrack:not([aria-valuenow])::before { animation: none; }
+}
+#loading p { display: flex; justify-content: space-between; margin: 10px 0 0; color: #c8d4ee; }
+#loading output { font-variant-numeric: tabular-nums; }
+#error:not([hidden]) { position: fixed; inset: 0; z-index: 11; display: grid; place-items: center;
+  background: #161c32; color: white; text-align: center; padding: 32px; }
+</style></head>
+<body>
+<div id="loading">
+  <div>
+    <strong><svg viewBox="0 0 64 40" aria-hidden="true"><circle cx="44" cy="20" r="18"/><path d="M6 12 43 5 33 13ZM0 23 39 16 34 23ZM9 32 40 26 39 32Z"/></svg>马赫冲驰</strong>
+    <div id="loadTrack" role="progressbar" aria-label="游戏加载进度" aria-describedby="loadStage"></div>
+    <p><span id="loadStage">加载游戏</span><output id="loadPercent" aria-hidden="true"></output></p>
+  </div>
+</div>
+<div id="error" role="alert" hidden>游戏加载失败，请刷新页面重试。</div>
+<canvas id="screen" aria-label="马赫冲驰"></canvas>
+<script>
+// Capture on the permanent canvas, even before the main bundle arrives.
+// A released or cancelled press must never be replayed at startup.
+;(function (canvas) {
+  let held = null
+  const clear = () => { held = null }
+  canvas.onpointerdown = e => {
+    if (held || e.button !== 0 || !e.isPrimary) return
+    canvas.setPointerCapture(e.pointerId)
+    held = e
+  }
+  canvas.onpointermove = e => {
+    if (held?.pointerId !== e.pointerId) return
+    held = e.buttons & 1 ? e : null
+  }
+  canvas.onpointerup = canvas.onpointercancel = canvas.onlostpointercapture = e => {
+    if (held?.pointerId === e.pointerId) clear()
+  }
+  window.addEventListener('blur', clear)
+  document.addEventListener('visibilitychange', clear)
+  canvas.takeHeldPointer = () => {
+    window.removeEventListener('blur', clear)
+    document.removeEventListener('visibilitychange', clear)
+    delete canvas.takeHeldPointer
+    return held && canvas.hasPointerCapture(held.pointerId) ? held : null
+  }
+})(document.getElementById('screen'))
+</script>
+<link rel="stylesheet" href="./assets/style.css" onerror="document.getElementById('error').hidden=false">
+<div id="shade"></div>
+<main id="hud" inert>
+  <nav><button id="audio" aria-label="关闭声音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14"/><path class="muted" d="m16 10 5 5m-5 0 5-5"/></svg></button>
+  <button id="pause" aria-label="暂停与设置"><svg viewBox="0 0 24 24"><path d="M8.5 5v14M15.5 5v14" stroke-width="4"/></svg></button></nav>
+  <div id="eraPanel">
+    <section id="timeline" aria-label="时代进度">
+      <div id="eraHeading"><strong id="epoch">现代</strong></div>
+      <div id="charge" aria-label="加速至光速"><div id="chargeFill"></div></div>
+      <div id="date"></div>
+    </section>
+  </div>
+  <section class="speed">
+    <div><b id="velocity">0</b> <em id="unit">km/h</em></div>
+    <small id="elapsed" role="timer" aria-label="奔跑用时">00:00</small>
+  </section>
+  <section id="hint"><svg viewBox="0 0 36 26"><path d="m3 21 15-9 15 9M3 12l15-9 15 9"/></svg><strong id="prompt"></strong><span id="keys"></span></section>
+</main>
+<dialog id="menu">
+ <h1>暂停</h1>
+ <div class="setting"><span>渲染精度</span><select id="quality" aria-label="渲染精度"><option value="auto">自动</option><option value="low">流畅</option><option value="high">高清</option></select></div>
+ <button class="record-link" id="collection" aria-haspopup="dialog" aria-controls="album">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5c0 10-12 10-12 0zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 4v5m-5 0h10"/></svg>
+  速度成就 <span id="total"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+ </button>
+ <button class="record-link" id="destruction" aria-haspopup="dialog" aria-controls="records">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h10l-4 6 5 4-6 7H4zM19 4h2v6h-6zM20 14v7h-6z"/></svg>
+  破坏统计 <small id="playerHint"></small><span id="brokenTotal"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+ </button>
+ <button id="resume">继续</button><button id="restart">重新开始</button>
+</dialog>
+<dialog class="collection" id="album" aria-labelledby="albumTitle">
+  <div class="album-head">
+    <h2 id="albumTitle">速度成就</h2><span id="score"></span>
+    <button class="close" id="closeAlbum" aria-label="返回暂停菜单" autofocus><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="progress" aria-hidden="true"><div id="track"></div></div>
+  <ol id="awardList" tabindex="0" aria-label="成就列表"></ol>
+  <small id="sync" role="status"></small>
+</dialog>
+<dialog class="collection" id="records" aria-labelledby="recordsTitle">
+  <div class="album-head">
+    <h2 id="recordsTitle">破坏统计</h2><span id="brokenScore"></span>
+    <button class="close" id="closeRecords" aria-label="返回暂停菜单" autofocus><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <small id="countRule">只统计整体破坏，每个物体只计一次。</small>
+  <div id="breakdown" tabindex="0" aria-label="各类破坏记录"></div>
+  <div class="record-footer">
+    <select id="player" aria-label="切换本机玩家及存档" hidden></select>
+    <small id="recordsSync" role="status"></small>
+  </div>
+</dialog>
+<script defer src="./assets/game.js" onerror="document.getElementById('error').hidden=false"></script></body></html>

@@ -1,0 +1,619 @@
+{
+  "sources": {
+    "222884": {
+      "file": "source/222884.mp3",
+      "title": "Digger smashing concrete (edited)",
+      "author": "peridactyloptrix",
+      "page": "https://freesound.org/people/peridactyloptrix/sounds/222884/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/222/222884_2737063-hq.mp3",
+      "reportedDownloads": 468
+    },
+    "270300": {
+      "file": "source/270300.mp3",
+      "title": "Concrete demolition",
+      "author": "AugustSandberg",
+      "page": "https://freesound.org/people/AugustSandberg/sounds/270300/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/270/270300_1934171-hq.mp3",
+      "reportedDownloads": 327
+    },
+    "522098": {
+      "file": "source/522098.mp3",
+      "title": "Concrete SMASH",
+      "author": "magnuswaker",
+      "page": "https://freesound.org/people/magnuswaker/sounds/522098/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/522/522098_11537497-hq.mp3",
+      "reportedDownloads": "1.0K"
+    },
+    "522099": {
+      "file": "source/522099.mp3",
+      "title": "Concrete SMASH 2",
+      "author": "magnuswaker",
+      "page": "https://freesound.org/people/magnuswaker/sounds/522099/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/522/522099_11537497-hq.mp3",
+      "reportedDownloads": "6.0K"
+    },
+    "567701": {
+      "file": "source/567701.mp3",
+      "title": "Foley_Rocks_Stones_Impacts_Mono.wav",
+      "author": "Nox_Sound",
+      "page": "https://freesound.org/people/Nox_Sound/sounds/567701/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/567/567701_9250976-hq.mp3",
+      "reportedDownloads": "1.1K"
+    },
+    "703248": {
+      "file": "source/703248.mp3",
+      "title": "Fall debris (crash)",
+      "author": "xkeril",
+      "page": "https://freesound.org/people/xkeril/sounds/703248/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/703/703248_13504080-hq.mp3",
+      "reportedDownloads": 913
+    }
+  },
+  "variants": [
+    {
+      "label": "A",
+      "takes": [
+        {
+          "layers": [
+            {
+              "id": 522099,
+              "startSeconds": 0,
+              "durationSeconds": 0.58,
+              "gainDb": -10,
+              "rate": 1.04,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.185,
+              "highpassHz": 57,
+              "lowpassHz": 10200
+            },
+            {
+              "id": 567701,
+              "startSeconds": 12.389,
+              "durationSeconds": 0.54,
+              "gainDb": -10,
+              "rate": 1,
+              "delayMs": 12,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 567701,
+              "startSeconds": 4.098,
+              "durationSeconds": 0.54,
+              "gainDb": -14,
+              "rate": 0.93,
+              "delayMs": 119,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            }
+          ],
+          "levelDb": 3.0,
+          "lufs": -24.8,
+          "truePeakDbtp": -4.4
+        },
+        {
+          "layers": [
+            {
+              "id": 522098,
+              "startSeconds": 0,
+              "durationSeconds": 0.58,
+              "gainDb": -12,
+              "rate": 1.02,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.185,
+              "highpassHz": 57,
+              "lowpassHz": 10200
+            },
+            {
+              "id": 567701,
+              "startSeconds": 32.425,
+              "durationSeconds": 0.54,
+              "gainDb": -8,
+              "rate": 0.93,
+              "delayMs": 6,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 567701,
+              "startSeconds": 27.436,
+              "durationSeconds": 0.54,
+              "gainDb": -14,
+              "rate": 1,
+              "delayMs": 99,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            }
+          ],
+          "levelDb": 2.2,
+          "lufs": -25.3,
+          "truePeakDbtp": -4.4
+        },
+        {
+          "layers": [
+            {
+              "id": 522099,
+              "startSeconds": 0,
+              "durationSeconds": 0.58,
+              "gainDb": -10,
+              "rate": 0.935,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.185,
+              "highpassHz": 57,
+              "lowpassHz": 10200
+            },
+            {
+              "id": 567701,
+              "startSeconds": 16.497,
+              "durationSeconds": 0.54,
+              "gainDb": -8,
+              "rate": 1.09,
+              "delayMs": 9,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 567701,
+              "startSeconds": 4.098,
+              "durationSeconds": 0.54,
+              "gainDb": -12,
+              "rate": 1,
+              "delayMs": 162,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            }
+          ],
+          "levelDb": 2.2,
+          "lufs": -24.7,
+          "truePeakDbtp": -5.7
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "takes": [
+        {
+          "layers": [
+            {
+              "id": 222884,
+              "startSeconds": 7.41,
+              "durationSeconds": 0.41,
+              "gainDb": -10,
+              "rate": 1,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.16,
+              "highpassHz": 43,
+              "lowpassHz": 2000
+            },
+            {
+              "id": 567701,
+              "startSeconds": 32.425,
+              "durationSeconds": 0.54,
+              "gainDb": -8,
+              "rate": 1,
+              "delayMs": 5,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 703248,
+              "startSeconds": 0.023,
+              "durationSeconds": 0.65,
+              "gainDb": -7,
+              "rate": 1.06,
+              "delayMs": 49,
+              "fadeInSeconds": 0.012,
+              "fadeOutSeconds": 0.225,
+              "highpassHz": 95,
+              "lowpassHz": 9600
+            }
+          ],
+          "levelDb": -1.3,
+          "lufs": -24.7,
+          "truePeakDbtp": -7.4
+        },
+        {
+          "layers": [
+            {
+              "id": 222884,
+              "startSeconds": 14.26,
+              "durationSeconds": 0.41,
+              "gainDb": -9,
+              "rate": 1,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.16,
+              "highpassHz": 43,
+              "lowpassHz": 2000
+            },
+            {
+              "id": 567701,
+              "startSeconds": 12.389,
+              "durationSeconds": 0.54,
+              "gainDb": -7,
+              "rate": 0.93,
+              "delayMs": 8,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 703248,
+              "startSeconds": 0.167,
+              "durationSeconds": 0.65,
+              "gainDb": -7,
+              "rate": 1.02,
+              "delayMs": 58,
+              "fadeInSeconds": 0.012,
+              "fadeOutSeconds": 0.225,
+              "highpassHz": 95,
+              "lowpassHz": 9600
+            }
+          ],
+          "levelDb": -0.5,
+          "lufs": -24.7,
+          "truePeakDbtp": -8.7
+        },
+        {
+          "layers": [
+            {
+              "id": 222884,
+              "startSeconds": 3.685,
+              "durationSeconds": 0.41,
+              "gainDb": -9,
+              "rate": 1.1,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.16,
+              "highpassHz": 43,
+              "lowpassHz": 2000
+            },
+            {
+              "id": 567701,
+              "startSeconds": 4.098,
+              "durationSeconds": 0.54,
+              "gainDb": -8,
+              "rate": 1,
+              "delayMs": 12,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 703248,
+              "startSeconds": 0.055,
+              "durationSeconds": 0.65,
+              "gainDb": -7,
+              "rate": 1.12,
+              "delayMs": 27,
+              "fadeInSeconds": 0.012,
+              "fadeOutSeconds": 0.225,
+              "highpassHz": 95,
+              "lowpassHz": 9600
+            }
+          ],
+          "levelDb": 0.1,
+          "lufs": -24.7,
+          "truePeakDbtp": -7.2
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "takes": [
+        {
+          "layers": [
+            {
+              "id": 270300,
+              "startSeconds": 15.167,
+              "durationSeconds": 0.149,
+              "gainDb": 4,
+              "rate": 0.95,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.072,
+              "highpassHz": 42,
+              "lowpassHz": 640
+            },
+            {
+              "id": 567701,
+              "startSeconds": 4.098,
+              "durationSeconds": 0.54,
+              "gainDb": -11,
+              "rate": 1,
+              "delayMs": 9,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 522098,
+              "startSeconds": 0,
+              "durationSeconds": 0.58,
+              "gainDb": -15,
+              "rate": 0.82,
+              "delayMs": 17,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.185,
+              "highpassHz": 57,
+              "lowpassHz": 10200
+            },
+            {
+              "id": 703248,
+              "startSeconds": 0.025,
+              "durationSeconds": 0.65,
+              "gainDb": -6,
+              "rate": 0.84,
+              "delayMs": 82,
+              "fadeInSeconds": 0.012,
+              "fadeOutSeconds": 0.225,
+              "highpassHz": 95,
+              "lowpassHz": 9600
+            },
+            {
+              "id": 567701,
+              "startSeconds": 16.497,
+              "durationSeconds": 0.54,
+              "gainDb": -12,
+              "rate": 0.9,
+              "delayMs": 152,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            }
+          ],
+          "levelDb": -1.6,
+          "lufs": -24.7,
+          "truePeakDbtp": -5.7
+        },
+        {
+          "layers": [
+            {
+              "id": 270300,
+              "startSeconds": 15.167,
+              "durationSeconds": 0.149,
+              "gainDb": 3,
+              "rate": 1.06,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.072,
+              "highpassHz": 42,
+              "lowpassHz": 640
+            },
+            {
+              "id": 567701,
+              "startSeconds": 12.389,
+              "durationSeconds": 0.54,
+              "gainDb": -12,
+              "rate": 1,
+              "delayMs": 3,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 522099,
+              "startSeconds": 0,
+              "durationSeconds": 0.58,
+              "gainDb": -13,
+              "rate": 0.88,
+              "delayMs": 9,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.185,
+              "highpassHz": 57,
+              "lowpassHz": 10200
+            },
+            {
+              "id": 703248,
+              "startSeconds": 0.105,
+              "durationSeconds": 0.65,
+              "gainDb": -6,
+              "rate": 0.91,
+              "delayMs": 54,
+              "fadeInSeconds": 0.012,
+              "fadeOutSeconds": 0.225,
+              "highpassHz": 95,
+              "lowpassHz": 9600
+            },
+            {
+              "id": 567701,
+              "startSeconds": 32.425,
+              "durationSeconds": 0.54,
+              "gainDb": -10,
+              "rate": 0.9,
+              "delayMs": 176,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            }
+          ],
+          "levelDb": -1.3,
+          "lufs": -24.8,
+          "truePeakDbtp": -4.4
+        },
+        {
+          "layers": [
+            {
+              "id": 270300,
+              "startSeconds": 15.167,
+              "durationSeconds": 0.149,
+              "gainDb": 4,
+              "rate": 0.9,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.072,
+              "highpassHz": 42,
+              "lowpassHz": 640
+            },
+            {
+              "id": 567701,
+              "startSeconds": 32.425,
+              "durationSeconds": 0.54,
+              "gainDb": -11,
+              "rate": 1,
+              "delayMs": 0,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            },
+            {
+              "id": 522098,
+              "startSeconds": 0,
+              "durationSeconds": 0.58,
+              "gainDb": -15,
+              "rate": 0.89,
+              "delayMs": 31,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.185,
+              "highpassHz": 57,
+              "lowpassHz": 10200
+            },
+            {
+              "id": 703248,
+              "startSeconds": 0.156,
+              "durationSeconds": 0.65,
+              "gainDb": -6,
+              "rate": 0.87,
+              "delayMs": 68,
+              "fadeInSeconds": 0.012,
+              "fadeOutSeconds": 0.225,
+              "highpassHz": 95,
+              "lowpassHz": 9600
+            },
+            {
+              "id": 567701,
+              "startSeconds": 12.389,
+              "durationSeconds": 0.54,
+              "gainDb": -11,
+              "rate": 0.98,
+              "delayMs": 130,
+              "fadeInSeconds": 0.003,
+              "fadeOutSeconds": 0.115,
+              "highpassHz": 125,
+              "lowpassHz": 9500
+            }
+          ],
+          "levelDb": -1.0,
+          "lufs": -24.7,
+          "truePeakDbtp": -4.7
+        }
+      ]
+    }
+  ],
+  "sampleRate": 24000,
+  "channels": 1,
+  "encoding": "s16le",
+  "framesPerTake": 16320,
+  "fadeOutStartSeconds": 0.51,
+  "fadeOutDurationSeconds": 0.17,
+  "towerPcm": {
+    "originalSha256": "14813bb8e1fcf75c79fcd8672e2a3a5343d2916cb2e3f77fa25893dc582de74a",
+    "bodyOffsetBytes": 21120,
+    "bodyLengthBytes": 97920
+  },
+  "scene": {
+    "gainDb": 0.84,
+    "events": [
+      0.7,
+      2.3,
+      2.72,
+      3.15
+    ],
+    "sourceTake": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "glassTake": [
+      2,
+      1,
+      2,
+      1
+    ]
+  },
+  "solo": {
+    "order": [
+      "old",
+      "A",
+      "B",
+      "C"
+    ],
+    "timesSeconds": [
+      0.2,
+      1.6,
+      3.0,
+      4.4
+    ],
+    "gainDb": -1.63
+  },
+  "previews": [
+    {
+      "file": "preview/A.wav",
+      "lufs": -25.9,
+      "truePeakDbtp": -4.5,
+      "duration": 4.5
+    },
+    {
+      "file": "preview/B.wav",
+      "lufs": -25.8,
+      "truePeakDbtp": -7.3,
+      "duration": 4.5
+    },
+    {
+      "file": "preview/C.wav",
+      "lufs": -26.1,
+      "truePeakDbtp": -4.8,
+      "duration": 4.5
+    },
+    {
+      "file": "preview/body-old-ABC.wav",
+      "lufs": -24.8,
+      "truePeakDbtp": -4.6,
+      "duration": 5.6
+    },
+    {
+      "file": "preview/city-old-ABC.wav",
+      "lufs": -26.3,
+      "truePeakDbtp": -4.5,
+      "duration": 6.2
+    },
+    {
+      "file": "preview/old.wav",
+      "lufs": -25.6,
+      "truePeakDbtp": -6.3,
+      "duration": 4.5
+    }
+  ]
+}

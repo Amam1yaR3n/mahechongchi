@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+/releases/
+/dist-debug/
+
+# 生产构建与打包副本
+/dist/
+/mahechongchi-toy.zip
+__pycache__/
+*.py[cod]
+
+# 本地演示视频、音效试听与外部录音原件。游戏运行所需音效在 src/ 中。
+/docs/**/*.mp4
+/docs/audio/**/*.wav
+/docs/audio/**/*.mp3

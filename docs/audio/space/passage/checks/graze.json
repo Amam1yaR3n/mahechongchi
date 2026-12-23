@@ -1,0 +1,57 @@
+{
+  "name": "graze",
+  "sources": {
+    "350750": {
+      "file": "docs/audio/rock/raw/fs_350750_stonehit1-wav.mp3",
+      "sha256": "3395dc9a8b8c554d7316d1995f6c44fb053d128c5bb8f4456bd5f166d6cb58df",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.552653",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "543627": {
+      "file": "docs/audio/ships/source/fs_543627_Deep-Metal-Hull-Scrape-mp3.mp3",
+      "sha256": "35680dfead01422aa0f6bfa88c3f1b39d1cb2a3cdbb5dee6bb59d3bfdb0f10c7",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "89.887347",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "567249": {
+      "file": "docs/audio/rock/raw/fs_567249_Bricks-Stones-Rocks-Gravel-Falling.mp3",
+      "sha256": "6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "4.231837",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "563765": {
+      "file": "docs/audio/space/passage/originals/fs_563765_Fire-Auto-car-on-fire.mp3",
+      "sha256": "6e93733141b2ed0ad468aed617eacb664538bbac2dc783b09667713c6bce62c5",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "18.168000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -16.7,
+    -4.0
+  ],
+  "gain": -5.1,
+  "lufs": -21.8,
+  "dBTP": -9.1,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "1.230000",
+  "pcm": "b61df64dbf56be584c6fc4ea568fcaf6af1b5c4b984c7287ff6b6fde6c703f94",
+  "recipe": "d8dc5bf5ff181cb37461212ef7cb175c3454f3d11889e7bc9552fcba847bf5b8"
+}

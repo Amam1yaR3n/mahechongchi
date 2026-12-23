@@ -1,0 +1,414 @@
+{
+  "215162": {
+    "title": "thud.wav",
+    "author": "OtisJames",
+    "downloads": 34867,
+    "license": "CC0",
+    "page": "https://freesound.org/people/OtisJames/sounds/215162/",
+    "preview": "https://cdn.freesound.org/previews/215/215162_4027196-hq.mp3",
+    "file": "giants/source/fs_215162_thud-wav.mp3",
+    "sha256": "75bdc3c309fd2403a6f3091d79b9a8bb5ed49762a957e7f6704999be8020d31f",
+    "usedBy": [
+      "mammoth.hit",
+      "mammoth.land",
+      "marine.hit",
+      "marine.side",
+      "pterosaur.hit",
+      "sauropod.hit",
+      "sauropod.land"
+    ]
+  },
+  "457531": {
+    "title": "Dinosaur falls to the ground",
+    "author": "Breviceps",
+    "downloads": 6274,
+    "license": "CC0",
+    "page": "https://freesound.org/people/Breviceps/sounds/457531/",
+    "preview": "https://cdn.freesound.org/previews/457/457531_9159316-hq.mp3",
+    "file": "giants/source/fs_457531_Dinosaur-falls-to-the-ground.mp3",
+    "sha256": "c358a76e53f50ae549161b6f995be5b7a594df8132875d2fc5550b3afc1912b8",
+    "usedBy": [
+      "mammoth.hit",
+      "mammoth.land",
+      "marine.land",
+      "sauropod.land"
+    ]
+  },
+  "819668": {
+    "title": "Elephant sound",
+    "author": "ikbenraar",
+    "downloads": 816,
+    "license": "CC0",
+    "page": "https://freesound.org/people/ikbenraar/sounds/819668/",
+    "preview": "https://cdn.freesound.org/previews/819/819668_754558-hq.mp3",
+    "file": "mammoth/source/fs_819668_Elephant-sound.mp3",
+    "sha256": "35377ebab5e773539e089b93dbcd1cfd7693939040357c02eb0710cb4cd84d5a",
+    "usedBy": [
+      "mammoth.hit"
+    ]
+  },
+  "167080": {
+    "title": "JM_IMPACT_01c - Snow on cement.wav",
+    "author": "Julien_Matthey",
+    "downloads": 3862,
+    "license": "CC0",
+    "page": "https://freesound.org/people/Julien_Matthey/sounds/167080/",
+    "preview": "https://cdn.freesound.org/previews/167/167080_1535323-hq.mp3",
+    "file": "wildlife/source/fs_167080_JM_IMPACT_01c-Snow-on-cement-wav.mp3",
+    "sha256": "02629d97260b854a55ab2554e904b44a9bd947381f1bdec585fc2aa0aaaa2a6d",
+    "usedBy": [
+      "mammoth.hit"
+    ]
+  },
+  "543385": {
+    "title": "FOOT_STEPS_SNOW_HEAVY.wav",
+    "author": "alexo400",
+    "downloads": 3545,
+    "license": "CC0",
+    "page": "https://freesound.org/people/alexo400/sounds/543385/",
+    "preview": "https://cdn.freesound.org/previews/543/543385_9067890-hq.mp3",
+    "file": "wildlife/source/fs_543385_FOOT_STEPS_SNOW_HEAVY-wav.mp3",
+    "sha256": "b70c714b71c7a3954b96db7634f5b295738700892ec036d5e43a5af3b789fe18",
+    "usedBy": [
+      "mammoth.land",
+      "mammoth.lift"
+    ]
+  },
+  "730959": {
+    "title": "Heavy Whoosh",
+    "author": "SoundBiterSFX",
+    "downloads": 1324,
+    "license": "CC0",
+    "page": "https://freesound.org/people/SoundBiterSFX/sounds/730959/",
+    "preview": "https://cdn.freesound.org/previews/730/730959_15857333-hq.mp3",
+    "file": "turbine/source/fs_730959_Heavy-Whoosh.mp3",
+    "sha256": "4fcd399e968a623ad49ca0e0ad4a09401aef3363c71e97e76f3281effe41ca33",
+    "usedBy": [
+      "mammoth.lift",
+      "marine.lift",
+      "pterosaur.land",
+      "pterosaur.lift",
+      "sauropod.lift"
+    ]
+  },
+  "148873": {
+    "title": "Voice elephant.mp3",
+    "author": "vataaa",
+    "downloads": 31630,
+    "license": "CC0",
+    "page": "https://freesound.org/people/vataaa/sounds/148873/",
+    "preview": "https://cdn.freesound.org/previews/148/148873_2378499-hq.mp3",
+    "file": "mammoth/source/fs_148873_Voice-elephant-mp3.mp3",
+    "sha256": "bbbf27a710a4557de0e67b70249c6c2a28a497c18aa402e609f132257e0dba56",
+    "usedBy": []
+  },
+  "510490": {
+    "title": "eleaudio.m4a",
+    "author": "bkyte",
+    "downloads": 2277,
+    "license": "CC0",
+    "page": "https://freesound.org/people/bkyte/sounds/510490/",
+    "preview": "https://cdn.freesound.org/previews/510/510490_11157736-hq.mp3",
+    "file": "mammoth/source/fs_510490_eleaudio-m4a.mp3",
+    "sha256": "a510a13733f460c5a19feaff3873c270dab47cf8815b7b1b32f090a0673ebbda",
+    "usedBy": [
+      "mammoth.lift"
+    ]
+  },
+  "775014": {
+    "title": "Snow - Collapse and fall",
+    "author": "Vrymaa",
+    "downloads": 679,
+    "license": "CC0",
+    "page": "https://freesound.org/people/Vrymaa/sounds/775014/",
+    "preview": "https://cdn.freesound.org/previews/775/775014_13973196-hq.mp3",
+    "file": "snow-wall/source/fs_775014_Snow-Collapse-and-fall.mp3",
+    "sha256": "72230532557810b48c27bf61e84664995767020da0658b1ff2763d3c444ccf66",
+    "usedBy": [
+      "mammoth.land"
+    ]
+  },
+  "450847": {
+    "title": "sled inuit drag across snow.wav",
+    "author": "kyles",
+    "downloads": 1078,
+    "license": "CC0",
+    "page": "https://freesound.org/people/kyles/sounds/450847/",
+    "preview": "https://cdn.freesound.org/previews/450/450847_612689-hq.mp3",
+    "file": "snow-wall/source/fs_450847_sled-inuit-drag-across-snow-wav.mp3",
+    "sha256": "7f410ad3118268931bc72f95f63bd7133f62bdd9d2809e3d96a21d50564be58d",
+    "usedBy": [
+      "mammoth.land"
+    ]
+  },
+  "504626": {
+    "title": "BODY FALL - V HVY - DIRT",
+    "author": "leonelmail",
+    "downloads": 16964,
+    "license": "CC0",
+    "page": "https://freesound.org/people/leonelmail/sounds/504626/",
+    "preview": "https://cdn.freesound.org/previews/504/504626_4437257-hq.mp3",
+    "file": "wildlife/source/fs_504626_BODY-FALL-V-HVY-DIRT.mp3",
+    "sha256": "336a44d95279173764073a9b2d4d7e12f4167cfb0c1ad5c58e316895e129c6bb",
+    "usedBy": [
+      "sauropod.hit",
+      "sauropod.land"
+    ]
+  },
+  "507066": {
+    "title": "Alien or Dinosaur Sounds",
+    "author": "swinning",
+    "downloads": 850,
+    "license": "CC0",
+    "page": "https://freesound.org/people/swinning/sounds/507066/",
+    "preview": "https://cdn.freesound.org/previews/507/507066_8032644-hq.mp3",
+    "file": "dinosaur/source/fs_507066_Alien-or-Dinosaur-Sounds.mp3",
+    "sha256": "bfb799702434d082534fad0e1cd184c284674b058e1e73809202c310621d1c77",
+    "usedBy": [
+      "sauropod.hit",
+      "sauropod.lift"
+    ]
+  },
+  "643924": {
+    "title": "brachiosaurus breying",
+    "author": "Nerdwizard78",
+    "downloads": 208,
+    "license": "CC0",
+    "page": "https://freesound.org/people/Nerdwizard78/sounds/643924/",
+    "preview": "https://cdn.freesound.org/previews/643/643924_14149539-hq.mp3",
+    "file": "dinosaur/source/fs_643924_brachiosaurus-breying.mp3",
+    "sha256": "690c199b35908961c70de637886e40d0fa17c074eb4aef9b043af08895129411",
+    "usedBy": [
+      "sauropod.hit",
+      "sauropod.lift"
+    ]
+  },
+  "59315": {
+    "title": "looking_in_bushes.wav",
+    "author": "vibe_crc",
+    "downloads": 6876,
+    "license": "CC0",
+    "page": "https://freesound.org/people/vibe_crc/sounds/59315/",
+    "preview": "https://cdn.freesound.org/previews/59/59315_333536-hq.mp3",
+    "file": "wildlife/source/fs_59315_looking_in_bushes-wav.mp3",
+    "sha256": "353e8f1baaae858b760eb7735a1803021db8cfb58bf714adaa1abe419ee62e49",
+    "usedBy": [
+      "sauropod.land",
+      "sauropod.lift"
+    ]
+  },
+  "157818": {
+    "title": "grazer_call.wav",
+    "author": "slugzilla",
+    "downloads": 1630,
+    "license": "CC0",
+    "page": "https://freesound.org/people/slugzilla/sounds/157818/",
+    "preview": "https://cdn.freesound.org/previews/157/157818_1330135-hq.mp3",
+    "file": "dinosaur/source/fs_157818_grazer_call-wav.mp3",
+    "sha256": "caf9b1b52207c470caca11a17866f743180502f5906e5f3f3fe25ef05e55af18",
+    "usedBy": [
+      "sauropod.lift"
+    ]
+  },
+  "495117": {
+    "title": "Wet Splat 2.mp3",
+    "author": "nebulasnails",
+    "downloads": 4241,
+    "license": "CC0",
+    "page": "https://freesound.org/people/nebulasnails/sounds/495117/",
+    "preview": "https://cdn.freesound.org/previews/495/495117_2723982-hq.mp3",
+    "file": "wildlife/source/fs_495117_Wet-Splat-2-mp3.mp3",
+    "sha256": "7d46e327cd6a44c1e3741f4b1145e06925fb2fbfd834b65ba15d4f25f4079562",
+    "usedBy": [
+      "marine.hit"
+    ]
+  },
+  "495118": {
+    "title": "Wet Splat 1.mp3",
+    "author": "nebulasnails",
+    "downloads": 4481,
+    "license": "CC0",
+    "page": "https://freesound.org/people/nebulasnails/sounds/495118/",
+    "preview": "https://cdn.freesound.org/previews/495/495118_2723982-hq.mp3",
+    "file": "wildlife/source/fs_495118_Wet-Splat-1-mp3.mp3",
+    "sha256": "626d0a6691406d7a3ccab18db7fb54beaefd2e3b0969975757a99a61182d510f",
+    "usedBy": [
+      "marine.hit"
+    ]
+  },
+  "161717": {
+    "title": "waterFLOSH.wav",
+    "author": "PPWEISS",
+    "downloads": 2012,
+    "license": "CC0",
+    "page": "https://freesound.org/people/PPWEISS/sounds/161717/",
+    "preview": "https://cdn.freesound.org/previews/161/161717_720116-hq.mp3",
+    "file": "ships/source/fs_161717_waterFLOSH-wav.mp3",
+    "sha256": "2d650db5c7df18bd78cd4d1662def8fa5f8189e06d923deda0a729063a4b502d",
+    "usedBy": [
+      "marine.dive",
+      "marine.head",
+      "marine.hit",
+      "marine.land"
+    ]
+  },
+  "320345": {
+    "title": "Dino Hiss Dragon Roar",
+    "author": "999999990",
+    "downloads": 11204,
+    "license": "CC0",
+    "page": "https://freesound.org/people/999999990/sounds/320345/",
+    "preview": "https://cdn.freesound.org/previews/320/320345_5286377-hq.mp3",
+    "file": "giants/source/fs_320345_Dino-Hiss-Dragon-Roar.mp3",
+    "sha256": "a064c92bd5cca56b6eaa9f10e07bf309bc234b7801873005ee45d36c206efea0",
+    "usedBy": [
+      "marine.hit",
+      "marine.lift"
+    ]
+  },
+  "637823": {
+    "title": "splash body dive into water pool.flac",
+    "author": "kyles",
+    "downloads": 3064,
+    "license": "CC0",
+    "page": "https://freesound.org/people/kyles/sounds/637823/",
+    "preview": "https://cdn.freesound.org/previews/637/637823_612689-hq.mp3",
+    "file": "wildlife/source/fs_637823_splash-body-dive-into-water-pool-flac.mp3",
+    "sha256": "d16b1702b352d61d29853fe78875254dfa884826feebbf1f5a198b72f64ade8e",
+    "usedBy": [
+      "marine.dive",
+      "marine.head",
+      "marine.hit",
+      "marine.land",
+      "marine.lift",
+      "marine.side"
+    ]
+  },
+  "529794": {
+    "title": "5 meters dive.wav",
+    "author": "bruno.auzet",
+    "downloads": 4851,
+    "license": "CC0",
+    "page": "https://freesound.org/people/bruno.auzet/sounds/529794/",
+    "preview": "https://cdn.freesound.org/previews/529/529794_11519060-hq.mp3",
+    "file": "ships/source/fs_529794_5-meters-dive-wav.mp3",
+    "sha256": "5df211fc32764bc738569bd2f8c58c05d1e26db93340e686f35d4062e4632c9c",
+    "usedBy": [
+      "marine.head",
+      "marine.lift"
+    ]
+  },
+  "436792": {
+    "title": "Large Splash",
+    "author": "roboroo",
+    "downloads": 3817,
+    "license": "CC0",
+    "page": "https://freesound.org/people/roboroo/sounds/436792/",
+    "preview": "https://cdn.freesound.org/previews/436/436792_3206727-hq.mp3",
+    "file": "giants/source/fs_436792_Large-Splash.mp3",
+    "sha256": "4c0903419998f01c1108d34e5277975c81b3d88f0c40ee3916f0ae64cf22fa2d",
+    "usedBy": [
+      "marine.land",
+      "marine.side"
+    ]
+  },
+  "378262": {
+    "title": "rock splash.wav",
+    "author": "13GPanska_Kubinova_Karolina",
+    "downloads": 870,
+    "license": "CC0",
+    "page": "https://freesound.org/people/13GPanska_Kubinova_Karolina/sounds/378262/",
+    "preview": "https://cdn.freesound.org/previews/378/378262_7019769-hq.mp3",
+    "file": "turbine/source/fs_378262_rock-splash-wav.mp3",
+    "sha256": "d4549799b44104cbc4847127a56421e78531e47b1bfa9df4f81d19bf691e8ee1",
+    "usedBy": [
+      "marine.dive",
+      "marine.head",
+      "marine.side"
+    ]
+  },
+  "539823": {
+    "title": "Bubbles 001.wav",
+    "author": "ristooooo1",
+    "downloads": 7857,
+    "license": "CC0",
+    "page": "https://freesound.org/people/ristooooo1/sounds/539823/",
+    "preview": "https://cdn.freesound.org/previews/539/539823_6205597-hq.mp3",
+    "file": "giants/source/fs_539823_Bubbles-001-wav.mp3",
+    "sha256": "c83007f52922d9cd8d7c07fb1c95f62bb5cdede07190634f431c0ec306387030",
+    "usedBy": [
+      "marine.head"
+    ]
+  },
+  "389634": {
+    "title": "Wing Flap 1.wav",
+    "author": "_stubb",
+    "downloads": 12395,
+    "license": "CC0",
+    "page": "https://freesound.org/people/_stubb/sounds/389634/",
+    "preview": "https://cdn.freesound.org/previews/389/389634_6068748-hq.mp3",
+    "file": "wildlife/source/fs_389634_Wing-Flap-1-wav.mp3",
+    "sha256": "85d82180e54266d33b48a6ef3b45a107b28eaffee17deb68ce11761d9f402b38",
+    "usedBy": [
+      "pterosaur.hit",
+      "pterosaur.land",
+      "pterosaur.lift"
+    ]
+  },
+  "708641": {
+    "title": "Dinosaur call",
+    "author": "Alessandrobraz",
+    "downloads": 690,
+    "license": "CC0",
+    "page": "https://freesound.org/people/Alessandrobraz/sounds/708641/",
+    "preview": "https://cdn.freesound.org/previews/708/708641_13644178-hq.mp3",
+    "file": "dinosaur/source/fs_708641_Dinosaur-call.mp3",
+    "sha256": "cec0d631fbfd146e91a4ecf55330630386203f2065605fd5164498f6d92a3f73",
+    "usedBy": [
+      "pterosaur.hit",
+      "pterosaur.lift"
+    ]
+  },
+  "870601": {
+    "title": "Flag Rustle 1, Foley, Close, Active",
+    "author": "CHallSmith",
+    "downloads": 56,
+    "license": "CC0",
+    "page": "https://freesound.org/people/CHallSmith/sounds/870601/",
+    "preview": "https://cdn.freesound.org/previews/870/870601_18412227-hq.mp3",
+    "file": "ships/source/fs_870601_Flag-Rustle-1-Foley-Close-Active.mp3",
+    "sha256": "d741c81e4014e20cdac07a3568f0e5ff6bc556f930393929c9c352174cbbb1fd",
+    "usedBy": [
+      "pterosaur.hit",
+      "pterosaur.lift"
+    ]
+  },
+  "596541": {
+    "title": "Large Wings Flapping - Foley.wav",
+    "author": "tothrec2",
+    "downloads": 3607,
+    "license": "CC0",
+    "page": "https://freesound.org/people/tothrec2/sounds/596541/",
+    "preview": "https://cdn.freesound.org/previews/596/596541_9801597-hq.mp3",
+    "file": "wildlife/source/fs_596541_Large-Wings-Flapping-Foley-wav.mp3",
+    "sha256": "22e512fa3cf1654ca112c39818a4c87dff191c1d916e845bce1baa503d231580",
+    "usedBy": [
+      "pterosaur.hit",
+      "pterosaur.land"
+    ]
+  },
+  "389633": {
+    "title": "Wing Flap 2.wav",
+    "author": "_stubb",
+    "downloads": 4836,
+    "license": "CC0",
+    "page": "https://freesound.org/people/_stubb/sounds/389633/",
+    "preview": "https://cdn.freesound.org/previews/389/389633_6068748-hq.mp3",
+    "file": "wildlife/source/fs_389633_Wing-Flap-2-wav.mp3",
+    "sha256": "bbd6ea224effe8c81020cac4da768e296cd8ee4fec69401b48ba237628d98daf",
+    "usedBy": [
+      "pterosaur.land",
+      "pterosaur.lift"
+    ]
+  }
+}

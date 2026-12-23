@@ -1,0 +1,289 @@
+{
+  "109360": {
+    "author": "SoundCollectah",
+    "downloads": 9273,
+    "file": "rock/raw/fs_109360_stone-falls-and-breaks-low-pitch-aiff.mp3",
+    "format": "48000,2,4.632000",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -29.6,
+      -0.0
+    ],
+    "page": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "sha256": "e4527bd8cec2045f4d84fad1cb59c34c295ad748d62c538256ccf134799056aa",
+    "source": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "stats": "↓9273 ★4.5(76)",
+    "used": true
+  },
+  "188206": {
+    "audio": {
+      "channels": 1,
+      "duration": "34.056000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "SpliceSound",
+    "desc": "Dropping a heavy metal pole on solid wood floor",
+    "downloads": 1733,
+    "dur": "34.0s",
+    "file": "foley/pole/source/fs_188206_Metal-pole-dropping-set-down-metal-ring-.mp3",
+    "key": "fs:188206",
+    "license": "CC0",
+    "page": "https://freesound.org/people/SpliceSound/sounds/188206/",
+    "preview": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "sha256": "3f0b99f29d0022ef55c40a7b56d0622bf8d15d25a72388e65c609277d74ce792",
+    "stats": "↓1733 ★4.4(17)",
+    "title": "Metal pole, dropping, set down, metal ring.wav",
+    "url": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "used": true
+  },
+  "268055": {
+    "author": "jobel0092",
+    "downloads": 1664,
+    "file": "rock/raw/fs_268055_two-large-cobblestone-blocks.mp3",
+    "format": "44100,2,18.181224",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -24.5,
+      -0.7
+    ],
+    "page": "https://freesound.org/people/jobel0092/sounds/268055/",
+    "sha256": "082112bfd653f639461ad528fe9cc270922c1257e090ca340e7a9edd4651dcb8",
+    "source": "https://freesound.org/people/jobel0092/sounds/268055/",
+    "stats": "↓1664 ★4.6(17)",
+    "used": true
+  },
+  "268056": {
+    "LUFS_I": "-17.1",
+    "audio": {
+      "channels": 2,
+      "duration": "34.847347",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "jobel0092",
+    "dBTP": "0.1",
+    "desc": "",
+    "downloads": 2146,
+    "dur": "34.8s",
+    "file": "snow-wall/source/fs_268056_metal-shovel-into-icy-snow.mp3",
+    "key": "fs:268056",
+    "license": "CC0",
+    "page": "https://freesound.org/people/jobel0092/sounds/268056/",
+    "preview": "https://cdn.freesound.org/previews/268/268056_2795042-hq.mp3",
+    "sha256": "2b177a6f6f6f20871612990cb5a86d59d9152b4567321cc17d6e4556caf423c5",
+    "stats": "↓2146 ★4.8(31)",
+    "title": "metal shovel into icy snow",
+    "url": "https://cdn.freesound.org/previews/268/268056_2795042-hq.mp3",
+    "used": true,
+    "used_in": []
+  },
+  "350750": {
+    "author": "aerror",
+    "downloads": 930,
+    "file": "rock/raw/fs_350750_stonehit1-wav.mp3",
+    "format": "44100,2,3.552653",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -22.1,
+      -0.2
+    ],
+    "page": "https://freesound.org/people/aerror/sounds/350750/",
+    "sha256": "3395dc9a8b8c554d7316d1995f6c44fb053d128c5bb8f4456bd5f166d6cb58df",
+    "source": "https://freesound.org/people/aerror/sounds/350750/",
+    "stats": "↓930 ★4.8(18)",
+    "used": true
+  },
+  "395876": {
+    "author": "jokallset",
+    "downloads": 640,
+    "file": "coal-wagon/source/fs_395876_Shoveling-coal-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/jokallset/sounds/395876/",
+    "preview": "https://cdn.freesound.org/previews/395/395876_2808036-hq.mp3",
+    "sha256": "9e378d73a907c244ede8a8a4e31ef25c14c330fd02914e2ea3f7e05e16cfd9b3",
+    "stats": "↓640 ★5.0(7)",
+    "title": "Shoveling coal.wav",
+    "used": true
+  },
+  "467014": {
+    "LUFS_I": -24.2,
+    "audio": {
+      "channels": 2,
+      "duration": "105.064490",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "audioninja001",
+    "dBTP": -5.0,
+    "desc": "Recorded with zoom h5 and sennheizer mk600",
+    "downloads": 2069,
+    "dur": "105.0s",
+    "file": "ancient/source/fs_467014_Wood-break-stress-wav.mp3",
+    "key": "fs:467014",
+    "license": "CC0",
+    "page": "https://freesound.org/people/audioninja001/sounds/467014/",
+    "preview": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "sha256": "1de4e744718b578041b6278166bf11a8fa56a340f860627ea6633a8130b88012",
+    "stats": "↓2069 ★4.9(39)",
+    "title": "Wood-break-stress.wav",
+    "url": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "used": true
+  },
+  "467301": {
+    "LUFS_I": "-48.0",
+    "audio": {
+      "channels": 2,
+      "duration": "4.493061",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "XfiXy8",
+    "dBTP": "-30.3",
+    "desc": "Sand sliding out of shovel onto more sand. recordists Peter Brucker / recorded 4/21/2019 /",
+    "downloads": 1293,
+    "dur": "4.5s",
+    "file": "sandstorm/source/fs_467301_Sand-slidding-out-of-shovel-slowly-wav.mp3",
+    "key": "fs:467301",
+    "license": "CC0",
+    "page": "https://freesound.org/people/XfiXy8/sounds/467301/",
+    "preview": "https://cdn.freesound.org/previews/467/467301_9895957-hq.mp3",
+    "sha256": "61dd59225df596e04c74ff46557178a53593e28fc8bcb28d4196ff23fd20f26e",
+    "stats": "↓1293 ★4.8(20)",
+    "title": "Sand slidding out of shovel slowly.wav",
+    "url": "https://cdn.freesound.org/previews/467/467301_9895957-hq.mp3",
+    "used": true
+  },
+  "504156": {
+    "author": "rabbydaw",
+    "downloads": 496,
+    "file": "coal-wagon/source/fs_504156_Tsamp1_Te_Papa_Dropping_Rocks-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/rabbydaw/sounds/504156/",
+    "preview": "https://cdn.freesound.org/previews/504/504156_7708176-hq.mp3",
+    "sha256": "b421e90ffb6d32fa9d1049ac169730372ead2a6d737273a4655cda992747408d",
+    "stats": "↓496 ★5.0(3)",
+    "title": "Tsamp1_Te_Papa_Dropping_Rocks.wav",
+    "used": true
+  },
+  "512243": {
+    "author": "NeoSpica",
+    "downloads": 8659,
+    "file": "rock/raw/fs_512243_Rock-Smash.mp3",
+    "format": "48000,2,8.952000",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -16.9,
+      1.2
+    ],
+    "page": "https://freesound.org/people/NeoSpica/sounds/512243/",
+    "sha256": "1626b73acf51ed2dc86667bca72a7e0a916c0e0baf33768ca8a6bb1509abfe6a",
+    "source": "https://freesound.org/people/NeoSpica/sounds/512243/",
+    "stats": "↓8659 ★4.8(130)",
+    "used": true
+  },
+  "567249": {
+    "author": "iwanPlays",
+    "downloads": 16399,
+    "file": "rock/raw/fs_567249_Bricks-Stones-Rocks-Gravel-Falling.mp3",
+    "format": "44100,2,4.231837",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -16.5,
+      -1.2
+    ],
+    "page": "https://freesound.org/people/iwanPlays/sounds/567249/",
+    "sha256": "6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4",
+    "source": "https://freesound.org/people/iwanPlays/sounds/567249/",
+    "stats": "↓16399 ★4.8(254)",
+    "used": true
+  },
+  "567251": {
+    "author": "iwanPlays",
+    "downloads": 9043,
+    "file": "rock/raw/fs_567251_Stones-Falling.mp3",
+    "format": "44100,2,4.231837",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -14.9,
+      -0.9
+    ],
+    "page": "https://freesound.org/people/iwanPlays/sounds/567251/",
+    "sha256": "591a2edf260c2d5a59af34f41f9d0920a901a0c97f009f9d8687b3b7e37dc24a",
+    "source": "https://freesound.org/people/iwanPlays/sounds/567251/",
+    "stats": "↓9043 ★4.8(134)",
+    "used": true
+  },
+  "589866": {
+    "LUFS_I": -27.2,
+    "audio": {
+      "channels": 1,
+      "duration": "17.472000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "TheLittleCrow",
+    "dBTP": -0.4,
+    "desc": "Wooden planks getting tossed around my backyard. Recorded on an NTG-3.",
+    "downloads": 956,
+    "dur": "17.4s",
+    "file": "ancient/source/fs_589866_Wooden-Planks-Dropping-on-Concrete-Break.mp3",
+    "key": "fs:589866",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+    "preview": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "sha256": "deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e",
+    "stats": "↓956 ★4.9(25)",
+    "title": "Wooden Planks Dropping on Concrete, Breaking Wood",
+    "url": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "used": true
+  },
+  "676730": {
+    "LUFS_I": -22.1,
+    "audio": {
+      "channels": 2,
+      "duration": "44.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "obbus",
+    "dBTP": -0.1,
+    "desc": "Hammers and mallets on wood beams, planks and timbers",
+    "downloads": 265,
+    "dur": "44.0s",
+    "file": "ancient/source/fs_676730_Wooden-Impacts-aiff.mp3",
+    "key": "fs:676730",
+    "license": "CC0",
+    "page": "https://freesound.org/people/obbus/sounds/676730/",
+    "preview": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "sha256": "349a4c40077bdf33affed5c3052c46312794f18dc24ee45a5bab8849eff6b8e9",
+    "stats": "↓265 ★4.6(8)",
+    "title": "Wooden Impacts.aiff",
+    "url": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "used": true
+  },
+  "746473": {
+    "author": "OutbreakProtocol",
+    "downloads": 300,
+    "file": "coal-wagon/source/fs_746473_Dropping-Rock-1.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/OutbreakProtocol/sounds/746473/",
+    "preview": "https://cdn.freesound.org/previews/746/746473_15607324-hq.mp3",
+    "sha256": "b3f1ad6e4c089b9ffd6197848084ef1685e2e224fc3fb8b02429bd36ea76f555",
+    "stats": "↓300 ★4.2(5)",
+    "title": "Dropping Rock 1",
+    "used": true
+  }
+}

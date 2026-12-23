@@ -1,0 +1,228 @@
+{
+  "1x": {
+    "seconds": 3957.017,
+    "age": 7,
+    "rows": [
+      {
+        "name": "现代",
+        "steps": {
+          "citySteps": 2020,
+          "grassSteps": 405,
+          "ridgeSteps": 111,
+          "beachSteps": 33,
+          "seaSteps": 1242,
+          "desertSteps": 103
+        },
+        "land": {
+          "ridgeSteps": 20,
+          "beachSteps": 2,
+          "desertSteps": 27,
+          "grassSteps": 85,
+          "citySteps": 44,
+          "seaSteps": 22
+        }
+      },
+      {
+        "name": "工业时代",
+        "steps": {
+          "citySteps": 1736,
+          "beachSteps": 31,
+          "seaSteps": 838,
+          "grassSteps": 210,
+          "ridgeSteps": 46,
+          "desertSteps": 18
+        },
+        "land": {
+          "seaSteps": 16,
+          "ridgeSteps": 6,
+          "citySteps": 23,
+          "grassSteps": 41,
+          "desertSteps": 11
+        }
+      },
+      {
+        "name": "古代",
+        "steps": {
+          "seaSteps": 1039,
+          "beachSteps": 24,
+          "citySteps": 1289,
+          "grassSteps": 290,
+          "ridgeSteps": 71,
+          "desertSteps": 14
+        },
+        "land": {
+          "seaSteps": 18,
+          "citySteps": 28,
+          "ridgeSteps": 15,
+          "grassSteps": 51,
+          "desertSteps": 11,
+          "beachSteps": 1
+        }
+      },
+      {
+        "name": "冰河时代",
+        "steps": {
+          "snowSteps": 2006,
+          "iceSteps": 744
+        },
+        "land": {
+          "snowSteps": 109,
+          "iceSteps": 16
+        }
+      },
+      {
+        "name": "恐龙时代",
+        "steps": {
+          "grassSteps": 1878,
+          "seaSteps": 868,
+          "ridgeSteps": 59,
+          "beachSteps": 18
+        },
+        "land": {
+          "grassSteps": 72,
+          "ridgeSteps": 16,
+          "seaSteps": 19,
+          "beachSteps": 1
+        }
+      },
+      {
+        "name": "远古地球",
+        "steps": {
+          "seaSteps": 971,
+          "beachSteps": 35,
+          "ashSteps": 1614,
+          "ridgeSteps": 90
+        },
+        "land": {
+          "ashSteps": 100,
+          "ridgeSteps": 12,
+          "seaSteps": 21,
+          "beachSteps": 2
+        }
+      },
+      {
+        "name": "原始地球",
+        "steps": {
+          "basaltSteps": 2674
+        },
+        "land": {
+          "basaltSteps": 138
+        }
+      },
+      {
+        "name": "宇宙",
+        "steps": {},
+        "land": {}
+      }
+    ]
+  },
+  "24x": {
+    "seconds": 185.0,
+    "age": 7,
+    "rows": [
+      {
+        "name": "现代",
+        "steps": {
+          "citySteps": 85,
+          "grassSteps": 18,
+          "ridgeSteps": 9,
+          "seaSteps": 69,
+          "beachSteps": 3,
+          "desertSteps": 7
+        },
+        "land": {
+          "grassSteps": 3,
+          "ridgeSteps": 1,
+          "seaSteps": 2,
+          "desertSteps": 4,
+          "citySteps": 1
+        }
+      },
+      {
+        "name": "工业时代",
+        "steps": {
+          "citySteps": 98,
+          "desertSteps": 5,
+          "beachSteps": 1,
+          "seaSteps": 23,
+          "grassSteps": 2,
+          "ridgeSteps": 1
+        },
+        "land": {
+          "desertSteps": 3,
+          "grassSteps": 2,
+          "citySteps": 2,
+          "ridgeSteps": 2
+        }
+      },
+      {
+        "name": "古代",
+        "steps": {
+          "citySteps": 65,
+          "beachSteps": 6,
+          "seaSteps": 62,
+          "desertSteps": 1,
+          "grassSteps": 2,
+          "ridgeSteps": 1
+        },
+        "land": {
+          "citySteps": 2,
+          "desertSteps": 4,
+          "grassSteps": 1,
+          "seaSteps": 1
+        }
+      },
+      {
+        "name": "冰河时代",
+        "steps": {
+          "snowSteps": 90,
+          "iceSteps": 24
+        },
+        "land": {
+          "snowSteps": 12,
+          "iceSteps": 1
+        }
+      },
+      {
+        "name": "恐龙时代",
+        "steps": {
+          "grassSteps": 48,
+          "seaSteps": 86,
+          "ridgeSteps": 5,
+          "beachSteps": 2
+        },
+        "land": {
+          "grassSteps": 4,
+          "seaSteps": 1
+        }
+      },
+      {
+        "name": "远古地球",
+        "steps": {
+          "ashSteps": 52,
+          "beachSteps": 2,
+          "seaSteps": 79,
+          "ridgeSteps": 2
+        },
+        "land": {
+          "ashSteps": 6,
+          "seaSteps": 2
+        }
+      },
+      {
+        "name": "原始地球",
+        "steps": {
+          "basaltSteps": 154
+        },
+        "land": {
+          "basaltSteps": 5
+        }
+      },
+      {
+        "name": "宇宙",
+        "steps": {},
+        "land": {}
+      }
+    ]
+  }
+}

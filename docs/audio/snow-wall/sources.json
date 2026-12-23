@@ -1,0 +1,333 @@
+[
+  {
+    "key": "fs:268056",
+    "title": "metal shovel into icy snow",
+    "dur": "34.8s",
+    "author": "jobel0092",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/268/268056_2795042-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/268/268056_2795042-hq.mp3",
+    "downloads": 2146,
+    "stats": "↓2146 ★4.8(31)",
+    "desc": "",
+    "page": "https://freesound.org/people/jobel0092/sounds/268056/",
+    "file": "source/fs_268056_metal-shovel-into-icy-snow.mp3",
+    "used_in": [],
+    "sha256": "2b177a6f6f6f20871612990cb5a86d59d9152b4567321cc17d6e4556caf423c5",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "34.847347",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-17.1",
+    "dBTP": "0.1"
+  },
+  {
+    "key": "fs:379331",
+    "title": "skyiing.wav",
+    "dur": "7.8s",
+    "author": "13FPanska_Marval_Lukas",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/379/379331_7020229-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/379/379331_7020229-hq.mp3",
+    "downloads": 2943,
+    "stats": "↓2943 ★4.2(22)",
+    "desc": "Skiing in mountains",
+    "page": "https://freesound.org/people/13FPanska_Marval_Lukas/sounds/379331/",
+    "file": "source/fs_379331_skyiing-wav.mp3",
+    "used_in": [],
+    "sha256": "ff806796a7bef83e0125233fae256f62cb86d12e377696a3a8275945b6693dad",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "7.824000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-24.2",
+    "dBTP": "-13.7"
+  },
+  {
+    "key": "fs:450847",
+    "title": "sled inuit drag across snow.wav",
+    "dur": "11.3s",
+    "author": "kyles",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/450/450847_612689-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/450/450847_612689-hq.mp3",
+    "downloads": 1078,
+    "stats": "↓1078 ★4.8(13)",
+    "desc": "sled inuit drag across snow",
+    "page": "https://freesound.org/people/kyles/sounds/450847/",
+    "file": "source/fs_450847_sled-inuit-drag-across-snow-wav.mp3",
+    "used_in": [
+      "B",
+      "C"
+    ],
+    "sha256": "7f410ad3118268931bc72f95f63bd7133f62bdd9d2809e3d96a21d50564be58d",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "11.376000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-21.5",
+    "dBTP": "-5.7"
+  },
+  {
+    "key": "fs:454213",
+    "title": "swirling winter wind gusty grains sand.flac",
+    "dur": "113.5s",
+    "author": "kyles",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/454/454213_612689-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/454/454213_612689-hq.mp3",
+    "downloads": 4355,
+    "stats": "↓4355 ★4.6(60)",
+    "desc": "swirling winter wind gusty grains sand.flac",
+    "page": "https://freesound.org/people/kyles/sounds/454213/",
+    "file": "source/fs_454213_swirling-winter-wind-gusty-grains-sand-f.mp3",
+    "used_in": [
+      "A",
+      "C"
+    ],
+    "sha256": "09aa04f7ef3b9a4479a01145e193df17c23d04510f1c6095e89fee011414ed50",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "113.568000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-49.3",
+    "dBTP": "-25.6"
+  },
+  {
+    "key": "fs:457528",
+    "title": "Avalanche Hit",
+    "dur": "2.3s",
+    "author": "Breviceps",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/457/457528_9159316-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/457/457528_9159316-hq.mp3",
+    "downloads": 1761,
+    "stats": "↓1761 ★3.8(14)",
+    "desc": "Hit by an avalanche",
+    "page": "https://freesound.org/people/Breviceps/sounds/457528/",
+    "file": "source/fs_457528_Avalanche-Hit.mp3",
+    "used_in": [],
+    "sha256": "80c30fdc54a1f7ca661bb95d83b1597bab58e2ea9d455781630c8f08e234924b",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "2.298776",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-19.7",
+    "dBTP": "-1.5"
+  },
+  {
+    "key": "fs:567839",
+    "title": "Alpine_ski_POV -  - Stereo Out.wav",
+    "dur": "209.4s",
+    "author": "Lydmakeren",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/567/567839_11157357-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/567/567839_11157357-hq.mp3",
+    "downloads": 1483,
+    "stats": "↓1483 ★4.8(26)",
+    "desc": "Point of view recording of alpine skiing down prepped skislope",
+    "page": "https://freesound.org/people/Lydmakeren/sounds/567839/",
+    "file": "source/fs_567839_Alpine_ski_POV-Stereo-Out-wav.mp3",
+    "used_in": [
+      "A",
+      "B"
+    ],
+    "sha256": "6442ce620053a89b156ce18d1704e885e46e92b7a56d84667abfdf24ab5b8a41",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "209.448000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-18.5",
+    "dBTP": "-2.4"
+  },
+  {
+    "key": "fs:592379",
+    "title": "Ski passby",
+    "dur": "6.3s",
+    "author": "cribbler",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/592/592379_3728489-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/592/592379_3728489-hq.mp3",
+    "downloads": 2947,
+    "stats": "↓2947 ★4.7(30)",
+    "desc": "A ski trip with my friends",
+    "page": "https://freesound.org/people/cribbler/sounds/592379/",
+    "file": "source/fs_592379_Ski-passby.mp3",
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ],
+    "sha256": "342085da22ff566a83acd2896175e71af57e2e9c200d2b49dea0c7f94456473e",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "6.360000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-20.0",
+    "dBTP": "-3.3"
+  },
+  {
+    "key": "fs:676926",
+    "title": "Alpine skis",
+    "dur": "72.4s",
+    "author": "Walking.With.Microphones",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/676/676926_4835746-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/676/676926_4835746-hq.mp3",
+    "downloads": 268,
+    "stats": "↓268 ★4.8(5)",
+    "desc": "Micophone - RODE NTG-3",
+    "page": "https://freesound.org/people/Walking.With.Microphones/sounds/676926/",
+    "file": "source/fs_676926_Alpine-skis.mp3",
+    "used_in": [
+      "B",
+      "C"
+    ],
+    "sha256": "c62f1e0c871fdd7d618aed4455b7d68cacd1addc823ea12dd5fcc538f70b6cf7",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "72.463673",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-27.1",
+    "dBTP": "-0.3"
+  },
+  {
+    "key": "fs:680075",
+    "title": "skiing and snowboarding",
+    "dur": "50.0s",
+    "author": "Selector",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/680/680075_270868-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/680/680075_270868-hq.mp3",
+    "downloads": 1093,
+    "stats": "↓1093 ★4.8(16)",
+    "desc": "several people passed by me on skis and snowboards 14 march 2023",
+    "page": "https://freesound.org/people/Selector/sounds/680075/",
+    "file": "source/fs_680075_skiing-and-snowboarding.mp3",
+    "used_in": [],
+    "sha256": "2ee4aacce798ef6d59186e0e0999e2cde59c54dbdd46babcc77ea535afb10c9b",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "50.016000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-36.1",
+    "dBTP": "-14.4"
+  },
+  {
+    "key": "fs:751706",
+    "title": "Snow Crunching - Ball on Snow - (Pt 4 - Medium Speed)",
+    "dur": "13.8s",
+    "author": "el_boss",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/751/751706_9129912-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/751/751706_9129912-hq.mp3",
+    "downloads": 61,
+    "stats": "↓61 ★-",
+    "desc": "",
+    "page": "https://freesound.org/people/el_boss/sounds/751706/",
+    "file": "source/fs_751706_Snow-Crunching-Ball-on-Snow-Pt-4-Medium-.mp3",
+    "used_in": [],
+    "sha256": "714f93cb2f8808547c95d3e837201eb11cbe7add13bb10c8116be76728685857",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "13.871020",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-41.3",
+    "dBTP": "-9.2"
+  },
+  {
+    "key": "fs:775014",
+    "title": "Snow - Collapse and fall",
+    "dur": "54.7s",
+    "author": "Vrymaa",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/775/775014_13973196-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/775/775014_13973196-hq.mp3",
+    "downloads": 679,
+    "stats": "↓679 ★4.6(13)",
+    "desc": "",
+    "page": "https://freesound.org/people/Vrymaa/sounds/775014/",
+    "file": "source/fs_775014_Snow-Collapse-and-fall.mp3",
+    "used_in": [
+      "B",
+      "C"
+    ],
+    "sha256": "72230532557810b48c27bf61e84664995767020da0658b1ff2763d3c444ccf66",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "54.720000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-20.0",
+    "dBTP": "-3.9"
+  },
+  {
+    "key": "fs:94364",
+    "title": "Snö som faller.wav",
+    "dur": "28.5s",
+    "author": "Ryding",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/94/94364_981397-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/94/94364_981397-hq.mp3",
+    "downloads": 1744,
+    "stats": "↓1744 ★4.3(21)",
+    "desc": "Falling snow. Recorded with Zoom H4.",
+    "page": "https://freesound.org/people/Ryding/sounds/94364/",
+    "file": "source/fs_94364_Snö-som-faller-wav.mp3",
+    "used_in": [],
+    "sha256": "449482c39746b04f1870c47b2b6210394dccbe96d4b462425f05ce6e6cb33d09",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "28.536000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS_I": "-41.6",
+    "dBTP": "-18.0"
+  }
+]

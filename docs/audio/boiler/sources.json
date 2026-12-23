@@ -1,0 +1,230 @@
+{
+  "188206": {
+    "audio": {
+      "channels": 1,
+      "duration": "34.056000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "SpliceSound",
+    "desc": "Dropping a heavy metal pole on solid wood floor",
+    "downloads": 1733,
+    "dur": "34.0s",
+    "file": "foley/pole/source/fs_188206_Metal-pole-dropping-set-down-metal-ring-.mp3",
+    "key": "fs:188206",
+    "license": "CC0",
+    "page": "https://freesound.org/people/SpliceSound/sounds/188206/",
+    "preview": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "sha256": "3f0b99f29d0022ef55c40a7b56d0622bf8d15d25a72388e65c609277d74ce792",
+    "stats": "↓1733 ★4.4(17)",
+    "title": "Metal pole, dropping, set down, metal ring.wav",
+    "url": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "used": true
+  },
+  "234782": {
+    "author": "wubitog",
+    "downloads": 3470,
+    "file": "boiler/source/fs_234782_Steam-hiss.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/wubitog/sounds/234782/",
+    "preview": "https://cdn.freesound.org/previews/234/234782_3501487-hq.mp3",
+    "sha256": "3931e43d3e7738abb9a1507bf9c55da170d92940c43ad7151b01b4380bb9d931",
+    "stats": "↓3470 ★4.6(26)",
+    "title": "Steam/hiss",
+    "used": true
+  },
+  "406197": {
+    "LUFS_I": -16.7,
+    "audio": {
+      "channels": 1,
+      "duration": "3.000000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "kyles",
+    "dBTP": -1.9,
+    "desc": "door metal big heavy close kinda slam thud echo offmic.wav",
+    "downloads": 6084,
+    "dur": "3.0s",
+    "file": "turbine/source/fs_406197_door-metal-big-heavy-close-kinda-slam-th.mp3",
+    "key": "fs:406197",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kyles/sounds/406197/",
+    "preview": "https://cdn.freesound.org/previews/406/406197_612689-hq.mp3",
+    "sha256": "7d47db3055687043178bbfa73f930ff99eb5a04ea70c2d29feacda520ebcbad4",
+    "stats": "↓6084 ★4.7(62)",
+    "title": "door metal big heavy close kinda slam thud echo offmic.wav",
+    "url": "https://cdn.freesound.org/previews/406/406197_612689-hq.mp3",
+    "used": true
+  },
+  "432217": {
+    "author": "caquet",
+    "downloads": 939,
+    "file": "boiler/source/fs_432217_Metal-barrel-rolling.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/caquet/sounds/432217/",
+    "preview": "https://cdn.freesound.org/previews/432/432217_1645319-hq.mp3",
+    "sha256": "27af6e7f28053ebdd110fc4e7a5d1476eab83c65a84ba45a68d362b82b60e015",
+    "stats": "↓939 ★4.4(11)",
+    "title": "Metal barrel rolling",
+    "used": true
+  },
+  "457294": {
+    "author": "brunoboselli",
+    "downloads": 6843,
+    "file": "boiler/source/fs_457294_Air-or-steam-pressure-release.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/brunoboselli/sounds/457294/",
+    "preview": "https://cdn.freesound.org/previews/457/457294_300738-hq.mp3",
+    "sha256": "c515dc4a80d13b85576862a3af25e8dcb98209998f80a19fb5575a43de2d39e9",
+    "stats": "↓6843 ★4.8(99)",
+    "title": "Air (or steam) pressure release",
+    "used": true
+  },
+  "51044": {
+    "LUFS_I": -22.2,
+    "audio": {
+      "channels": 1,
+      "duration": "3.866122",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "RutgerMuller",
+    "dBTP": -1.4,
+    "desc": "Metallic noises. A bit crushy, thrashy, breaking sounding. Recorded with Edirol R-1 &amp; ",
+    "downloads": 6636,
+    "dur": "3.8s",
+    "file": "turbine/source/fs_51044_Metallic-Noise-wav.mp3",
+    "key": "fs:51044",
+    "license": "CC0",
+    "page": "https://freesound.org/people/RutgerMuller/sounds/51044/",
+    "preview": "https://cdn.freesound.org/previews/51/51044_179538-hq.mp3",
+    "sha256": "03b50705363f4cf703c4923ea8fa29d92f7470dd5da42b5b580183fff13d8c56",
+    "stats": "↓6636 ★4.4(59)",
+    "title": "Metallic Noise.wav",
+    "url": "https://cdn.freesound.org/previews/51/51044_179538-hq.mp3",
+    "used": true
+  },
+  "512215": {
+    "author": "Mateusz_Chenc",
+    "downloads": 1584,
+    "file": "boiler/source/fs_512215_Rolling-Metal-Barrel.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Mateusz_Chenc/sounds/512215/",
+    "preview": "https://cdn.freesound.org/previews/512/512215_10756146-hq.mp3",
+    "sha256": "1aa75f96be6255986d5fbb51a7241496121984eb7fb675633b9450d57189d64d",
+    "stats": "↓1584 ★4.8(24)",
+    "title": "Rolling Metal Barrel",
+    "used": true
+  },
+  "554367": {
+    "LUFS_I": -18.6,
+    "audio": {
+      "channels": 2,
+      "duration": "9.744000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Nox_Sound",
+    "dBTP": 1.6,
+    "desc": "Impact/Smash of Tiles (x6). You can edit it with Reaper/Audacity/etc. Gears: Tascam DR05 F",
+    "downloads": 5147,
+    "dur": "9.7s",
+    "file": "ancient/source/fs_554367_Foley_Impact_Smash_Tiles_Stereo-wav.mp3",
+    "key": "fs:554367",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/554367/",
+    "preview": "https://cdn.freesound.org/previews/554/554367_9250976-hq.mp3",
+    "sha256": "4bf490ce1d160e5772e995cabbf03132001733bf0d597d7644bd0595c51b3579",
+    "stats": "↓5147 ★4.6(55)",
+    "title": "Foley_Impact_Smash_Tiles_Stereo.wav",
+    "url": "https://cdn.freesound.org/previews/554/554367_9250976-hq.mp3",
+    "used": true
+  },
+  "556708": {
+    "LUFS_I": -15.8,
+    "audio": {
+      "channels": 2,
+      "duration": "3.082449",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "NachtmahrTV",
+    "dBTP": 0.8,
+    "desc": "punshing metal plate",
+    "downloads": 1426,
+    "dur": "3.0s",
+    "file": "turbine/source/fs_556708_Metal-Hit.mp3",
+    "key": "fs:556708",
+    "license": "CC0",
+    "page": "https://freesound.org/people/NachtmahrTV/sounds/556708/",
+    "preview": "https://cdn.freesound.org/previews/556/556708_5620304-hq.mp3",
+    "sha256": "d23c6e64d8eea0a8a9a562dd28383bf723a54cd9291a514349cef04c27fc48a4",
+    "stats": "↓1426 ★3.7(12)",
+    "title": "Metal Hit",
+    "url": "https://cdn.freesound.org/previews/556/556708_5620304-hq.mp3",
+    "used": true
+  },
+  "562198": {
+    "LUFS_I": -15.6,
+    "audio": {
+      "channels": 2,
+      "duration": "1.704000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "gristi",
+    "dBTP": 2.9,
+    "desc": "A hard, metallic crash, like a metal object being smashed to pieces on impact.",
+    "downloads": 2218,
+    "dur": "1.7s",
+    "file": "turbine/source/fs_562198_snd_metal_smash-wav.mp3",
+    "key": "fs:562198",
+    "license": "CC0",
+    "page": "https://freesound.org/people/gristi/sounds/562198/",
+    "preview": "https://cdn.freesound.org/previews/562/562198_12618935-hq.mp3",
+    "sha256": "db93667da02cd09e0ac569ffbc8a4e6521193ff657ad10985a90897ff5422dac",
+    "stats": "↓2218 ★4.9(32)",
+    "title": "snd_metal_smash.wav",
+    "url": "https://cdn.freesound.org/previews/562/562198_12618935-hq.mp3",
+    "used": true
+  },
+  "623130": {
+    "LUFS_I": -23.0,
+    "audio": {
+      "channels": 2,
+      "duration": "7.416000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Brsjak",
+    "dBTP": -3.1,
+    "desc": "A couple of roof top ceramics break from impact. Recorded with a Sony PCM D100. Enjoy!",
+    "downloads": 780,
+    "dur": "7.4s",
+    "file": "ancient/source/fs_623130_Ceramic_Break-wav.mp3",
+    "key": "fs:623130",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Brsjak/sounds/623130/",
+    "preview": "https://cdn.freesound.org/previews/623/623130_7243104-hq.mp3",
+    "sha256": "88302428335c2c6e59faed1a3f2dde2a0ee1255d0b81b1c17cf1015063252c30",
+    "stats": "↓780 ★4.8(16)",
+    "title": "Ceramic_Break.wav",
+    "url": "https://cdn.freesound.org/previews/623/623130_7243104-hq.mp3",
+    "used": true
+  }
+}

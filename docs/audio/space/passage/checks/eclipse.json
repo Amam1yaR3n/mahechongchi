@@ -1,0 +1,47 @@
+{
+  "name": "eclipse",
+  "sources": {
+    "94024": {
+      "file": "docs/audio/giants/source/fs_94024_BurmaBell-aif.mp3",
+      "sha256": "fa752a0d9ede31dca08de2c1060d4c848b5c0f3460b4f8cc6458b7371460bfc7",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "5.955918",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "48325": {
+      "file": "docs/audio/space/passage/originals/fs_48325_SingingBowl-wav.mp3",
+      "sha256": "5904d72718efbd683e9722187336d7bc8695fabbac3e08d580c6f835f5106deb",
+      "sample_rate": "22050",
+      "channels": 2,
+      "duration": "60.055510",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "131348": {
+      "file": "docs/audio/giants/source/fs_131348_Bell-at-Daitokuji-temple-kyoto-wav.mp3",
+      "sha256": "c111ac138f867e07ea2a62ce0b75e9bf27ed9cd17fcaa6cfe0803f8252418bf2",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "7.706122",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -32.5,
+    -19.2
+  ],
+  "gain": 2.5,
+  "lufs": -30.0,
+  "dBTP": -16.7,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "1.900000",
+  "pcm": "16b34a0ec7c935bde00d0581a9142305b38f5703c4d579093387145d5b3a6c44",
+  "recipe": "f307eb918447ede990a48db17e49f5bba96b0b16d60f7c1b0548c6d0e23bcf79"
+}

@@ -1,0 +1,134 @@
+{
+  "A-vortex": {
+    "source": "fs_880777_Magic-Vortex-Swirl.mp3",
+    "source_format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 0,
+      "duration": "3.312000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "source_meter": {
+      "LUFS-I": -21.4,
+      "dBTP": -6.1
+    },
+    "peak_s": 1.055,
+    "offset_samples": 6160,
+    "output_format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "3.000000"
+    },
+    "stereo": {
+      "LUFS-I": -22.0,
+      "dBTP": -6.6
+    },
+    "mono": {
+      "LUFS-I": -28.1,
+      "dBTP": -11.5
+    },
+    "normalization": "linear"
+  },
+  "B-spin": {
+    "source": "fs_877983_Whoosh-Swirl-Spinning.mp3",
+    "source_format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 0,
+      "duration": "3.360000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "source_meter": {
+      "LUFS-I": -16.2,
+      "dBTP": -1.3
+    },
+    "peak_s": 0.965,
+    "offset_samples": 10480,
+    "output_format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "3.000000"
+    },
+    "stereo": {
+      "LUFS-I": -22.0,
+      "dBTP": -7.0
+    },
+    "mono": {
+      "LUFS-I": -28.0,
+      "dBTP": -13.0
+    },
+    "normalization": "linear"
+  },
+  "C-warp": {
+    "source": "fs_735062_Fast-Warp-In.mp3",
+    "source_format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 0,
+      "duration": "1.272000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "source_meter": {
+      "LUFS-I": -10.5,
+      "dBTP": 0.3
+    },
+    "peak_s": 0.445,
+    "offset_samples": 35440,
+    "output_format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "3.000000"
+    },
+    "stereo": {
+      "LUFS-I": -22.0,
+      "dBTP": -10.6
+    },
+    "mono": {
+      "LUFS-I": -25.0,
+      "dBTP": -10.6
+    },
+    "normalization": "linear"
+  },
+  "D-phase": {
+    "source": "fs_494484_Portal-Phase-Jump-wav.mp3",
+    "source_format": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "bits_per_sample": 0,
+      "duration": "1.584000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "source_meter": {
+      "LUFS-I": -18.6,
+      "dBTP": -0.4
+    },
+    "peak_s": 1.355,
+    "offset_samples": -8240,
+    "output_format": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "3.000000"
+    },
+    "stereo": {
+      "LUFS-I": -22.0,
+      "dBTP": -7.4
+    },
+    "mono": {
+      "LUFS-I": -25.0,
+      "dBTP": -7.4
+    },
+    "normalization": "linear"
+  }
+}

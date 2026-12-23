@@ -1,0 +1,338 @@
+{
+  "188206": {
+    "audio": {
+      "channels": 1,
+      "duration": "34.056000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "SpliceSound",
+    "desc": "Dropping a heavy metal pole on solid wood floor",
+    "downloads": 1733,
+    "dur": "34.0s",
+    "file": "foley/pole/source/fs_188206_Metal-pole-dropping-set-down-metal-ring-.mp3",
+    "key": "fs:188206",
+    "license": "CC0",
+    "page": "https://freesound.org/people/SpliceSound/sounds/188206/",
+    "preview": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "sha256": "3f0b99f29d0022ef55c40a7b56d0622bf8d15d25a72388e65c609277d74ce792",
+    "stats": "↓1733 ★4.4(17)",
+    "title": "Metal pole, dropping, set down, metal ring.wav",
+    "url": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "used": true
+  },
+  "202104": {
+    "LUFS_I": -19.4,
+    "audio": {
+      "channels": 2,
+      "duration": "4.911020",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "spookymodem",
+    "dBTP": -1.1,
+    "desc": "Moving wooden debris around. Recorded with Zoom H1.",
+    "downloads": 1414,
+    "dur": "4.9s",
+    "file": "ancient/source/fs_202104_Moving-Wood-wav.mp3",
+    "key": "fs:202104",
+    "license": "CC0",
+    "page": "https://freesound.org/people/spookymodem/sounds/202104/",
+    "preview": "https://cdn.freesound.org/previews/202/202104_3756348-hq.mp3",
+    "sha256": "2b6d94e4358094dbf4fcc7c6f5a533449ba95902cb772da4e39c6438aa5111e9",
+    "stats": "↓1414 ★4.5(20)",
+    "title": "Moving Wood.wav",
+    "url": "https://cdn.freesound.org/previews/202/202104_3756348-hq.mp3",
+    "used": true
+  },
+  "349273": {
+    "LUFS_I": -23.1,
+    "audio": {
+      "channels": 1,
+      "duration": "2.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "deleted_user_2104797",
+    "dBTP": -0.4,
+    "desc": "Dropping some wood indoors.",
+    "downloads": 901,
+    "dur": "2.0s",
+    "file": "ancient/source/fs_349273_Clatter-wood_11-wav.mp3",
+    "key": "fs:349273",
+    "license": "CC0",
+    "page": "https://freesound.org/people/deleted_user_2104797/sounds/349273/",
+    "preview": "https://cdn.freesound.org/previews/349/349273_2104797-hq.mp3",
+    "sha256": "c71dadd9a2a2e6530f4a019058ff1243e726b71891969098fa07ecd3bf99aec9",
+    "stats": "↓901 ★5.0(23)",
+    "title": "Clatter wood_11.wav",
+    "url": "https://cdn.freesound.org/previews/349/349273_2104797-hq.mp3",
+    "used": true
+  },
+  "383347": {
+    "LUFS_I": -19.8,
+    "audio": {
+      "channels": 2,
+      "duration": "56.928000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "deleted_user_7146007",
+    "dBTP": -0.8,
+    "desc": "Breaking Pieces of Wood Sound Effect Free High Quality Sound FX",
+    "downloads": 2904,
+    "dur": "56.9s",
+    "file": "ancient/source/fs_383347_Breaking-Pieces-of-Wood-Sound-Effect-Fre.mp3",
+    "key": "fs:383347",
+    "license": "CC0",
+    "page": "https://freesound.org/people/deleted_user_7146007/sounds/383347/",
+    "preview": "https://cdn.freesound.org/previews/383/383347_7146007-hq.mp3",
+    "sha256": "e3f6de507878319748ac4be06f9a945f93dad9606d54c60d82fd4014c01bc908",
+    "stats": "↓2904 ★5.0(40)",
+    "title": "Breaking Pieces of Wood Sound Effect Free High Quality Sound FX",
+    "url": "https://cdn.freesound.org/previews/383/383347_7146007-hq.mp3",
+    "used": true
+  },
+  "467014": {
+    "LUFS_I": -24.2,
+    "audio": {
+      "channels": 2,
+      "duration": "105.064490",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "audioninja001",
+    "dBTP": -5.0,
+    "desc": "Recorded with zoom h5 and sennheizer mk600",
+    "downloads": 2069,
+    "dur": "105.0s",
+    "file": "ancient/source/fs_467014_Wood-break-stress-wav.mp3",
+    "key": "fs:467014",
+    "license": "CC0",
+    "page": "https://freesound.org/people/audioninja001/sounds/467014/",
+    "preview": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "sha256": "1de4e744718b578041b6278166bf11a8fa56a340f860627ea6633a8130b88012",
+    "stats": "↓2069 ★4.9(39)",
+    "title": "Wood-break-stress.wav",
+    "url": "https://cdn.freesound.org/previews/467/467014_2699264-hq.mp3",
+    "used": true
+  },
+  "502511": {
+    "LUFS_I": -33.5,
+    "audio": {
+      "channels": 2,
+      "duration": "1.227755",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Rudmer_Rotteveel",
+    "dBTP": -11.0,
+    "desc": "",
+    "downloads": 3484,
+    "dur": "1.2s",
+    "file": "ancient/source/fs_502511_Wood-Creak-Single-V3.mp3",
+    "key": "fs:502511",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/",
+    "preview": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "sha256": "88dfbeb46402c1de10b9425cd1794b6ae916deb96610434e29b6be6e80d572f0",
+    "stats": "↓3484 ★4.9(58)",
+    "title": "Wood Creak Single V3",
+    "url": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "used": true
+  },
+  "51044": {
+    "LUFS_I": -22.2,
+    "audio": {
+      "channels": 1,
+      "duration": "3.866122",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "RutgerMuller",
+    "dBTP": -1.4,
+    "desc": "Metallic noises. A bit crushy, thrashy, breaking sounding. Recorded with Edirol R-1 &amp; ",
+    "downloads": 6636,
+    "dur": "3.8s",
+    "file": "turbine/source/fs_51044_Metallic-Noise-wav.mp3",
+    "key": "fs:51044",
+    "license": "CC0",
+    "page": "https://freesound.org/people/RutgerMuller/sounds/51044/",
+    "preview": "https://cdn.freesound.org/previews/51/51044_179538-hq.mp3",
+    "sha256": "03b50705363f4cf703c4923ea8fa29d92f7470dd5da42b5b580183fff13d8c56",
+    "stats": "↓6636 ★4.4(59)",
+    "title": "Metallic Noise.wav",
+    "url": "https://cdn.freesound.org/previews/51/51044_179538-hq.mp3",
+    "used": true
+  },
+  "569694": {
+    "LUFS_I": -30.9,
+    "audio": {
+      "channels": 1,
+      "duration": "1.752000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Sheyvan",
+    "dBTP": -2.2,
+    "desc": "MixPre3 + MKH416",
+    "downloads": 89,
+    "dur": "1.7s",
+    "file": "ancient/source/fs_569694_Wood-Break-Planks-Multiple-9.mp3",
+    "key": "fs:569694",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Sheyvan/sounds/569694/",
+    "preview": "https://cdn.freesound.org/previews/569/569694_3248005-hq.mp3",
+    "sha256": "6b2c942e7370f078bc154da541d40b3427e659d22feecca5383bdf662bf26932",
+    "stats": "↓89 ★-",
+    "title": "Wood Break Planks Multiple 9",
+    "url": "https://cdn.freesound.org/previews/569/569694_3248005-hq.mp3",
+    "used": true
+  },
+  "589866": {
+    "LUFS_I": -27.2,
+    "audio": {
+      "channels": 1,
+      "duration": "17.472000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "TheLittleCrow",
+    "dBTP": -0.4,
+    "desc": "Wooden planks getting tossed around my backyard. Recorded on an NTG-3.",
+    "downloads": 956,
+    "dur": "17.4s",
+    "file": "ancient/source/fs_589866_Wooden-Planks-Dropping-on-Concrete-Break.mp3",
+    "key": "fs:589866",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+    "preview": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "sha256": "deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e",
+    "stats": "↓956 ★4.9(25)",
+    "title": "Wooden Planks Dropping on Concrete, Breaking Wood",
+    "url": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "used": true
+  },
+  "596484": {
+    "LUFS_I": -30.8,
+    "audio": {
+      "channels": 2,
+      "duration": "3.030204",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "EugeneEverett",
+    "dBTP": -8.1,
+    "desc": "",
+    "downloads": 470,
+    "dur": "3.0s",
+    "file": "ancient/source/fs_596484_Planks-Dropped-wav.mp3",
+    "key": "fs:596484",
+    "license": "CC0",
+    "page": "https://freesound.org/people/EugeneEverett/sounds/596484/",
+    "preview": "https://cdn.freesound.org/previews/596/596484_10974703-hq.mp3",
+    "sha256": "1c412efe2b02aaaf0971fec2465f288e286f813febad315a0930905fd1622b69",
+    "stats": "↓470 ★5.0(6)",
+    "title": "Planks Dropped.wav",
+    "url": "https://cdn.freesound.org/previews/596/596484_10974703-hq.mp3",
+    "used": true
+  },
+  "66780": {
+    "LUFS_I": -22.6,
+    "audio": {
+      "channels": 1,
+      "duration": "1.227755",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "kevinkace",
+    "dBTP": -0.0,
+    "desc": "Breaking open a wooden crate.",
+    "downloads": 7709,
+    "dur": "1.2s",
+    "file": "ancient/source/fs_66780_Crate-Break-4-wav.mp3",
+    "key": "fs:66780",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kevinkace/sounds/66780/",
+    "preview": "https://cdn.freesound.org/previews/66/66780_242154-hq.mp3",
+    "sha256": "495d64f450af591fb489c18b59644c21d0bdc783e97b7609698feff129d0f2c1",
+    "stats": "↓7709 ★4.9(65)",
+    "title": "Crate Break 4.wav",
+    "url": "https://cdn.freesound.org/previews/66/66780_242154-hq.mp3",
+    "used": true
+  },
+  "676730": {
+    "LUFS_I": -22.1,
+    "audio": {
+      "channels": 2,
+      "duration": "44.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "obbus",
+    "dBTP": -0.1,
+    "desc": "Hammers and mallets on wood beams, planks and timbers",
+    "downloads": 265,
+    "dur": "44.0s",
+    "file": "ancient/source/fs_676730_Wooden-Impacts-aiff.mp3",
+    "key": "fs:676730",
+    "license": "CC0",
+    "page": "https://freesound.org/people/obbus/sounds/676730/",
+    "preview": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "sha256": "349a4c40077bdf33affed5c3052c46312794f18dc24ee45a5bab8849eff6b8e9",
+    "stats": "↓265 ★4.6(8)",
+    "title": "Wooden Impacts.aiff",
+    "url": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "used": true
+  },
+  "856631": {
+    "LUFS_I": -25.1,
+    "audio": {
+      "channels": 2,
+      "duration": "1.149388",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "K-Forces",
+    "dBTP": -11.6,
+    "desc": "Foley recording of breaking wooden palettes in large warehouse. Recorded with Zoom H6.",
+    "downloads": 88,
+    "dur": "1.1s",
+    "file": "ancient/source/fs_856631_crate_break4.mp3",
+    "key": "fs:856631",
+    "license": "CC0",
+    "page": "https://freesound.org/people/K-Forces/sounds/856631/",
+    "preview": "https://cdn.freesound.org/previews/856/856631_18864416-hq.mp3",
+    "sha256": "e8e457d7c88ca22a413d69e50e4c36808dfc7f4c3fc5cc1248ca0dbeac3e0740",
+    "stats": "↓88 ★-",
+    "title": "crate_break4",
+    "url": "https://cdn.freesound.org/previews/856/856631_18864416-hq.mp3",
+    "used": true
+  }
+}

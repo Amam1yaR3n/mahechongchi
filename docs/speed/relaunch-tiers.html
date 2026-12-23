@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>马赫冲驰 · 七档起步对比</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0c1017;color:#edf3fd;margin:0;font:15px/1.5 system-ui,sans-serif;color-scheme:dark}
+main{max-width:1540px;margin:auto;padding:clamp(16px,4vw,64px)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #344052;padding-bottom:18px;margin-bottom:24px}
+h1{font-size:clamp(23px,3vw,38px);letter-spacing:.04em;margin:0;font-weight:640}
+small,a{color:#97b4d7;font-size:14px;text-decoration:none}
+a:hover{text-decoration:underline}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article{--tone:#73dcff}
+article+article{--tone:#ffd081}
+label{display:flex;align-items:center;color:var(--tone);gap:.8rem;font-weight:700}
+select,button{color:inherit;font:inherit;background:#181f2c;border:1px solid #364359;border-radius:8px;cursor:pointer;padding:9px 13px}
+select{flex:1;min-width:0;color:var(--tone);font-size:16px}
+video{display:block;background:#101822;width:100%;aspect-ratio:16/9;margin:12px 0;border-radius:10px}
+p{margin:0 0 22px;color:#bccadd}
+nav{justify-content:flex-start}
+button:hover,select:hover{border-color:#a9bedb}
+button:first-child{background:#e3f4ff;color:#122135;min-width:88px;font-weight:700}
+input{accent-color:#78c8ff;width:100%;cursor:pointer;margin:6px 0 15px}
+output{margin-left:auto;font:15px ui-monospace,monospace;color:#d8eaff}
+footer{margin-top:22px}
+@media(max-width:760px){section{grid-template-columns:1fr;gap:6px}video{margin:7px 0}p{font-size:13px;margin-bottom:10px}select,button{font-size:14px;padding:6px}nav{gap:6px}}
+</style>
+<main>
+<header><h1>马赫冲驰 · 七档起步对比</h1><a href="relaunch-tiers.mp4">播放有声合集 ↗</a></header>
+<section>
+<article><label>左侧<select aria-label="左侧速度"></select></label><video muted playsinline preload="auto" src="relaunch-tiers.mp4"></video><p></p></article>
+<article><label>右侧<select aria-label="右侧速度"></select></label><video muted playsinline preload="auto" src="relaunch-tiers.mp4"></video><p></p></article>
+</section>
+<input aria-label="同步逐帧查看" type="range" min="0" max="143" value="73">
+<nav><button id="play">播放</button><button id="start">回到蹬地</button><button id="rate">切到慢放</button><output></output></nav>
+<footer><small>同一落脚点 · 两侧静音同步回放 · 拖动进度条逐帧查看</small><small>每秒 60 帧 · 蹬地瞬间为 0 秒</small></footer>
+</main>
+<script>
+const clips = [
+  ['65 km/h','低于 100 km/h，鞋尖轻轻带起尘粒。'],
+  ['480 km/h','100 km/h 起，鞋尖擦出短火星，扬尘更明显。'],
+  ['2 马赫','1 马赫起，鞋后扬起一小股贴地薄雾。'],
+  ['20 马赫','10 马赫起，薄雾贴地向两侧翻卷，镜头轻轻后撤。'],
+  ['110 马赫','100 马赫起，蹬裂路面，冲击波掀翻车辆、震塌近处楼体。'],
+  ['0.50 c','1% 光速起，气流从肩背撕开，冲击波扫过更远的街区。'],
+  ['1.30 c','光速起，约 0.08 秒后出现第二次折射，破坏范围最大。']
+]
+const $ = s => document.querySelector(s)
+const panels = [...document.querySelectorAll('article')].map((el,i) => {
+  const select = el.querySelector('select')
+  clips.forEach(([name],n) => select.add(new Option('0'+(n+1)+'   /   '+name,n)))
+  select.selectedIndex = i+3
+  el.querySelector('p').textContent = clips[i+3][1]
+  return {el, select, video:el.querySelector('video')}
+})
+const bar = $('input'), play = $('#play')
+let playing=false, slow=false, turn=0
+function show(frame){
+  bar.value = frame
+  const dt=(frame-68)/60
+  $('output').textContent=(dt>0?'+':'')+dt.toFixed(3)+' s'
+}
+function jump(frame, auto){
+  const id=++turn
+  playing=auto
+  show(frame)
+  play.textContent=auto?'暂停':'播放'
+  const ready=panels.map(({video,select}) => {
+    video.pause()
+    video.playbackRate=slow ? .25 : 1
+    video.currentTime=(144*select.selectedIndex+frame+.1)/60
+    return video.seeking ? new Promise(done => video.addEventListener('seeked',done,{once:true})) : Promise.resolve()
+  })
+  if (!auto) return
+  Promise.all(ready).then(async()=>{
+    if(id!==turn) return
+    try { await Promise.all(panels.map(p=>p.video.play())) }
+    catch { if(id===turn) jump(frame,false); return }
+    function tick(){
+      if(id!==turn) return
+      const [a,b]=panels.map(({video,select})=>video.currentTime*60-select.selectedIndex*144)
+      if(Math.max(a,b)>=(slow?96:143)) return jump(slow?60:0,true)
+      if(Math.abs(a-b)>2) return jump(Math.floor(a),true)
+      show(Math.floor(a))
+      requestAnimationFrame(tick)
+    }
+    tick()
+  })
+}
+for(const {el,select} of panels) select.onchange=()=>{
+  el.querySelector('p').textContent=clips[select.selectedIndex][1]
+  jump(playing?(slow?60:0):Number(bar.value),playing)
+}
+bar.oninput=()=>jump(Number(bar.value),false)
+play.onclick=()=>jump(Number(bar.value),!playing)
+$('#start').onclick=()=>jump(68,false)
+$('#rate').onclick=()=>{
+  slow=!slow
+  $('#rate').textContent=slow?'切回原速':'切到慢放'
+  jump(slow?60:0,true)
+}
+Promise.all(panels.map(({video})=>video.readyState?null:new Promise(done=>video.onloadedmetadata=done)))
+  .then(()=>jump(73,false))
+</script>
+</html>

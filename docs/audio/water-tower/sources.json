@@ -1,0 +1,337 @@
+{
+  "133101": {
+    "audio": {
+      "channels": 1,
+      "duration": "3.970612",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Alternicity",
+    "desc": "Some metal object dropping onto concrete in our garden.",
+    "downloads": 1687,
+    "dur": "3.9s",
+    "file": "foley/pole/source/fs_133101_metal-pipe-foley-wav.mp3",
+    "key": "fs:133101",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Alternicity/sounds/133101/",
+    "preview": "https://cdn.freesound.org/previews/133/133101_1313650-hq.mp3",
+    "sha256": "abf077c61220db1f738f5fff61243230b31a07730fe8c43163eff89a8e5e9f25",
+    "stats": "↓1687 ★4.3(16)",
+    "title": "metal pipe foley.wav",
+    "url": "https://cdn.freesound.org/previews/133/133101_1313650-hq.mp3",
+    "used": true
+  },
+  "161717": {
+    "LUFS_I": -18.2,
+    "audio": {
+      "channels": 2,
+      "duration": "29.753469",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "PPWEISS",
+    "dBTP": 0.9,
+    "desc": "A collage of sampled water sounds - emerging to a big splasch-gulp-whoosh and releasing wi",
+    "downloads": 2012,
+    "dur": "29.7s",
+    "file": "ships/source/fs_161717_waterFLOSH-wav.mp3",
+    "key": "fs:161717",
+    "license": "CC0",
+    "page": "https://freesound.org/people/PPWEISS/sounds/161717/",
+    "preview": "https://cdn.freesound.org/previews/161/161717_720116-hq.mp3",
+    "sha256": "2d650db5c7df18bd78cd4d1662def8fa5f8189e06d923deda0a729063a4b502d",
+    "stats": "↓2012 ★4.7(31)",
+    "title": "waterFLOSH.wav",
+    "url": "https://cdn.freesound.org/previews/161/161717_720116-hq.mp3",
+    "used": true,
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "188206": {
+    "audio": {
+      "channels": 1,
+      "duration": "34.056000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "SpliceSound",
+    "desc": "Dropping a heavy metal pole on solid wood floor",
+    "downloads": 1733,
+    "dur": "34.0s",
+    "file": "foley/pole/source/fs_188206_Metal-pole-dropping-set-down-metal-ring-.mp3",
+    "key": "fs:188206",
+    "license": "CC0",
+    "page": "https://freesound.org/people/SpliceSound/sounds/188206/",
+    "preview": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "sha256": "3f0b99f29d0022ef55c40a7b56d0622bf8d15d25a72388e65c609277d74ce792",
+    "stats": "↓1733 ★4.4(17)",
+    "title": "Metal pole, dropping, set down, metal ring.wav",
+    "url": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "used": true
+  },
+  "218888": {
+    "LUFS_I": -19.6,
+    "audio": {
+      "channels": 2,
+      "duration": "4.536000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "qubodup",
+    "dBTP": 1.9,
+    "desc": "Door slam. A very heavy door falling shut at HTW Berlin. Recorded with a Zoom H2. Edited w",
+    "downloads": 2833,
+    "dur": "4.5s",
+    "file": "turbine/source/fs_218888_Door-Smash-3.mp3",
+    "key": "fs:218888",
+    "license": "CC0",
+    "page": "https://freesound.org/people/qubodup/sounds/218888/",
+    "preview": "https://cdn.freesound.org/previews/218/218888_71257-hq.mp3",
+    "sha256": "f54eb8a69cbf1e9c41f87567f8e347286d08ecef4b0526d0475240a5d2a736da",
+    "stats": "↓2833 ★4.4(27)",
+    "title": "Door Smash 3",
+    "url": "https://cdn.freesound.org/previews/218/218888_71257-hq.mp3",
+    "used": true
+  },
+  "244983": {
+    "LUFS_I": -19.0,
+    "audio": {
+      "channels": 2,
+      "duration": "1.044898",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "ani_music",
+    "dBTP": 2.2,
+    "desc": "A heavy slightly detuned metallic ringing thud.",
+    "downloads": 7129,
+    "dur": "1.0s",
+    "file": "turbine/source/fs_244983_ANI-Big-Pipe-Hit.mp3",
+    "key": "fs:244983",
+    "license": "CC0",
+    "page": "https://freesound.org/people/ani_music/sounds/244983/",
+    "preview": "https://cdn.freesound.org/previews/244/244983_3008343-hq.mp3",
+    "sha256": "ff93844c194107290b677462bcda2c0c7fc972975a3e747a3d6fae75b181e740",
+    "stats": "↓7129 ★4.6(61)",
+    "title": "ANI Big Pipe Hit",
+    "url": "https://cdn.freesound.org/previews/244/244983_3008343-hq.mp3",
+    "used": true
+  },
+  "40158": {
+    "LUFS_I": -7.5,
+    "audio": {
+      "channels": 2,
+      "duration": "4.493061",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "moxobna",
+    "dBTP": 5.0,
+    "desc": "Very loud metal crash. Recorded for an audioplay in which a man is throwing an angry fit. ",
+    "downloads": 46811,
+    "dur": "4.5s",
+    "file": "turbine/source/fs_40158_crash-wav.mp3",
+    "key": "fs:40158",
+    "license": "CC0",
+    "page": "https://freesound.org/people/moxobna/sounds/40158/",
+    "preview": "https://cdn.freesound.org/previews/40/40158_43834-hq.mp3",
+    "sha256": "bca4ff755425d5201a69b8562020e059251af19426906a56870a64105da2e254",
+    "stats": "↓46811 ★4.2(599)",
+    "title": "crash.wav",
+    "url": "https://cdn.freesound.org/previews/40/40158_43834-hq.mp3",
+    "used": true
+  },
+  "436792": {
+    "author": "roboroo",
+    "downloads": 3817,
+    "file": "giants/source/fs_436792_Large-Splash.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/roboroo/sounds/436792/",
+    "preview": "https://cdn.freesound.org/previews/436/436792_3206727-hq.mp3",
+    "rating": "★4.7(50)",
+    "sha256": "4c0903419998f01c1108d34e5277975c81b3d88f0c40ee3916f0ae64cf22fa2d",
+    "title": "Large Splash",
+    "used": true,
+    "usedBy": [
+      "dragonboat",
+      "freighter",
+      "mosasaur",
+      "octopus",
+      "whale"
+    ]
+  },
+  "442773": {
+    "LUFS_I": -14.8,
+    "audio": {
+      "channels": 2,
+      "duration": "2.208000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "qubodup",
+    "dBTP": 2.5,
+    "desc": "Large water splash sound made with the goal to replace splash.wav in FreeDink. A mix of th",
+    "downloads": 16440,
+    "dur": "2.2s",
+    "file": "turbine/source/fs_442773_Big-Water-Splash.mp3",
+    "key": "fs:442773",
+    "license": "CC0",
+    "page": "https://freesound.org/people/qubodup/sounds/442773/",
+    "preview": "https://cdn.freesound.org/previews/442/442773_71257-hq.mp3",
+    "sha256": "b8227adae409996ceee3481c7057ceda717575fa7569cec5d9d0ee1b94a8fe33",
+    "stats": "↓16440 ★4.7(199)",
+    "title": "Big Water Splash",
+    "url": "https://cdn.freesound.org/previews/442/442773_71257-hq.mp3",
+    "used": true
+  },
+  "469608": {
+    "LUFS_I": -20.1,
+    "audio": {
+      "channels": 1,
+      "duration": "2.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Sheyvan",
+    "dBTP": 0.6,
+    "desc": "A big Splash of someone or something falling in the water.",
+    "downloads": 4267,
+    "dur": "2.0s",
+    "file": "turbine/source/fs_469608_Watersplash.mp3",
+    "key": "fs:469608",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Sheyvan/sounds/469608/",
+    "preview": "https://cdn.freesound.org/previews/469/469608_3248005-hq.mp3",
+    "sha256": "66457f359360e1f69e8fb6e0da583add6581edb32b3614cd7f71facd50556258",
+    "stats": "↓4267 ★4.8(50)",
+    "title": "Watersplash",
+    "url": "https://cdn.freesound.org/previews/469/469608_3248005-hq.mp3",
+    "used": true
+  },
+  "51044": {
+    "LUFS_I": -22.2,
+    "audio": {
+      "channels": 1,
+      "duration": "3.866122",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "RutgerMuller",
+    "dBTP": -1.4,
+    "desc": "Metallic noises. A bit crushy, thrashy, breaking sounding. Recorded with Edirol R-1 &amp; ",
+    "downloads": 6636,
+    "dur": "3.8s",
+    "file": "turbine/source/fs_51044_Metallic-Noise-wav.mp3",
+    "key": "fs:51044",
+    "license": "CC0",
+    "page": "https://freesound.org/people/RutgerMuller/sounds/51044/",
+    "preview": "https://cdn.freesound.org/previews/51/51044_179538-hq.mp3",
+    "sha256": "03b50705363f4cf703c4923ea8fa29d92f7470dd5da42b5b580183fff13d8c56",
+    "stats": "↓6636 ★4.4(59)",
+    "title": "Metallic Noise.wav",
+    "url": "https://cdn.freesound.org/previews/51/51044_179538-hq.mp3",
+    "used": true
+  },
+  "556714": {
+    "LUFS_I": -35.7,
+    "audio": {
+      "channels": 2,
+      "duration": "5.877551",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "NachtmahrTV",
+    "dBTP": -17.5,
+    "desc": "Bending Metal",
+    "downloads": 3082,
+    "dur": "5.9s",
+    "file": "turbine/source/fs_556714_Bending-Metal.mp3",
+    "key": "fs:556714",
+    "license": "CC0",
+    "page": "https://freesound.org/people/NachtmahrTV/sounds/556714/",
+    "preview": "https://cdn.freesound.org/previews/556/556714_5620304-hq.mp3",
+    "sha256": "e3120c2e9cde983a7cd83d936d627fb6094e2c7599c43e970a58b8e1277f12ad",
+    "stats": "↓3082 ★4.8(42)",
+    "title": "Bending Metal",
+    "url": "https://cdn.freesound.org/previews/556/556714_5620304-hq.mp3",
+    "used": true
+  },
+  "648946": {
+    "author": "Nox_Sound",
+    "downloads": 239,
+    "file": "water-tower/source/fs_648946_Ambiance_Water_Pipe_Short_Loop_Stereo-wa.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/648946/",
+    "preview": "https://cdn.freesound.org/previews/648/648946_9250976-hq.mp3",
+    "sha256": "b6efa1982924ead5ee444047b86d352508d4eef326bc3212e300efd5ca30acf9",
+    "stats": "↓239 ★5.0(6)",
+    "title": "Ambiance_Water_Pipe_Short_Loop_Stereo.wav",
+    "used": true
+  },
+  "776548": {
+    "author": "frenkfurth",
+    "downloads": 171,
+    "file": "water-tower/source/fs_776548_Water-from-pipe-5.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/frenkfurth/sounds/776548/",
+    "preview": "https://cdn.freesound.org/previews/776/776548_13558226-hq.mp3",
+    "sha256": "29392bcf5342402925c8625524e795fe86eebc2d67cb2e0f84513984618b6837",
+    "stats": "↓171 ★3.8(4)",
+    "title": "Water from pipe 5",
+    "used": true
+  },
+  "859154": {
+    "LUFS_I": -17.5,
+    "audio": {
+      "channels": 1,
+      "duration": "3.024000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "qubodup",
+    "dBTP": -0.2,
+    "desc": "",
+    "downloads": 582,
+    "dur": "3.0s",
+    "file": "ships/source/fs_859154_Loud-Bang-Crashing-Metal-Chunk-Dropped-i.mp3",
+    "key": "fs:859154",
+    "license": "CC0",
+    "page": "https://freesound.org/people/qubodup/sounds/859154/",
+    "preview": "https://cdn.freesound.org/previews/859/859154_71257-hq.mp3",
+    "sha256": "b5bb51ef4c2a590082f111cfdc86b4454aff7aaa3fd842d243762b0d4b3c1a7e",
+    "stats": "↓582 ★4.5(13)",
+    "title": "Loud Bang Crashing Metal Chunk Dropped in Metal Dumpster",
+    "url": "https://cdn.freesound.org/previews/859/859154_71257-hq.mp3",
+    "used": true,
+    "used_in": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+}

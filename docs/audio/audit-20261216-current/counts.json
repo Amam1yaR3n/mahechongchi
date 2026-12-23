@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-16",
+  "fps": 60,
+  "firstMinute": [
+    {
+      "t": 45.783,
+      "age": 0,
+      "x": 0,
+      "z": -379.7,
+      "kmh": 113.3,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "elephant",
+      "sources": 0
+    },
+    {
+      "t": 46.9,
+      "age": 0,
+      "x": 0,
+      "z": -380.06,
+      "kmh": 113.4,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "elephant",
+      "sources": 0
+    },
+    {
+      "t": 47.233,
+      "age": 0,
+      "x": 0,
+      "z": -383.68,
+      "kmh": 114.3,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "elephant",
+      "sources": 0
+    },
+    {
+      "t": 47.267,
+      "age": 0,
+      "x": 0,
+      "z": -384.04,
+      "kmh": 114.4,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "elephant",
+      "sources": 0
+    },
+    {
+      "t": 48.567,
+      "age": 0,
+      "x": 0,
+      "z": -384.4,
+      "kmh": 114.5,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "elephant",
+      "sources": 0
+    },
+    {
+      "t": 49.567,
+      "age": 0,
+      "x": 0,
+      "z": -384.77,
+      "kmh": 114.6,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "elephant",
+      "sources": 0
+    },
+    {
+      "t": 54.367,
+      "age": 0,
+      "x": 0,
+      "z": -472.92,
+      "kmh": 140.7,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "banyan",
+      "sources": 0
+    }
+  ],
+  "firstBlock12x": [
+    {
+      "t": 44.967,
+      "age": 1,
+      "x": 0,
+      "z": -4604.95,
+      "kmh": 936,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "train",
+      "sources": 0
+    }
+  ],
+  "firstBlock24x": [
+    {
+      "t": 39.683,
+      "age": 2,
+      "x": 0,
+      "z": -5465.76,
+      "kmh": 159.3,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "bell",
+      "sources": 0
+    }
+  ],
+  "firstBlock1x30fps": [
+    {
+      "t": 45.8,
+      "age": 0,
+      "x": 0,
+      "z": -379.54,
+      "kmh": 113.3,
+      "k": "blockedHit",
+      "type": "giant",
+      "giant": "elephant",
+      "sources": 0
+    }
+  ],
+  "isolated": [
+    {
+      "t": 0,
+      "age": 3,
+      "x": -181.79,
+      "z": -215.83,
+      "kmh": 5,
+      "k": "blockedHit",
+      "type": "iceberg",
+      "sources": 0,
+      "allSources": 0,
+      "target": [
+        -181.79385793766005,
+        -228.2779056676944
+      ]
+    },
+    {
+      "t": 0,
+      "age": 3,
+      "x": -186.78,
+      "z": -205.69,
+      "kmh": 5,
+      "k": "blockedHit",
+      "type": "animal",
+      "sources": 0,
+      "allSources": 0,
+      "target": [
+        -186.7831933684647,
+        -209.0612760912627
+      ]
+    },
+    {
+      "t": 0,
+      "age": 4,
+      "x": -191.61,
+      "z": -190.11,
+      "kmh": 5,
+      "k": "blockedHit",
+      "type": "animal",
+      "sources": 0,
+      "allSources": 0,
+      "target": [
+        -191.61464312952012,
+        -192.54304043762386
+      ]
+    },
+    {
+      "t": 0,
+      "age": 4,
+      "x": -175.06,
+      "z": -1149.76,
+      "kmh": 5,
+      "k": "blockedHit",
+      "type": "beast",
+      "sources": 0,
+      "allSources": 0,
+      "target": [
+        -175.0571110676974,
+        -1156.927303389646
+      ]
+    }
+  ],
+  "straight24xWindows": {
+    "modern": 99,
+    "industrial": 401,
+    "skipped": [
+      {
+        "t": 19.533,
+        "age": 0,
+        "x": 0,
+        "z": -2508.21,
+        "kmh": 2158505698,
+        "s": 3
+      },
+      {
+        "t": 19.767,
+        "age": 0,
+        "x": 0,
+        "z": -2600.61,
+        "kmh": 2158505698,
+        "s": 3
+      },
+      {
+        "t": 19.783,
+        "age": 0,
+        "x": 0,
+        "z": -2607.21,
+        "kmh": 2158505698,
+        "s": 3
+      },
+      {
+        "t": 19.8,
+        "age": 0,
+        "x": 0,
+        "z": -2613.81,
+        "kmh": 2158505698,
+        "s": 3
+      },
+      {
+        "t": 26.5,
+        "age": 1,
+        "x": 0,
+        "z": -3027.8,
+        "kmh": 13616,
+        "s": 2
+      },
+      {
+        "t": 26.583,
+        "age": 1,
+        "x": 0,
+        "z": -3033.36,
+        "kmh": 15070.4,
+        "s": 2
+      },
+      {
+        "t": 26.633,
+        "age": 1,
+        "x": 0,
+        "z": -3036.73,
+        "kmh": 16023.5,
+        "s": 2
+      },
+      {
+        "t": 26.683,
+        "age": 1,
+        "x": 0,
+        "z": -3040.1,
+        "kmh": 17042.4,
+        "s": 2
+      },
+      {
+        "t": 30.05,
+        "age": 1,
+        "x": 0,
+        "z": -3317.68,
+        "kmh": 11404470.1,
+        "s": 3
+      },
+      {
+        "t": 30.2,
+        "age": 1,
+        "x": 0,
+        "z": -3333.16,
+        "kmh": 16589367.9,
+        "s": 3
+      }
+    ]
+  },
+  "sonicSegments24x": {
+    "totals": {
+      "steps": 373,
+      "intact0": 83,
+      "skip0": 9,
+      "rockBounce": 311,
+      "land": 49,
+      "intact1": 79,
+      "skip1": 9,
+      "iceFall": 321,
+      "cracks": 81,
+      "kick": 7,
+      "lava": 205,
+      "basaltFall": 163
+    },
+    "within30": {
+      "rockBounce": 26,
+      "iceFall": 15,
+      "kick": 7,
+      "basaltFall": 2
+    },
+    "within90": {
+      "rockBounce": 159,
+      "iceFall": 106,
+      "kick": 7,
+      "basaltFall": 48
+    },
+    "first": {
+      "rockBounce": {
+        "t": 6.383,
+        "age": 0,
+        "x": 0,
+        "z": -390.96,
+        "kmh": 735889.8
+      },
+      "iceFall": {
+        "t": 42.083,
+        "age": 3,
+        "x": 0,
+        "z": 17.16,
+        "kmh": 1637.6
+      },
+      "kick": {
+        "t": 70.567,
+        "age": 5,
+        "x": 0,
+        "z": -101.77,
+        "kmh": 14178.6
+      },
+      "basaltFall": {
+        "t": 83.617,
+        "age": 6,
+        "x": 0,
+        "z": -88.56,
+        "kmh": 11144.8
+      }
+    },
+    "pressure": {
+      "car": 30,
+      "pole": 48,
+      "glass": 144,
+      "tree": 1395,
+      "facade": 136,
+      "rock": 798,
+      "elephant": 12,
+      "collapse": 116,
+      "gravel": 309,
+      "blade": 19,
+      "rotor": 19,
+      "banyan": 9,
+      "turbine": 19,
+      "elephantLand": 12,
+      "turbineDrop": 66,
+      "banyanLand": 3,
+      "airliner": 1,
+      "octopus": 1,
+      "freighter": 1,
+      "turbineSplash": 21,
+      "shrub": 299,
+      "stone": 255,
+      "train": 3,
+      "trainLand": 3,
+      "airship": 2,
+      "funnel": 3,
+      "steamer": 3,
+      "steamerEntry": 6,
+      "funnelEntry": 4,
+      "tiles": 57,
+      "timber": 56,
+      "timberCollapse": 63,
+      "bell": 2,
+      "bellLand": 2,
+      "statue": 1,
+      "dragonboat": 1,
+      "sail": 3,
+      "mast": 3,
+      "sailboat": 3,
+      "sailboatEntry": 6,
+      "mastEntry": 6,
+      "crack": 154,
+      "mammoth": 29,
+      "mammothLand": 24,
+      "cap": 160,
+      "ice": 153,
+      "pterosaur": 83,
+      "sauropod": 30,
+      "pterosaurRecover": 17,
+      "sauropodLand": 20,
+      "ankylosaur": 1,
+      "triceratops": 4,
+      "ankylosaurLand": 1,
+      "rex": 2,
+      "triceratopsLand": 1,
+      "rexLand": 1,
+      "marine": 4,
+      "marineHead": 1,
+      "meteor": 16,
+      "meteorLand": 16
+    }
+  }
+}

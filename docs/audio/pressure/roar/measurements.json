@@ -1,0 +1,80 @@
+{
+  "A": {
+    "source": "mk_1715_Rocket-engine-ignition-rumble.wav",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1715/1715.wav",
+    "start_seconds": 4.55,
+    "trim_gain_db": -8.0,
+    "original": [
+      -13.5,
+      -1.0
+    ],
+    "excerpt": [
+      -20.0,
+      -9.0
+    ],
+    "excerpt_mono": [
+      -20.2,
+      -7.4
+    ],
+    "video": [
+      -20.8,
+      -4.2
+    ],
+    "video_mono": [
+      -21.1,
+      -2.0
+    ]
+  },
+  "B": {
+    "source": "mk_1587_Jet-plane-flying-rumble.wav",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1587/1587.wav",
+    "start_seconds": 6.55,
+    "trim_gain_db": -3.4,
+    "original": [
+      -18.0,
+      -4.8
+    ],
+    "excerpt": [
+      -20.0,
+      -8.2
+    ],
+    "excerpt_mono": [
+      -20.2,
+      -5.7
+    ],
+    "video": [
+      -20.4,
+      -3.9
+    ],
+    "video_mono": [
+      -20.8,
+      -1.4
+    ]
+  },
+  "C": {
+    "source": "mk_1296_Thunder-deep-rumble.wav",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1296/1296.wav",
+    "start_seconds": 0.25,
+    "trim_gain_db": -7.0,
+    "original": [
+      -14.5,
+      -0.1
+    ],
+    "excerpt": [
+      -20.0,
+      -7.1
+    ],
+    "excerpt_mono": [
+      -20.8,
+      -4.4
+    ],
+    "video": [
+      -20.4,
+      -4.2
+    ],
+    "video_mono": [
+      -21.0,
+      -1.5
+    ]
+  }
+}

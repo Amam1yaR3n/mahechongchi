@@ -1,0 +1,314 @@
+[
+  {
+    "author": "Casper",
+    "title": "Dinosaur Valley Calls",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#dino-herd-valley-calls--v3",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/dino-herd-valley-calls.27ef8932.mp3",
+    "file": "source/dino-herd-valley-calls.27ef8932.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.369796"
+    },
+    "LUFS-I": -10.4,
+    "dBTP": -1.0
+  },
+  {
+    "author": "Casper",
+    "title": "Dinosaur Valley Calls",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#dino-herd-valley-calls--v4",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/dino-herd-valley-calls.2d2d5214.mp3",
+    "file": "source/dino-herd-valley-calls.2d2d5214.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.526531"
+    },
+    "LUFS-I": -12.0,
+    "dBTP": -1.0
+  },
+  {
+    "author": "Casper",
+    "title": "Dinosaur Valley Calls",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#dino-herd-valley-calls--v2",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/dino-herd-valley-calls.71234ebd.mp3",
+    "file": "source/dino-herd-valley-calls.71234ebd.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.317551"
+    },
+    "LUFS-I": -10.1,
+    "dBTP": -1.0
+  },
+  {
+    "author": "Casper",
+    "title": "Dinosaur Valley Calls",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#dino-herd-valley-calls",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/dino-herd-valley-calls.b134ebf4.mp3",
+    "file": "source/dino-herd-valley-calls.b134ebf4.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.970612"
+    },
+    "LUFS-I": -11.2,
+    "dBTP": -1.0
+  },
+  {
+    "key": "fs:126410",
+    "title": "Parasaurolophus call.wav",
+    "dur": "31.3s",
+    "author": "Dark Raven",
+    "license": "CC BY 3.0",
+    "preview": "https://cdn.freesound.org/previews/126/126410_2290047-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/126/126410_2290047-hq.mp3",
+    "downloads": 737,
+    "stats": "↓737 ★4.6(13)",
+    "desc": "This is a public-domain recreation of the call of the dinosaur \"Parasaurolophus\". The Wiki",
+    "page": "https://freesound.org/people/Dark%20Raven/sounds/126410/",
+    "file": "source/fs_126410_Parasaurolophus-call-wav.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "31.346939",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -10.2,
+    "dBTP": -0.2
+  },
+  {
+    "key": "fs:157818",
+    "title": "grazer_call.wav",
+    "dur": "14.4s",
+    "author": "slugzilla",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/157/157818_1330135-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/157/157818_1330135-hq.mp3",
+    "downloads": 1630,
+    "stats": "↓1630 ★4.7(20)",
+    "desc": "",
+    "page": "https://freesound.org/people/slugzilla/sounds/157818/",
+    "file": "source/fs_157818_grazer_call-wav.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "14.393469",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -14.9,
+    "dBTP": -4.5
+  },
+  {
+    "key": "fs:158775",
+    "title": "Dino Call_4.wav",
+    "dur": "2.6s",
+    "author": "eardeer",
+    "license": "CC BY 4.0",
+    "preview": "https://cdn.freesound.org/previews/158/158775_2155630-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/158/158775_2155630-hq.mp3",
+    "downloads": 210,
+    "stats": "↓210 ★4.8(4)",
+    "desc": "short didgeridoo \"shot\" with some reverb added. enjoy.",
+    "page": "https://freesound.org/people/eardeer/sounds/158775/",
+    "file": "source/fs_158775_Dino-Call_4-wav.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "2.612245",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -14.2,
+    "dBTP": -0.5
+  },
+  {
+    "key": "fs:507066",
+    "title": "Alien or Dinosaur Sounds",
+    "dur": "15.1s",
+    "author": "swinning",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/507/507066_8032644-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/507/507066_8032644-hq.mp3",
+    "downloads": 850,
+    "stats": "↓850 ★4.7(25)",
+    "desc": "",
+    "page": "https://freesound.org/people/swinning/sounds/507066/",
+    "file": "source/fs_507066_Alien-or-Dinosaur-Sounds.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "15.124898",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -8.7,
+    "dBTP": -0.1
+  },
+  {
+    "key": "fs:529462",
+    "title": "T-Rex Calls",
+    "dur": "46.2s",
+    "author": "CaveboyTup",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/529/529462_4355850-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/529/529462_4355850-hq.mp3",
+    "downloads": 2451,
+    "stats": "↓2451 ★4.5(45)",
+    "desc": "T-rex growling, huffing, bellowing, and roaring. I had to cover myself in Spinosaurus pee ",
+    "page": "https://freesound.org/people/CaveboyTup/sounds/529462/",
+    "file": "source/fs_529462_T-Rex-Calls.mp3",
+    "stream": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "46.248000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -14.6,
+    "dBTP": -0.6
+  },
+  {
+    "key": "fs:643924",
+    "title": "brachiosaurus breying",
+    "dur": "2.6s",
+    "author": "Nerdwizard78",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/643/643924_14149539-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/643/643924_14149539-hq.mp3",
+    "downloads": 208,
+    "stats": "↓208 ★4.7(6)",
+    "desc": "The dino that won't eat you.",
+    "page": "https://freesound.org/people/Nerdwizard78/sounds/643924/",
+    "file": "source/fs_643924_brachiosaurus-breying.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "2.612245",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -24.5,
+    "dBTP": -9.2
+  },
+  {
+    "key": "fs:708641",
+    "title": "Dinosaur call",
+    "dur": "5.3s",
+    "author": "Alessandrobraz",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/708/708641_13644178-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/708/708641_13644178-hq.mp3",
+    "downloads": 690,
+    "stats": "↓690 ★4.3(18)",
+    "desc": "Sound of a dinosaur roar, 2 different versions",
+    "page": "https://freesound.org/people/Alessandrobraz/sounds/708641/",
+    "file": "source/fs_708641_Dinosaur-call.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "5.355102",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -12.2,
+    "dBTP": -0.2
+  },
+  {
+    "key": "fs:743078",
+    "title": "Wildlife Creature Warning Howl",
+    "dur": "10.7s",
+    "author": "qubodup",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/743/743078_71257-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/743/743078_71257-hq.mp3",
+    "downloads": 581,
+    "stats": "↓581 ★4.7(14)",
+    "desc": "",
+    "page": "https://freesound.org/people/qubodup/sounds/743078/",
+    "file": "source/fs_743078_Wildlife-Creature-Warning-Howl.mp3",
+    "stream": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "10.776000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "LUFS-I": -12.9,
+    "dBTP": -0.3
+  },
+  {
+    "author": "Casper",
+    "title": "Sauropod Bellow",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#sauropod-trumpet-bellow--v2",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/sauropod-trumpet-bellow.1bd9fe35.mp3",
+    "file": "source/sauropod-trumpet-bellow.1bd9fe35.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.892245"
+    },
+    "LUFS-I": -12.0,
+    "dBTP": -1.0
+  },
+  {
+    "author": "Casper",
+    "title": "Sauropod Bellow",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#sauropod-trumpet-bellow",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/sauropod-trumpet-bellow.5393659c.mp3",
+    "file": "source/sauropod-trumpet-bellow.5393659c.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.030204"
+    },
+    "LUFS-I": -10.0,
+    "dBTP": -1.0
+  },
+  {
+    "author": "Casper",
+    "title": "Sauropod Bellow",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#sauropod-trumpet-bellow--v4",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/sauropod-trumpet-bellow.917682b9.mp3",
+    "file": "source/sauropod-trumpet-bellow.917682b9.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.108571"
+    },
+    "LUFS-I": -10.5,
+    "dBTP": -1.0
+  },
+  {
+    "author": "Casper",
+    "title": "Sauropod Bellow",
+    "page": "https://www.casper.tw/sound-effects/dinosaur/#sauropod-trumpet-bellow--v3",
+    "license": "https://www.casper.tw/sound-effects/license/",
+    "url": "https://sound-effects.casper.tw/audio/sauropod-trumpet-bellow.b139ca28.mp3",
+    "file": "source/sauropod-trumpet-bellow.b139ca28.mp3",
+    "stream": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "3.030204"
+    },
+    "LUFS-I": -10.0,
+    "dBTP": -1.0
+  }
+]

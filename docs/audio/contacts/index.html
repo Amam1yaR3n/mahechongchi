@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>马赫冲驰 · 音效试听</title>
+<style>
+*{box-sizing:border-box}body{color:#192935;background:#f4f5f1;margin:0;font:16px/1.6 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:4vw 22px 80px}
+header{border-top:5px solid #192935;padding-top:18px}b,small{font:600 13px/1.6 ui-monospace,monospace;letter-spacing:.04em;color:#006856}
+h1{font-size:clamp(32px,5vw,54px);margin:.22em 0;line-height:1.15}p{margin:.45em 0;color:#526370;font-size:15px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 36px}a{color:inherit;text-underline-offset:4px}
+nav a{background:#192935;color:white;padding:.45em 1em;border-radius:4px;font-size:14px;text-decoration:none}nav a:hover{background:#006856}
+section{margin:36px 0;scroll-margin-top:14px}h2{font-size:21px;margin:0 0 12px}article{display:grid;gap:4px 18px;align-items:center;grid-template-columns:1fr 42%;padding:16px 20px;background:white;border-top:1px solid #d9dfdb;border-left:4px solid transparent}
+article:has(audio.playing){background:#e5f6ec;border-left-color:#00735e}strong{font-size:17px}small{margin-left:12px}article p{margin:3px 0;font-size:14px}
+audio{width:100%;height:42px}footer{font-size:14px;color:#536373}summary{cursor:pointer}
+@media(max-width:680px){article{grid-template-columns:1fr;padding:14px}audio{margin-top:8px}small{display:inline-block}}
+</style>
+<main>
+<header><b>马赫冲驰　／　声音制作记录　　2026.12.16</b>
+<h1>撞停与破坏音效</h1>
+<p>2 段场景回放 · 32 项独立试听 · 约 −28 LUFS</p>
+<p>每条短音按固定间隔播放两个版本。冰裂和熔岩多放一秒，便于听清循环接缝。切换时上一条自动停止。</p></header>
+<nav><a href="#mix">场景回放</a><a href="#giants">巨物撞停</a><a href="#other">冰峰与动物</a><a href="#drop">落点</a><a href="#surface">冰裂与熔岩</a><a href="#city">建筑与汽车</a></nav>
+<div id="list"></div>
+<footer>游戏按距离、速度和场景调整电平。此页的响度匹配仅用于比较试听。　<a href="#top">回到顶部 ↑</a></footer>
+</main>
+<script>
+const groups=[
+['mix','场景回放',[
+['elephant-game','大象挡路','1× 直跑','约第 2 秒撞停，保留奔跑风声和脚步。'],
+['cars-game','汽车的三种反应','动作分解','0.2 秒侧滑，2.2 秒侧翻，4.2 秒飞出。听后两次车身触地的间隔。']]],
+['giants','P0　巨物撞停',[
+['elephant','大象','340 ms','厚重的闷碰，稍后露出短促鼻音。'],
+['banyan','千年巨榕','330 ms','空心木响压住树干吱声，保留根部完整感。'],
+['train','蒸汽火车','415 ms','金属钝撞后跟一小段链条颤动。'],
+['bell','巨型铜钟','740 ms','木质起音，两层钟鸣留出短尾。'],
+['whale','蓝鲸','390 ms','厚皮拍水，低频鲸声藏在水花后。'],
+['octopus','巨型章鱼','310 ms','湿软吸附声，收尾保留少量气泡。'],
+['airliner','大型客机','365 ms','机身薄板受力，带短促的气流尾声。'],
+['airship','巨型飞艇','320 ms','软碰后蒙皮抖动，压低风声。'],
+['wheel','摩天轮','460 ms','管架空响和连接件的轻颤。'],
+['freighter','集装箱货轮','490 ms','船壳低沉擦响，下方保留一层拍水。'],
+['dragonboat','巨型龙舟','355 ms','木舷轻磕，水声稍后跟上。'],
+['statue','巨型石像','300 ms','石面短击，颗粒声迅速收住。'],
+['meteor','坠落中的陨石','380 ms','岩壳重撞，夹少量碎屑。'],
+['ankylosaur','巨型甲龙','345 ms','甲片先响，随后是身体的闷震。'],
+['triceratops','巨型三角龙','350 ms','硬质角盾碰撞，尾部留鼻音。'],
+['rex','霸王龙','445 ms','沉重的胸腔撞击，短喉音后收住。'],
+['mosasaur','巨型沧龙','405 ms','贴水重拍和短嘶，收尾保留水流。']]],
+['other','P0　冰峰与动物撞停',[
+['iceberg','冰峰','270 ms','清脆的冰面短磕，避免误听成整块崩落。'],
+['mammoth','猛犸','385 ms','厚皮闷响、挤雪和短鼻音。'],
+['sauropod','长颈恐龙','375 ms','低频撞击后跟一小截长颈恐龙叫声。'],
+['marine','远洋海龙','345 ms','近距离湿拍，叠水流和轻嘶。']]],
+['drop','P1 · 01　断块与整石落点',[
+['iceDrop','冰川断块','490 ms','冰块触地的重音后跟细冰散落。'],
+['basaltDrop','玄武岩断柱','535 ms','柱体砸地，碎块分层滚开。'],
+['rockDrop','整石落硬地','290 ms','第一下反弹时突出硬边磕碰。'],
+['soilDrop','整石落软地','315 ms','土粒和闷击，削弱硬质回弹。'],
+['waterDrop','整石入水','445 ms','水面冲击、气泡和短水花。']]],
+['surface','P1 · 02 – 03　地表持续变化',[
+['iceFront','沿途冰裂','7.5 s 循环','湖冰低鸣、慢裂和几条较尖的冰缝。'],
+['lavaFront','熔岩喷涌','8.5 s 循环','低层滚动和细碎气泡，表面留一层火声。']]],
+['city','P1 · 04 – 05　建筑与汽车',[
+['pane','跳过破窗阶段的玻璃','428 ms','只保留上层碎玻璃，墙体由原有破坏声承担。'],
+['skid','轮胎侧滑','510 ms','从真实刹车录音中截取轮胎拖擦，低层补路面摩擦。'],
+['tipDrop','侧翻触地','420 ms','车门拍地，薄板短颤。'],
+['carDrop','飞车落地','585 ms','车身下坠的重击后跟金属件余震。']]]
+]
+for (const [id,title,clips] of groups) {
+ const section=document.createElement('section')
+ section.id=id
+ section.innerHTML='<h2>'+title+'</h2>'
+ for(const [key,name,duration,desc] of clips){
+   const row=document.createElement('article')
+   row.innerHTML=`<div><strong>${name}</strong><small>${duration}</small><p>${desc}</p></div><audio controls preload="none" aria-label="${name}" src="preview/${key}.wav"></audio>`
+   section.append(row)
+ }
+ document.querySelector('#list').append(section)
+}
+let current
+document.addEventListener('play',e=>{
+ if(current && current!==e.target){ current.pause(); current.currentTime=0 }
+ current=e.target
+ current.classList.add('playing')
+},true)
+document.addEventListener('pause',e=>e.target.classList.remove('playing'),true)
+</script>
+</html>

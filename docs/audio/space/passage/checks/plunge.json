@@ -1,0 +1,47 @@
+{
+  "name": "plunge",
+  "sources": {
+    "730959": {
+      "file": "docs/audio/turbine/source/fs_730959_Heavy-Whoosh.mp3",
+      "sha256": "4fcd399e968a623ad49ca0e0ad4a09401aef3363c71e97e76f3281effe41ca33",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "26.618776",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "427979": {
+      "file": "docs/audio/turbine/source/fs_427979_Short-Whoosh-13x.mp3",
+      "sha256": "1fcee738b55df8edbde03a13186e6c3ea9f61235827ec1a241eb5d393edad614",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "14.352000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "131348": {
+      "file": "docs/audio/giants/source/fs_131348_Bell-at-Daitokuji-temple-kyoto-wav.mp3",
+      "sha256": "c111ac138f867e07ea2a62ce0b75e9bf27ed9cd17fcaa6cfe0803f8252418bf2",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "7.706122",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -23.3,
+    -8.4
+  ],
+  "gain": 0.7,
+  "lufs": -22.6,
+  "dBTP": -7.7,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "0.430000",
+  "pcm": "a6cba0b55dfad1e6d15165736a984e23a35c7505994e03e4bd3ac05e0de9a11e",
+  "recipe": "daa026536ab9f24d3167333ddf5e3eae37ce664141b9ac49e588fe5cea78a787"
+}

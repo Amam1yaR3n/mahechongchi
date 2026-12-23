@@ -1,0 +1,27 @@
+{
+  "name": "ablaze",
+  "sources": {
+    "563765": {
+      "file": "docs/audio/space/passage/originals/fs_563765_Fire-Auto-car-on-fire.mp3",
+      "sha256": "6e93733141b2ed0ad468aed617eacb664538bbac2dc783b09667713c6bce62c5",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "18.168000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -26.7,
+    -7.1
+  ],
+  "gain": 1.1,
+  "lufs": -25.6,
+  "dBTP": -6.0,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "3.250000",
+  "pcm": "080d55ca621568239c8057c162b1331ce54abba27c4696476cc98a1e2be1ad27",
+  "recipe": "bb3d90a3a8f4dfdd1f931689e3689214a01205cedbda09f365ec037fa358d28e"
+}

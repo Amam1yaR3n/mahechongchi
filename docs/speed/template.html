@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>马赫冲驰 · 追拍镜头对比</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#151529;color:#fff8e8;font:500 14px/1.5 system-ui,"PingFang SC",sans-serif;--gold:#ffd774;--gap:clamp(16px,3vw,56px)}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+header,footer{position:fixed;inset:0 0 auto;padding:calc(env(safe-area-inset-top) + var(--gap)*.72) var(--gap) 9vh;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(#101126c9,transparent);pointer-events:none}
+.brand{display:flex;align-items:center;gap:8px;font-weight:950;font-size:clamp(22px,2.2vw,39px);font-style:italic;letter-spacing:-1px}
+.brand svg{fill:var(--gold);width:1.46em}
+button,input{pointer-events:auto;cursor:pointer;color:inherit;font:inherit;accent-color:var(--gold)}
+button{border:0;background:transparent;padding:0 16px;min-height:44px;font-weight:650}
+button:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:2px}
+nav{display:flex;align-items:center;background:#16162be0;border-radius:8px;padding:3px}
+nav button{border-radius:6px}
+button:hover{background:#ffffff1a}
+nav button[aria-pressed=true]{background:var(--gold);color:#241b22}
+footer{inset:auto 0 0;display:block;padding:12vh var(--gap) calc(env(safe-area-inset-bottom) + var(--gap)*.7);background:linear-gradient(transparent,#101127cf 64%,#101127f5)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#clips{display:flex;gap:20px}
+#clips button{padding:0;font-size:16px;border-bottom:3px solid transparent}
+#clips button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#clock{font:600 13px ui-monospace,monospace;white-space:nowrap}
+#transport{margin-top:12px}
+#transport button{padding:0;min-width:44px}
+#track{position:relative;flex:1;height:44px;display:flex;align-items:center}
+input{margin:0;width:100%;height:44px}
+#track.event:before{content:"";position:absolute;left:45%;height:8px;top:0;width:2px;background:var(--gold)}
+#info{color:#fff8e8e6;font-size:13px}
+#fail{position:fixed;inset:40% 10% auto;text-align:center}
+@media(max-width:650px){nav button{padding:0 9px;font-size:13px}.brand{gap:3px}.brand svg{width:1.05em}#info{display:none}#clips{gap:18px}#clips button{font-size:15px}.row{gap:8px}#transport{margin-top:0}}
+@media(max-height:540px){header{padding-top:8px}footer{padding-bottom:4px}#transport{margin-top:0}#clips button,nav button{min-height:34px;font-size:13px}}
+body:has(nav button:last-child[aria-pressed=true]){--gold:#91eeff}
+.hide header,.hide footer{visibility:hidden}
+@media(max-width:480px){.brand{display:none}header{justify-content:center}nav button{padding:0 7px}}
+</style>
+<canvas aria-label="马赫冲驰在城市主干道直线奔跑的镜头演示"></canvas>
+<header><div class="brand"><svg viewBox="0 0 52 36"><path d="M0 5h12l9 13-16 13H0l11-13zM16 1h12l11 17-21 17H7l21-17zM33 5h10l9 13-17 13H25l17-13z"/></svg>马赫冲驰</div><nav aria-label="对比版本"><button>原版</button><button>仅改镜头</button><button>近身追拍</button><button>光速远景</button></nav></header>
+<footer>
+<div class="row"><div id="clips" role="group" aria-label="演示片段"><button>破音障</button><button>超高速</button><button>破光速</button></div><span id="info"></span></div>
+<div class="row" id="transport"><button id="play">暂停</button><div id="track"><input type="range" id="time" min="0" max="5" step="0.005" aria-label="播放位置（秒）"></div><span id="clock"></span><button id="rate" aria-label="切换播放速度">1×</button></div>
+</footer>
+<div hidden id="fail" role="alert">请在支持 WebGL 2 且开启硬件加速的浏览器中打开。</div>
+<script>/*study*/</script>
+</html>

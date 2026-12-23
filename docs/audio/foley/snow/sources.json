@@ -1,0 +1,71 @@
+[
+  {
+    "key": "fs:543385",
+    "title": "FOOT_STEPS_SNOW_HEAVY.wav",
+    "dur": "5.1s",
+    "author": "alexo400",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/543/543385_9067890-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/543/543385_9067890-hq.mp3",
+    "downloads": 3545,
+    "stats": "↓3545 ★4.8(46)",
+    "desc": "I layered a bunch of sounds and processed them to make them sound more impactful, heavy fo",
+    "file": "source/fs_543385_FOOT_STEPS_SNOW_HEAVY-wav.mp3",
+    "page": "https://freesound.org/people/alexo400/sounds/543385/",
+    "sha256": "b70c714b71c7a3954b96db7634f5b295738700892ec036d5e43a5af3b789fe18",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "5.136000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  {
+    "key": "fs:613849",
+    "title": "Footsteps_Mountain_Boots_Snow_Walk_Mono.wav",
+    "dur": "11.3s",
+    "author": "Nox_Sound",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/613/613849_9250976-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/613/613849_9250976-hq.mp3",
+    "downloads": 2967,
+    "stats": "↓2967 ★4.9(111)",
+    "desc": "Footsteps Walk (x12)- Moutain Boots - Snow. You can edit it with Reaper/Audacity/etc. Gear",
+    "file": "source/fs_613849_Footsteps_Mountain_Boots_Snow_Walk_Mono-.mp3",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/613849/",
+    "sha256": "bc81fc1271c972273cac52292c62554f3612772031a74afb9c55994bd5f24d68",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "11.304000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  {
+    "key": "fs:773740",
+    "title": "Footsteps Snow 2 - Walk & run",
+    "dur": "38.2s",
+    "author": "Vrymaa",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/773/773740_13973196-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/773/773740_13973196-hq.mp3",
+    "downloads": 248,
+    "stats": "↓248 ★5.0(8)",
+    "desc": "",
+    "file": "source/fs_773740_Footsteps-Snow-2-Walk-run.mp3",
+    "page": "https://freesound.org/people/Vrymaa/sounds/773740/",
+    "sha256": "4e5d01b13f7cf4393f848a70c895733b8dc1f720cd630d9eb005a18940d187f2",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "38.256000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  }
+]

@@ -1,0 +1,44 @@
+"""Make the dry sand bank and a solo preview. Requires NumPy, SciPy and soundfile."""
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+from scipy.signal import butter, resample_poly, sosfilt
+
+root = Path(__file__).resolve().parents[1]
+src = root / 'src'
+out = root / 'docs/audio/desert/preview'
+rate = 24000
+rng = np.random.default_rng(742)
+# Keep just the weight of the heel from the existing CC0 Nox_Sound beach takes.
+steps = np.fromfile(src / 'beach-steps.pcm', dtype='<i2').reshape(8, -1) / 32768
+t = np.arange(round(.165 * rate)) / rate
+
+
+def band(samples, lo, hi):
+    return sosfilt(butter(2, [lo, hi], btype='bandpass', fs=rate, output='sos'), samples)
+
+
+clips = []
+for foot in steps:
+    heel = band(foot[:len(t)], 72, 620) * np.exp(-17 * t)
+    # A compact crunch spreads into a softer drag as the boot lifts.
+    grains = rng.laplace(size=len(t)) * rng.binomial(1, .19, size=len(t))
+    drag = rng.uniform(.055, .082)
+    envelope = np.exp(-((t - .027) / .019)**2) + .63 * np.exp(-((t - drag) / .044)**2)
+    brush = band(grains, 410, rng.uniform(2800, 4500)) * envelope
+    x = .036 * heel / heel.std() + .019 * brush / brush.std()
+    x *= np.clip(np.minimum(t / .006, (t[-1] - t) / .03), 0, 1)
+    clips.append(x)
+
+pcm = np.rint(np.array(clips) * 32768).astype('<i2')
+pcm.tofile(src / 'desert-steps.pcm')
+
+# Two contacts per beat at the normal-mode crossing speed. First contact at 0.2 s.
+beat = 60 / 138
+preview = np.zeros(rate * 4)
+for k, index in enumerate([1, 4, 7, 0, 3, 6, 5, 2, 3, 0, 7, 6, 1, 2, 5, 4]):
+    onset = round((.2 + k * beat / 2) * rate)
+    preview[onset:onset + len(t)] = pcm[index] / 32768
+out.mkdir(parents=True, exist_ok=True)
+sf.write(out / 'desert-run.wav', resample_poly(preview, 2, 1) * 2, rate * 2, subtype='PCM_24')

@@ -1,0 +1,47 @@
+{
+  "name": "fallout",
+  "sources": {
+    "380493": {
+      "file": "docs/audio/glacier/source/fs_380493_SFX_Destruction_Ice_x04-wav.mp3",
+      "sha256": "5a6bf2ad0699cef3316125ae7f43c7b0f93c2fdeee723ffa33eac6b1aa13ba45",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.704000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "567251": {
+      "file": "docs/audio/rock/raw/fs_567251_Stones-Falling.mp3",
+      "sha256": "591a2edf260c2d5a59af34f41f9d0920a901a0c97f009f9d8687b3b7e37dc24a",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "4.231837",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "427979": {
+      "file": "docs/audio/turbine/source/fs_427979_Short-Whoosh-13x.mp3",
+      "sha256": "1fcee738b55df8edbde03a13186e6c3ea9f61235827ec1a241eb5d393edad614",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "14.352000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -21.6,
+    -7.7
+  ],
+  "gain": -1.9,
+  "lufs": -23.5,
+  "dBTP": -9.6,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "2.120000",
+  "pcm": "1f404c608c1544e76a1761d365cb02784ff5d6e6cc19e786c0dda033c2df2628",
+  "recipe": "a362b21eebff225622e9e844dc03529f1a06b7027557682a8fc11b47eae9c6b5"
+}

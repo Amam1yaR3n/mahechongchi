@@ -1,0 +1,402 @@
+{
+  "563765": {
+    "title": "Fire Auto - car on fire",
+    "author": "florianreichelt",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/563/563765_6253486-hq.mp3",
+    "page": "https://freesound.org/people/florianreichelt/sounds/563765/",
+    "file": "docs/audio/space/passage/originals/fs_563765_Fire-Auto-car-on-fire.mp3",
+    "sha256": "6e93733141b2ed0ad468aed617eacb664538bbac2dc783b09667713c6bce62c5",
+    "cues": [
+      "ablaze",
+      "breakout",
+      "graze",
+      "magma"
+    ]
+  },
+  "737896": {
+    "title": "Ice - Lake fractures",
+    "author": "Vrymaa",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/737/737896_13973196-hq.mp3",
+    "page": "https://freesound.org/people/Vrymaa/sounds/737896/",
+    "file": "docs/audio/glacier/source/fs_737896_Ice-Lake-fractures.mp3",
+    "sha256": "54e53658a5feb0e4667b9f691d82f9cd7055a21230b4a3ab94a51cf12eceebe5",
+    "cues": [
+      "aurora",
+      "bank",
+      "bore",
+      "ring"
+    ]
+  },
+  "48325": {
+    "title": "SingingBowl.wav",
+    "author": "Monkay",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/48/48325_557478-hq.mp3",
+    "page": "https://freesound.org/people/Monkay/sounds/48325/",
+    "file": "docs/audio/space/passage/originals/fs_48325_SingingBowl-wav.mp3",
+    "sha256": "5904d72718efbd683e9722187336d7bc8695fabbac3e08d580c6f835f5106deb",
+    "cues": [
+      "aurora",
+      "binary",
+      "eclipse",
+      "fusion",
+      "orbit",
+      "rejoin",
+      "tension"
+    ]
+  },
+  "131348": {
+    "title": "Bell at Daitokuji temple,kyoto.wav",
+    "author": "nahmandub",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/131/131348_1513948-hq.mp3",
+    "page": "https://freesound.org/people/nahmandub/sounds/131348/",
+    "file": "docs/audio/giants/source/fs_131348_Bell-at-Daitokuji-temple-kyoto-wav.mp3",
+    "sha256": "c111ac138f867e07ea2a62ce0b75e9bf27ed9cd17fcaa6cfe0803f8252418bf2",
+    "cues": [
+      "bank",
+      "binary",
+      "eclipse",
+      "lift",
+      "plunge",
+      "rejoin"
+    ]
+  },
+  "94024": {
+    "title": "BurmaBell.aif",
+    "author": "LozKaye",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/94/94024_469745-hq.mp3",
+    "page": "https://freesound.org/people/LozKaye/sounds/94024/",
+    "file": "docs/audio/giants/source/fs_94024_BurmaBell-aif.mp3",
+    "sha256": "fa752a0d9ede31dca08de2c1060d4c848b5c0f3460b4f8cc6458b7371460bfc7",
+    "cues": [
+      "binary",
+      "eclipse",
+      "fusion",
+      "pulsar",
+      "rejoin"
+    ]
+  },
+  "543627": {
+    "title": "Deep Metal Hull Scrape.mp3",
+    "author": "belanhud",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/543/543627_11979494-hq.mp3",
+    "page": "https://freesound.org/people/belanhud/sounds/543627/",
+    "file": "docs/audio/ships/source/fs_543627_Deep-Metal-Hull-Scrape-mp3.mp3",
+    "sha256": "35680dfead01422aa0f6bfa88c3f1b39d1cb2a3cdbb5dee6bb59d3bfdb0f10c7",
+    "cues": [
+      "bore",
+      "graze",
+      "horizon",
+      "lift",
+      "strain",
+      "tension"
+    ]
+  },
+  "567251": {
+    "title": "Stones Falling",
+    "author": "iwanPlays",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/567/567251_7108319-hq.mp3",
+    "page": "https://freesound.org/people/iwanPlays/sounds/567251/",
+    "file": "docs/audio/rock/raw/fs_567251_Stones-Falling.mp3",
+    "sha256": "591a2edf260c2d5a59af34f41f9d0920a901a0c97f009f9d8687b3b7e37dc24a",
+    "cues": [
+      "bore",
+      "fallout"
+    ]
+  },
+  "342546": {
+    "title": "Ice cracking",
+    "author": "timbreknight",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/342/342546_3562222-hq.mp3",
+    "page": "https://freesound.org/people/timbreknight/sounds/342546/",
+    "file": "docs/audio/glacier/source/fs_342546_Ice-cracking.mp3",
+    "sha256": "b0fc5db758c884ed597de16c9c9093d3d91741dc02891f0f02ec0485861e8546",
+    "cues": [
+      "branches",
+      "fault"
+    ]
+  },
+  "677230": {
+    "title": "Break Ice",
+    "author": "davilca",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/677/677230_1177772-hq.mp3",
+    "page": "https://freesound.org/people/davilca/sounds/677230/",
+    "file": "docs/audio/glacier/source/fs_677230_Break-Ice.mp3",
+    "sha256": "3e60a2f936aee66963f01effb0c9cdb03f18dd640a3750659c93294f1655b3e4",
+    "cues": [
+      "branches"
+    ]
+  },
+  "109360": {
+    "title": "stone falls and breaks low pitch.aiff",
+    "author": "SoundCollectah",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/109/109360_1868848-hq.mp3",
+    "page": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "file": "docs/audio/rock/raw/fs_109360_stone-falls-and-breaks-low-pitch-aiff.mp3",
+    "sha256": "e4527bd8cec2045f4d84fad1cb59c34c295ad748d62c538256ccf134799056aa",
+    "cues": [
+      "branches"
+    ]
+  },
+  "268862": {
+    "title": "Slow Cracking Ice",
+    "author": "PhilllChabbb",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/268/268862_4205952-hq.mp3",
+    "page": "https://freesound.org/people/PhilllChabbb/sounds/268862/",
+    "file": "docs/audio/glacier/source/fs_268862_Slow-Cracking-Ice.mp3",
+    "sha256": "225236e0079d12e3f552ec49d31ae35f3db58d9d70581c6039a0326e02e3b1be",
+    "cues": [
+      "branches"
+    ]
+  },
+  "350750": {
+    "title": "stonehit1.wav",
+    "author": "aerror",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/350/350750_2472895-hq.mp3",
+    "page": "https://freesound.org/people/aerror/sounds/350750/",
+    "file": "docs/audio/rock/raw/fs_350750_stonehit1-wav.mp3",
+    "sha256": "3395dc9a8b8c554d7316d1995f6c44fb053d128c5bb8f4456bd5f166d6cb58df",
+    "cues": [
+      "breakout",
+      "graze",
+      "pulsar"
+    ]
+  },
+  "560510": {
+    "title": "Explosion_Debris_Short_Stereo.wav",
+    "author": "Nox_Sound",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/560/560510_9250976-hq.mp3",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/560510/",
+    "file": "docs/audio/pressure/source/fs_560510_Explosion_Debris_Short_Stereo-wav.mp3",
+    "sha256": "1dc08bbb882a0e2d1539d3cab76455eba444efc4016c9fd9607e1af256bbc909",
+    "cues": [
+      "breakout",
+      "burst",
+      "impact",
+      "strain"
+    ]
+  },
+  "625740": {
+    "title": "Foley_Natural_Ice_Breaking_Sequence_Stereo.wav",
+    "author": "Nox_Sound",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/625/625740_9250976-hq.mp3",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/625740/",
+    "file": "docs/audio/glacier/source/fs_625740_Foley_Natural_Ice_Breaking_Sequence_Ster.mp3",
+    "sha256": "388b6988c4cc021bbecce195e2c067edf721fd245064c4a895f4c03d54b16ff1",
+    "cues": [
+      "breakout",
+      "comet",
+      "ring"
+    ]
+  },
+  "251401": {
+    "title": "Dynamite explosion in the mountain",
+    "author": "felix.blume",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/251/251401_1661766-hq.mp3",
+    "page": "https://freesound.org/people/felix.blume/sounds/251401/",
+    "file": "docs/audio/space/passage/originals/fs_251401_Dynamite-explosion-in-the-mountain.mp3",
+    "sha256": "03ede4462a6657fdd181fa65f9aab9d6fcc181be6cdbb2fb461ee2aa638da318",
+    "cues": [
+      "burst",
+      "strain"
+    ]
+  },
+  "446753": {
+    "title": "Heavy Thunder Strike - no Rain - QUADRO.wav",
+    "author": "BlueDelta",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/446/446753_1790434-hq.mp3",
+    "page": "https://freesound.org/people/BlueDelta/sounds/446753/",
+    "file": "docs/audio/space/passage/originals/fs_446753_Heavy-Thunder-Strike-no-Rain-QUADRO-wav.mp3",
+    "sha256": "343c8e7a6d24b7f71fd65117cb0120bb01460127cbfdf00668c42a0b69ad9c00",
+    "cues": [
+      "burst"
+    ]
+  },
+  "512243": {
+    "title": "Rock Smash",
+    "author": "NeoSpica",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/512/512243_7704891-hq.mp3",
+    "page": "https://freesound.org/people/NeoSpica/sounds/512243/",
+    "file": "docs/audio/rock/raw/fs_512243_Rock-Smash.mp3",
+    "sha256": "1626b73acf51ed2dc86667bca72a7e0a916c0e0baf33768ca8a6bb1509abfe6a",
+    "cues": [
+      "burst",
+      "impact"
+    ]
+  },
+  "512126": {
+    "title": "Sailboat-wake_hissing-light_breeze.wav",
+    "author": "4billboards",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/512/512126_7771336-hq.mp3",
+    "page": "https://freesound.org/people/4billboards/sounds/512126/",
+    "file": "docs/audio/wake/source/fs_512126_Sailboat-wake_hissing-light_breeze-wav.mp3",
+    "sha256": "2ef6095b2ee2345e26fe555184e3c19da312f484cff49a7fdd250ba3ecf70d04",
+    "cues": [
+      "cloud",
+      "shock",
+      "wave"
+    ]
+  },
+  "427979": {
+    "title": "Short Whoosh, 13x",
+    "author": "Kinoton",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/427/427979_2247456-hq.mp3",
+    "page": "https://freesound.org/people/Kinoton/sounds/427979/",
+    "file": "docs/audio/turbine/source/fs_427979_Short-Whoosh-13x.mp3",
+    "sha256": "1fcee738b55df8edbde03a13186e6c3ea9f61235827ec1a241eb5d393edad614",
+    "cues": [
+      "cloud",
+      "fallout",
+      "plunge",
+      "shock"
+    ]
+  },
+  "199395": {
+    "title": "sand slide on glass FF676.aif",
+    "author": "martinimeniscus",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/199/199395_2320755-hq.mp3",
+    "page": "https://freesound.org/people/martinimeniscus/sounds/199395/",
+    "file": "docs/audio/sandstorm/source/fs_199395_sand-slide-on-glass-FF676-aif.mp3",
+    "sha256": "d4ebf52203a5d3564f8cf6d22dffd3b7e635c4b0ec72e8d91c6de9a297839e83",
+    "cues": [
+      "comet"
+    ]
+  },
+  "621138": {
+    "title": "Ice_Bending_01.flac",
+    "author": "wwstudioswastaken",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/621/621138_13582756-hq.mp3",
+    "page": "https://freesound.org/people/wwstudioswastaken/sounds/621138/",
+    "file": "docs/audio/glacier/source/fs_621138_Ice_Bending_01-flac.mp3",
+    "sha256": "59b56f21fd5ac539bc1b5ec1323ebe8ac0e86ea3f7a1ce31ceff729d1aa4ca5d",
+    "cues": [
+      "comet",
+      "ring"
+    ]
+  },
+  "380493": {
+    "title": "SFX_Destruction_Ice_x04.wav",
+    "author": "Euphrosyyn",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/380/380493_5051822-hq.mp3",
+    "page": "https://freesound.org/people/Euphrosyyn/sounds/380493/",
+    "file": "docs/audio/glacier/source/fs_380493_SFX_Destruction_Ice_x04-wav.mp3",
+    "sha256": "5a6bf2ad0699cef3316125ae7f43c7b0f93c2fdeee723ffa33eac6b1aa13ba45",
+    "cues": [
+      "fallout"
+    ]
+  },
+  "268055": {
+    "title": "two large cobblestone blocks",
+    "author": "jobel0092",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/268/268055_2795042-hq.mp3",
+    "page": "https://freesound.org/people/jobel0092/sounds/268055/",
+    "file": "docs/audio/rock/raw/fs_268055_two-large-cobblestone-blocks.mp3",
+    "sha256": "082112bfd653f639461ad528fe9cc270922c1257e090ca340e7a9edd4651dcb8",
+    "cues": [
+      "fault"
+    ]
+  },
+  "567249": {
+    "title": "Bricks/Stones/Rocks/Gravel Falling",
+    "author": "iwanPlays",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/567/567249_7108319-hq.mp3",
+    "page": "https://freesound.org/people/iwanPlays/sounds/567249/",
+    "file": "docs/audio/rock/raw/fs_567249_Bricks-Stones-Rocks-Gravel-Falling.mp3",
+    "sha256": "6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4",
+    "cues": [
+      "fault",
+      "graze",
+      "wave"
+    ]
+  },
+  "73678": {
+    "title": "TollBell.wav",
+    "author": "daytripper",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/73/73678_796067-hq.mp3",
+    "page": "https://freesound.org/people/daytripper/sounds/73678/",
+    "file": "docs/audio/giants/source/fs_73678_TollBell-wav.mp3",
+    "sha256": "b543a96bf788ac932f2dbf0a0d5fe47bad6a2ea5d23b5a56d798e8cd19f1a615",
+    "cues": [
+      "horizon",
+      "pulsar",
+      "strain",
+      "tension"
+    ]
+  },
+  "513694": {
+    "title": "impact-stone-heavy.wav",
+    "author": "kasparsj",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/513/513694_914915-hq.mp3",
+    "page": "https://freesound.org/people/kasparsj/sounds/513694/",
+    "file": "docs/audio/turbine/source/fs_513694_impact-stone-heavy-wav.mp3",
+    "sha256": "adcb2d60ec1d36174e3580927c73b0118a73939c0f6883ed33e524ac0ebffb19",
+    "cues": [
+      "impact"
+    ]
+  },
+  "730959": {
+    "title": "Heavy Whoosh",
+    "author": "SoundBiterSFX",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/730/730959_15857333-hq.mp3",
+    "page": "https://freesound.org/people/SoundBiterSFX/sounds/730959/",
+    "file": "docs/audio/turbine/source/fs_730959_Heavy-Whoosh.mp3",
+    "sha256": "4fcd399e968a623ad49ca0e0ad4a09401aef3363c71e97e76f3281effe41ca33",
+    "cues": [
+      "lift",
+      "plunge",
+      "shock",
+      "wave"
+    ]
+  },
+  "539823": {
+    "title": "Bubbles 001.wav",
+    "author": "ristooooo1",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/539/539823_6205597-hq.mp3",
+    "page": "https://freesound.org/people/ristooooo1/sounds/539823/",
+    "file": "docs/audio/giants/source/fs_539823_Bubbles-001-wav.mp3",
+    "sha256": "c83007f52922d9cd8d7c07fb1c95f62bb5cdede07190634f431c0ec306387030",
+    "cues": [
+      "magma"
+    ]
+  },
+  "496836": {
+    "title": "Metallic Groan",
+    "author": "hinchinbrook",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/496/496836_9847211-hq.mp3",
+    "page": "https://freesound.org/people/hinchinbrook/sounds/496836/",
+    "file": "docs/audio/turbine/source/fs_496836_Metallic-Groan.mp3",
+    "sha256": "6338c39f45ae7407ae4a388822a011e8849816549df4d74dbcd77662816a4f8c",
+    "cues": [
+      "strain",
+      "tension"
+    ]
+  }
+}

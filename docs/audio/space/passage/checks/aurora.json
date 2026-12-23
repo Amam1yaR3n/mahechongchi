@@ -1,0 +1,37 @@
+{
+  "name": "aurora",
+  "sources": {
+    "737896": {
+      "file": "docs/audio/glacier/source/fs_737896_Ice-Lake-fractures.mp3",
+      "sha256": "54e53658a5feb0e4667b9f691d82f9cd7055a21230b4a3ab94a51cf12eceebe5",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "58.174694",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "48325": {
+      "file": "docs/audio/space/passage/originals/fs_48325_SingingBowl-wav.mp3",
+      "sha256": "5904d72718efbd683e9722187336d7bc8695fabbac3e08d580c6f835f5106deb",
+      "sample_rate": "22050",
+      "channels": 2,
+      "duration": "60.055510",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -31.2,
+    -14.8
+  ],
+  "gain": 1.4,
+  "lufs": -29.8,
+  "dBTP": -13.4,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "2.370000",
+  "pcm": "8d23bc53fb9a2c4ed39e839492fb87f6a0f1178a5de394db7f12bfbf3c3fc2d9",
+  "recipe": "2ddd4795710389979bb840ce9cd8561ecf6e75e801f9ae9b8a7e55c86d57e1b1"
+}

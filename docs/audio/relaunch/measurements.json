@@ -1,0 +1,102 @@
+{
+  "A-blast": {
+    "original": "mk_2186_Blast-hit-with-echo.wav",
+    "source": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "bits_per_sample": 16,
+      "duration": "3.064195"
+    },
+    "start": 0.022,
+    "cut_duration": 1.29,
+    "fade": 0.22,
+    "preview_url": "https://assets.mixkit.co/active_storage/sfx/2186/2186-preview.mp3",
+    "level": -11.9,
+    "peak": -0.3,
+    "preview": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "1.750000"
+    },
+    "gain": -8.1,
+    "LUFS_I": -20.0,
+    "dBTP": -8.4,
+    "mono_LUFS_I": -24.5
+  },
+  "B-laser": {
+    "original": "mk_1467_Cinematic-laser-swoosh.wav",
+    "source": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "1.349977"
+    },
+    "start": 0.248,
+    "cut_duration": 0.71,
+    "fade": 0.11,
+    "preview_url": "https://assets.mixkit.co/active_storage/sfx/1467/1467-preview.mp3",
+    "level": -14.6,
+    "peak": 0.0,
+    "preview": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "1.750000"
+    },
+    "gain": -5.4,
+    "LUFS_I": -20.0,
+    "dBTP": -5.4,
+    "mono_LUFS_I": -22.7
+  },
+  "C-snap": {
+    "original": "mk_1694_Short-explosion.wav",
+    "source": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "bits_per_sample": 16,
+      "duration": "1.255057"
+    },
+    "start": 0,
+    "cut_duration": 0.68,
+    "fade": 0.1,
+    "preview_url": "https://assets.mixkit.co/active_storage/sfx/1694/1694-preview.mp3",
+    "level": -16.9,
+    "peak": -0.9,
+    "preview": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "1.750000"
+    },
+    "gain": -3.1,
+    "LUFS_I": -20.0,
+    "dBTP": -4.0,
+    "mono_LUFS_I": -23.0
+  },
+  "D-space": {
+    "original": "mk_774_Space-impact.wav",
+    "source": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "bits_per_sample": 16,
+      "duration": "4.946032"
+    },
+    "start": 0.045,
+    "cut_duration": 1.48,
+    "fade": 0.29,
+    "preview_url": "https://assets.mixkit.co/active_storage/sfx/774/774-preview.mp3",
+    "level": -15.3,
+    "peak": -0.2,
+    "preview": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 24,
+      "duration": "1.750000"
+    },
+    "gain": -4.7,
+    "LUFS_I": -20.0,
+    "dBTP": -4.9,
+    "mono_LUFS_I": -23.5
+  }
+}

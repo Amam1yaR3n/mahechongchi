@@ -1,0 +1,47 @@
+{
+  "original": {
+    "sample_rate": "48000",
+    "channels": 2,
+    "bits_per_sample": 24,
+    "duration": "1.750000",
+    "LUFS": -19.1,
+    "dBTP": -4.4,
+    "mono_LUFS": -23.1,
+    "game": [
+      -19.1,
+      -4.5
+    ],
+    "peak_ms": 75,
+    "tail_db": -38.17
+  },
+  "weight": {
+    "sample_rate": "48000",
+    "channels": 2,
+    "bits_per_sample": 24,
+    "duration": "1.750000",
+    "LUFS": -19.1,
+    "dBTP": -7.1,
+    "mono_LUFS": -23.0,
+    "game": [
+      -18.6,
+      -6.6
+    ],
+    "peak_ms": 65,
+    "tail_db": -37.48
+  },
+  "double": {
+    "sample_rate": "48000",
+    "channels": 2,
+    "bits_per_sample": 24,
+    "duration": "1.750000",
+    "LUFS": -19.1,
+    "dBTP": -9.3,
+    "mono_LUFS": -23.4,
+    "game": [
+      -18.6,
+      -8.8
+    ],
+    "peak_ms": 85,
+    "tail_db": -34.13
+  }
+}

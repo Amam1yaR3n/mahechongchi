@@ -1,0 +1,290 @@
+{
+  "sources": {
+    "675472": {
+      "file": "car-675472.mp3",
+      "title": "S36-23 Man falling on car hood; foley.wav",
+      "author": "craigsmith",
+      "page": "https://freesound.org/people/craigsmith/sounds/675472/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/675/675472_2524442-hq.mp3",
+      "reportedDownloads": 51,
+      "stats": null
+    },
+    "237375": {
+      "file": "car-237375.mp3",
+      "title": "Car Crash",
+      "author": "squareal",
+      "page": "https://freesound.org/people/squareal/sounds/237375/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/237/237375_1502374-hq.mp3",
+      "reportedDownloads": 104739,
+      "stats": "↓104739 ★4.5(694)"
+    },
+    "675460": {
+      "file": "car-675460.mp3",
+      "title": "S37-12 Car crash; no motor sound; metallic.wav",
+      "author": "craigsmith",
+      "page": "https://freesound.org/people/craigsmith/sounds/675460/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/675/675460_2524442-hq.mp3",
+      "reportedDownloads": 258,
+      "stats": null
+    },
+    "592388": {
+      "file": "car-592388.mp3",
+      "title": "Car Crash (with Glass)",
+      "author": "magnuswaker",
+      "page": "https://freesound.org/people/magnuswaker/sounds/592388/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/592/592388_11537497-hq.mp3",
+      "reportedDownloads": 18866,
+      "stats": "↓18866 ★4.5(278)"
+    }
+  },
+  "sampleRate": 48000,
+  "channels": 1,
+  "highpassHz": 42,
+  "timelineSeconds": [
+    0.18,
+    1.36,
+    2.85
+  ],
+  "variants": [
+    {
+      "label": "A",
+      "blocked": [
+        {
+          "id": 675472,
+          "startSeconds": 26.255,
+          "durationSeconds": 0.275,
+          "gainDb": -3.5,
+          "fadeOutSeconds": 0.08,
+          "rate": 0.98,
+          "delayMs": 0,
+          "fadeInSeconds": 0.004,
+          "lowpassHz": null
+        }
+      ],
+      "launched": [
+        [
+          {
+            "id": 675472,
+            "startSeconds": 12.293,
+            "durationSeconds": 0.32,
+            "gainDb": -4,
+            "fadeOutSeconds": 0.08,
+            "rate": 1,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 237375,
+            "startSeconds": 0.401,
+            "durationSeconds": 0.56,
+            "gainDb": -6,
+            "fadeOutSeconds": 0.16,
+            "rate": 1.01,
+            "delayMs": 12,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ],
+        [
+          {
+            "id": 675472,
+            "startSeconds": 22.246,
+            "durationSeconds": 0.34,
+            "gainDb": -3,
+            "fadeOutSeconds": 0.08,
+            "rate": 0.98,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 237375,
+            "startSeconds": 0.41,
+            "durationSeconds": 0.52,
+            "gainDb": -6.5,
+            "fadeOutSeconds": 0.17,
+            "rate": 0.935,
+            "delayMs": 9,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ]
+      ],
+      "audition": {
+        "file": "preview/A.wav",
+        "levelDb": -2.4,
+        "lufs": -25.2,
+        "truePeakDbtp": -7.9
+      }
+    },
+    {
+      "label": "B",
+      "blocked": [
+        {
+          "id": 675472,
+          "startSeconds": 27.861,
+          "durationSeconds": 0.33,
+          "gainDb": -4,
+          "fadeOutSeconds": 0.08,
+          "rate": 0.91,
+          "delayMs": 0,
+          "fadeInSeconds": 0.004,
+          "lowpassHz": null
+        }
+      ],
+      "launched": [
+        [
+          {
+            "id": 675472,
+            "startSeconds": 15.517,
+            "durationSeconds": 0.32,
+            "gainDb": -3,
+            "fadeOutSeconds": 0.08,
+            "rate": 0.93,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 675460,
+            "startSeconds": 0.084,
+            "durationSeconds": 0.75,
+            "gainDb": -4,
+            "fadeOutSeconds": 0.28,
+            "rate": 0.96,
+            "delayMs": 4,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          }
+        ],
+        [
+          {
+            "id": 675472,
+            "startSeconds": 31.928,
+            "durationSeconds": 0.35,
+            "gainDb": -4,
+            "fadeOutSeconds": 0.08,
+            "rate": 0.95,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 675460,
+            "startSeconds": 1.604,
+            "durationSeconds": 0.68,
+            "gainDb": -4.5,
+            "fadeOutSeconds": 0.24,
+            "rate": 1.02,
+            "delayMs": 12,
+            "fadeInSeconds": 0.014,
+            "lowpassHz": null
+          }
+        ]
+      ],
+      "audition": {
+        "file": "preview/B.wav",
+        "levelDb": -2.62,
+        "lufs": -25.2,
+        "truePeakDbtp": -7.1
+      }
+    },
+    {
+      "label": "C",
+      "blocked": [
+        {
+          "id": 675472,
+          "startSeconds": 39.456,
+          "durationSeconds": 0.26,
+          "gainDb": -3.5,
+          "fadeOutSeconds": 0.08,
+          "rate": 1,
+          "delayMs": 0,
+          "fadeInSeconds": 0.004,
+          "lowpassHz": null
+        }
+      ],
+      "launched": [
+        [
+          {
+            "id": 675472,
+            "startSeconds": 9.691,
+            "durationSeconds": 0.32,
+            "gainDb": -3,
+            "fadeOutSeconds": 0.08,
+            "rate": 0.98,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 592388,
+            "startSeconds": 0,
+            "durationSeconds": 0.74,
+            "gainDb": -12.5,
+            "fadeOutSeconds": 0.28,
+            "rate": 0.965,
+            "delayMs": 23,
+            "fadeInSeconds": 0.003,
+            "lowpassHz": 9500
+          }
+        ],
+        [
+          {
+            "id": 675472,
+            "startSeconds": 34.54,
+            "durationSeconds": 0.36,
+            "gainDb": -1,
+            "fadeOutSeconds": 0.08,
+            "rate": 0.94,
+            "delayMs": 0,
+            "fadeInSeconds": 0.004,
+            "lowpassHz": null
+          },
+          {
+            "id": 592388,
+            "startSeconds": 0.312,
+            "durationSeconds": 0.78,
+            "gainDb": -10.5,
+            "fadeOutSeconds": 0.305,
+            "rate": 1.01,
+            "delayMs": 31,
+            "fadeInSeconds": 0.01,
+            "lowpassHz": 9500
+          }
+        ]
+      ],
+      "audition": {
+        "file": "preview/C.wav",
+        "levelDb": -2.35,
+        "lufs": -25.1,
+        "truePeakDbtp": -6.7
+      }
+    }
+  ],
+  "cityComparison": {
+    "file": "preview/city-ABC.wav",
+    "background": "../city/preview/city-run.wav",
+    "backgroundDb": -7,
+    "impactDb": -1.5,
+    "impactIndex": 0,
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "timesSeconds": [
+      1.4,
+      3.7,
+      6.0
+    ],
+    "levelDb": 2.74,
+    "lufs": -26.0,
+    "truePeakDbtp": -5.2
+  }
+}

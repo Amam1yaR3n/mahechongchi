@@ -1,0 +1,47 @@
+{
+  "name": "impact",
+  "sources": {
+    "513694": {
+      "file": "docs/audio/turbine/source/fs_513694_impact-stone-heavy-wav.mp3",
+      "sha256": "adcb2d60ec1d36174e3580927c73b0118a73939c0f6883ed33e524ac0ebffb19",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "1.149388",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "512243": {
+      "file": "docs/audio/rock/raw/fs_512243_Rock-Smash.mp3",
+      "sha256": "1626b73acf51ed2dc86667bca72a7e0a916c0e0baf33768ca8a6bb1509abfe6a",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "8.952000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "560510": {
+      "file": "docs/audio/pressure/source/fs_560510_Explosion_Debris_Short_Stereo-wav.mp3",
+      "sha256": "1dc08bbb882a0e2d1539d3cab76455eba444efc4016c9fd9607e1af256bbc909",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.536000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -23.4,
+    -7.5
+  ],
+  "gain": 3.3,
+  "lufs": -20.1,
+  "dBTP": -4.2,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "1.420000",
+  "pcm": "c99e95652df8d13aea16ae4f28225fa39dbbb8f4abd97bdcc7082e20e87a4e7e",
+  "recipe": "3cff8bf9b9bb16a4f917dc7e75988053de39f764d86a97d42ab51a562676aafc"
+}

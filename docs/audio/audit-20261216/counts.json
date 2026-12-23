@@ -1,0 +1,138 @@
+{
+  "1x": {
+    "seconds": 3957.017,
+    "breakdown": [
+      {
+        "era": "现代",
+        "steps": 3953,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 107,
+        "landings": 200,
+        "synthetic_landings": 178,
+        "generic_contacts": 0
+      },
+      {
+        "era": "工业时代",
+        "steps": 2897,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 22,
+        "landings": 97,
+        "synthetic_landings": 81,
+        "generic_contacts": 0
+      },
+      {
+        "era": "古代",
+        "steps": 2754,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 17,
+        "landings": 124,
+        "synthetic_landings": 106,
+        "generic_contacts": 0
+      },
+      {
+        "era": "冰河时代",
+        "steps": 2824,
+        "synthetic_steps": 2824,
+        "hybrid_sand_steps": 0,
+        "landings": 125,
+        "synthetic_landings": 125,
+        "generic_contacts": 0
+      },
+      {
+        "era": "恐龙时代",
+        "steps": 2848,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 0,
+        "landings": 108,
+        "synthetic_landings": 89,
+        "generic_contacts": 0
+      },
+      {
+        "era": "远古地球",
+        "steps": 2777,
+        "synthetic_steps": 1676,
+        "hybrid_sand_steps": 0,
+        "landings": 135,
+        "synthetic_landings": 114,
+        "generic_contacts": 0
+      },
+      {
+        "era": "原始地球",
+        "steps": 2756,
+        "synthetic_steps": 2756,
+        "hybrid_sand_steps": 0,
+        "landings": 138,
+        "synthetic_landings": 138,
+        "generic_contacts": 0
+      }
+    ]
+  },
+  "24x": {
+    "seconds": 185.0,
+    "breakdown": [
+      {
+        "era": "现代",
+        "steps": 193,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 8,
+        "landings": 11,
+        "synthetic_landings": 9,
+        "generic_contacts": 0
+      },
+      {
+        "era": "工业时代",
+        "steps": 134,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 5,
+        "landings": 9,
+        "synthetic_landings": 9,
+        "generic_contacts": 0
+      },
+      {
+        "era": "古代",
+        "steps": 138,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 2,
+        "landings": 8,
+        "synthetic_landings": 7,
+        "generic_contacts": 0
+      },
+      {
+        "era": "冰河时代",
+        "steps": 124,
+        "synthetic_steps": 124,
+        "hybrid_sand_steps": 0,
+        "landings": 13,
+        "synthetic_landings": 13,
+        "generic_contacts": 0
+      },
+      {
+        "era": "恐龙时代",
+        "steps": 141,
+        "synthetic_steps": 0,
+        "hybrid_sand_steps": 0,
+        "landings": 5,
+        "synthetic_landings": 4,
+        "generic_contacts": 0
+      },
+      {
+        "era": "远古地球",
+        "steps": 140,
+        "synthetic_steps": 56,
+        "hybrid_sand_steps": 0,
+        "landings": 8,
+        "synthetic_landings": 6,
+        "generic_contacts": 0
+      },
+      {
+        "era": "原始地球",
+        "steps": 156,
+        "synthetic_steps": 156,
+        "hybrid_sand_steps": 0,
+        "landings": 5,
+        "synthetic_landings": 5,
+        "generic_contacts": 0
+      }
+    ]
+  }
+}

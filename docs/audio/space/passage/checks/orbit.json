@@ -1,0 +1,27 @@
+{
+  "name": "orbit",
+  "sources": {
+    "48325": {
+      "file": "docs/audio/space/passage/originals/fs_48325_SingingBowl-wav.mp3",
+      "sha256": "5904d72718efbd683e9722187336d7bc8695fabbac3e08d580c6f835f5106deb",
+      "sample_rate": "22050",
+      "channels": 2,
+      "duration": "60.055510",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -25.4,
+    -13.9
+  ],
+  "gain": -6.6,
+  "lufs": -32.0,
+  "dBTP": -20.5,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "12.000000",
+  "pcm": "66369b6561105740423967e74131716877e4073b609d6b519e71df8403e4d343",
+  "recipe": "01ee515331f5d329c4c03a1f6187c03342e2ba81d37a56f548ace632c8728a01"
+}

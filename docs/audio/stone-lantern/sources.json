@@ -1,0 +1,172 @@
+{
+  "109360": {
+    "author": "SoundCollectah",
+    "downloads": 9273,
+    "file": "rock/raw/fs_109360_stone-falls-and-breaks-low-pitch-aiff.mp3",
+    "format": "48000,2,4.632000",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -29.6,
+      -0.0
+    ],
+    "page": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "sha256": "e4527bd8cec2045f4d84fad1cb59c34c295ad748d62c538256ccf134799056aa",
+    "source": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "stats": "↓9273 ★4.5(76)",
+    "used": true
+  },
+  "179365": {
+    "author": "lolamadeus",
+    "downloads": 3395,
+    "file": "stone-lantern/source/fs_179365_Small-Rock-and-Stone-Hits-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/lolamadeus/sounds/179365/",
+    "preview": "https://cdn.freesound.org/previews/179/179365_544580-hq.mp3",
+    "sha256": "32a4101259bb2105e525eab430ca2cf80f34c5b375544e37b08343036c6f3972",
+    "stats": "↓3395 ★4.5(40)",
+    "title": "Small Rock and Stone Hits.wav",
+    "used": true
+  },
+  "264206": {
+    "author": "kessir",
+    "downloads": 445,
+    "file": "paifang/source/fs_264206_Metal-belt-buckle-draping-on-stone-floor.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kessir/sounds/264206/",
+    "preview": "https://cdn.freesound.org/previews/264/264206_4521595-hq.mp3",
+    "sha256": "e49b91c7e7306d320ed157911d1d0f74bb4977d0bf0b2994277ef643da850064",
+    "stats": "↓445 ★3.3(3)",
+    "title": "Metal belt buckle draping on stone floor and clanging",
+    "used": true
+  },
+  "268055": {
+    "author": "jobel0092",
+    "downloads": 1664,
+    "file": "rock/raw/fs_268055_two-large-cobblestone-blocks.mp3",
+    "format": "44100,2,18.181224",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -24.5,
+      -0.7
+    ],
+    "page": "https://freesound.org/people/jobel0092/sounds/268055/",
+    "sha256": "082112bfd653f639461ad528fe9cc270922c1257e090ca340e7a9edd4651dcb8",
+    "source": "https://freesound.org/people/jobel0092/sounds/268055/",
+    "stats": "↓1664 ★4.6(17)",
+    "used": true
+  },
+  "350750": {
+    "author": "aerror",
+    "downloads": 930,
+    "file": "rock/raw/fs_350750_stonehit1-wav.mp3",
+    "format": "44100,2,3.552653",
+    "license": "CC0",
+    "lufs_dbtp": [
+      -22.1,
+      -0.2
+    ],
+    "page": "https://freesound.org/people/aerror/sounds/350750/",
+    "sha256": "3395dc9a8b8c554d7316d1995f6c44fb053d128c5bb8f4456bd5f166d6cb58df",
+    "source": "https://freesound.org/people/aerror/sounds/350750/",
+    "stats": "↓930 ★4.8(18)",
+    "used": true
+  },
+  "364992": {
+    "author": "forfie",
+    "downloads": 9382,
+    "file": "ice-camp/source/fs_364992_Bonfire.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/forfie/sounds/364992/",
+    "preview": "https://cdn.freesound.org/previews/364/364992_4351264-hq.mp3",
+    "sha256": "ed733cc2101f0c25f00b6fe172fa323bda6da95f83a9eba44f7a53d4b0b153d2",
+    "stats": "↓9382 ★4.6(93)",
+    "title": "Bonfire",
+    "used": true
+  },
+  "369981": {
+    "author": "northern87",
+    "downloads": 1961,
+    "file": "paifang/source/fs_369981_Stone-dropping-to-ground_northern87.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/northern87/sounds/369981/",
+    "preview": "https://cdn.freesound.org/previews/369/369981_1196518-hq.mp3",
+    "sha256": "9b14695665c8e2098086e3aa918a3a082aa7856e32deb4405e0d85da7339d763",
+    "stats": "↓1961 ★4.9(15)",
+    "title": "Stone dropping to ground_northern87",
+    "used": true
+  },
+  "508110": {
+    "author": "ahriik",
+    "downloads": 3672,
+    "file": "ice-camp/source/fs_508110_fire-ambience-flames-crackles-pops-burni.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/ahriik/sounds/508110/",
+    "preview": "https://cdn.freesound.org/previews/508/508110_6657854-hq.mp3",
+    "sha256": "b413b8b99bf8c54fee3460ee0d1d3d71069b584705f15dad13cafff1e69471ca",
+    "stats": "↓3672 ★4.9(74)",
+    "title": "fire ambience, flames, crackles, pops, burning",
+    "used": true
+  },
+  "513694": {
+    "author": "kasparsj",
+    "downloads": 1129,
+    "file": "stone-lantern/source/fs_513694_impact-stone-heavy-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kasparsj/sounds/513694/",
+    "preview": "https://cdn.freesound.org/previews/513/513694_914915-hq.mp3",
+    "sha256": "adcb2d60ec1d36174e3580927c73b0118a73939c0f6883ed33e524ac0ebffb19",
+    "stats": "↓1129 ★4.8(21)",
+    "title": "impact-stone-heavy.wav",
+    "used": true
+  },
+  "516924": {
+    "author": "mariethompson",
+    "downloads": 136,
+    "file": "stone-lantern/source/fs_516924_rubbing-pottery-or-sandstone-mp3.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/mariethompson/sounds/516924/",
+    "preview": "https://cdn.freesound.org/previews/516/516924_2094018-hq.mp3",
+    "sha256": "4f5dc34314a0292fae9c86a431fb4c0ce31d378a253ed63353951bc9867a4ca2",
+    "stats": "↓136 ★4.0(3)",
+    "title": "rubbing pottery or sandstone.mp3",
+    "used": true
+  },
+  "676730": {
+    "LUFS_I": -22.1,
+    "audio": {
+      "channels": 2,
+      "duration": "44.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "obbus",
+    "dBTP": -0.1,
+    "desc": "Hammers and mallets on wood beams, planks and timbers",
+    "downloads": 265,
+    "dur": "44.0s",
+    "file": "ancient/source/fs_676730_Wooden-Impacts-aiff.mp3",
+    "key": "fs:676730",
+    "license": "CC0",
+    "page": "https://freesound.org/people/obbus/sounds/676730/",
+    "preview": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "sha256": "349a4c40077bdf33affed5c3052c46312794f18dc24ee45a5bab8849eff6b8e9",
+    "stats": "↓265 ★4.6(8)",
+    "title": "Wooden Impacts.aiff",
+    "url": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "used": true
+  },
+  "792525": {
+    "author": "randbsoundbites",
+    "downloads": 113,
+    "file": "stone-lantern/source/fs_792525_Opening-closing-a-small-metal-container.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/randbsoundbites/sounds/792525/",
+    "preview": "https://cdn.freesound.org/previews/792/792525_16968183-hq.mp3",
+    "sha256": "7a7b1d20f26ec2af884b2ff4b5da6d7eee5d50b389c0929b051b7abb14e7ca5d",
+    "stats": "↓113 ★4.8(4)",
+    "title": "Opening & closing a small metal container",
+    "used": true
+  }
+}

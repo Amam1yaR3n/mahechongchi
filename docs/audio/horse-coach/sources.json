@@ -1,0 +1,317 @@
+{
+  "175356": {
+    "author": "Max_Headroom",
+    "downloads": 16063,
+    "file": "horse-coach/source/fs_175356_Horse-Galloping-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Max_Headroom/sounds/175356/",
+    "preview": "https://cdn.freesound.org/previews/175/175356_2861652-hq.mp3",
+    "sha256": "ed8c2339488feca16a050f22101b7921034d646e8f479c577966d67d1b345c94",
+    "stats": "↓16063 ★4.6(116)",
+    "title": "Horse Galloping.wav",
+    "used": false
+  },
+  "215162": {
+    "author": "OtisJames",
+    "downloads": 34867,
+    "file": "giants/source/fs_215162_thud-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/OtisJames/sounds/215162/",
+    "preview": "https://cdn.freesound.org/previews/215/215162_4027196-hq.mp3",
+    "sha256": "75bdc3c309fd2403a6f3091d79b9a8bb5ed49762a957e7f6704999be8020d31f",
+    "title": "thud.wav",
+    "used": true
+  },
+  "234863": {
+    "author": "mlsulli",
+    "downloads": 2842,
+    "file": "ice-camp/source/fs_234863_Leather-Belt-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/mlsulli/sounds/234863/",
+    "preview": "https://cdn.freesound.org/previews/234/234863_3883507-hq.mp3",
+    "sha256": "5fab7bb71e7cd7cfc92640b69184f87a3adbc3754b50c02c3f29beadb7dab767",
+    "stats": "↓2842 ★4.8(24)",
+    "title": "Leather Belt.wav",
+    "used": true
+  },
+  "349273": {
+    "LUFS_I": -23.1,
+    "audio": {
+      "channels": 1,
+      "duration": "2.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "deleted_user_2104797",
+    "dBTP": -0.4,
+    "desc": "Dropping some wood indoors.",
+    "downloads": 901,
+    "dur": "2.0s",
+    "file": "ancient/source/fs_349273_Clatter-wood_11-wav.mp3",
+    "key": "fs:349273",
+    "license": "CC0",
+    "page": "https://freesound.org/people/deleted_user_2104797/sounds/349273/",
+    "preview": "https://cdn.freesound.org/previews/349/349273_2104797-hq.mp3",
+    "sha256": "c71dadd9a2a2e6530f4a019058ff1243e726b71891969098fa07ecd3bf99aec9",
+    "stats": "↓901 ★5.0(23)",
+    "title": "Clatter wood_11.wav",
+    "url": "https://cdn.freesound.org/previews/349/349273_2104797-hq.mp3",
+    "used": true
+  },
+  "387240": {
+    "author": "nettimato",
+    "downloads": 11106,
+    "file": "giants/source/fs_387240_chain.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/nettimato/sounds/387240/",
+    "preview": "https://cdn.freesound.org/previews/387/387240_1815993-hq.mp3",
+    "rating": "★4.6(95)",
+    "sha256": "74e8b77a267ff5c155d17cf73521a292f1f26554ee3f8c37d838aa41286fe835",
+    "title": "chain",
+    "used": true,
+    "usedBy": [
+      "airship",
+      "bell",
+      "train",
+      "wheel"
+    ]
+  },
+  "400653": {
+    "LUFS_I": -26.6,
+    "audio": {
+      "channels": 2,
+      "duration": "11.760000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "LampEight",
+    "dBTP": -3.8,
+    "desc": "",
+    "downloads": 903,
+    "dur": "11.7s",
+    "file": "ancient/source/fs_400653_Wood-panel-small-snap-crack-prise.mp3",
+    "key": "fs:400653",
+    "license": "CC0",
+    "page": "https://freesound.org/people/LampEight/sounds/400653/",
+    "preview": "https://cdn.freesound.org/previews/400/400653_706234-hq.mp3",
+    "sha256": "51a438c6bdb124896936b08bb00a28970eba4be27d5073d02aa7d7ca7f93e17f",
+    "stats": "↓903 ★4.7(14)",
+    "title": "Wood panel small snap crack prise",
+    "url": "https://cdn.freesound.org/previews/400/400653_706234-hq.mp3",
+    "used": true
+  },
+  "435534": {
+    "author": "vintage2005",
+    "downloads": 1488,
+    "file": "ice-camp/source/fs_435534_Leather-bag-being-dropped-and-picked-up.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/vintage2005/sounds/435534/",
+    "preview": "https://cdn.freesound.org/previews/435/435534_4807538-hq.mp3",
+    "sha256": "6244c8fc4a7770e7f00a30ed4cd176708c238c4296f8c49950a00b896c03a299",
+    "stats": "↓1488 ★4.7(26)",
+    "title": "Leather bag being dropped and picked up",
+    "used": true
+  },
+  "437110": {
+    "author": "craigsmith",
+    "downloads": 1740,
+    "file": "horse-coach/source/fs_437110_G38-15-Perfect-Horse-Whinny-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/craigsmith/sounds/437110/",
+    "preview": "https://cdn.freesound.org/previews/437/437110_2524442-hq.mp3",
+    "sha256": "608e8729ca413bc1a901868900895a0f1cd89459331614a1918953451c6b9079",
+    "stats": "↓1740 ★4.9(39)",
+    "title": "G38-15-Perfect Horse Whinny.wav",
+    "used": true
+  },
+  "437111": {
+    "author": "craigsmith",
+    "downloads": 4022,
+    "file": "horse-coach/source/fs_437111_G38-16-Four-Horse-Snorts-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/craigsmith/sounds/437111/",
+    "preview": "https://cdn.freesound.org/previews/437/437111_2524442-hq.mp3",
+    "sha256": "a700da65f76e52e914ef7214dd207b49067f313d3d2f8a857e64b6f9bb6b8ac0",
+    "stats": "↓4022 ★4.2(56)",
+    "title": "G38-16-Four Horse Snorts.wav",
+    "used": true
+  },
+  "475481": {
+    "author": "o_ciz",
+    "downloads": 315,
+    "file": "horse-coach/source/fs_475481_Horse-harness_1-metal-cling-jingle-WAV.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/o_ciz/sounds/475481/",
+    "preview": "https://cdn.freesound.org/previews/475/475481_7009965-hq.mp3",
+    "sha256": "bf58578372871414f0af75a48ad65de069827402c1016ee9c9c1e11644b9257f",
+    "stats": "↓315 ★4.0(4)",
+    "title": "Horse harness_1(metal, cling, jingle).WAV",
+    "used": true
+  },
+  "502511": {
+    "LUFS_I": -33.5,
+    "audio": {
+      "channels": 2,
+      "duration": "1.227755",
+      "sample_rate": "44100",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Rudmer_Rotteveel",
+    "dBTP": -11.0,
+    "desc": "",
+    "downloads": 3484,
+    "dur": "1.2s",
+    "file": "ancient/source/fs_502511_Wood-Creak-Single-V3.mp3",
+    "key": "fs:502511",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/",
+    "preview": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "sha256": "88dfbeb46402c1de10b9425cd1794b6ae916deb96610434e29b6be6e80d572f0",
+    "stats": "↓3484 ★4.9(58)",
+    "title": "Wood Creak Single V3",
+    "url": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+    "used": true
+  },
+  "518791": {
+    "LUFS_I": -20.8,
+    "audio": {
+      "channels": 2,
+      "duration": "60.936000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "Sonicquinn",
+    "dBTP": 3.2,
+    "desc": "Breaking wooden plywood",
+    "downloads": 337,
+    "dur": "60.9s",
+    "file": "ancient/source/fs_518791_Foley_Elements_Wood_Breaking-Ply_StereoS.mp3",
+    "key": "fs:518791",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Sonicquinn/sounds/518791/",
+    "preview": "https://cdn.freesound.org/previews/518/518791_8913961-hq.mp3",
+    "sha256": "6af93912de50835d56a9b1b9607ef0b8813106b6a6349803f9cffb83d27c9645",
+    "stats": "↓337 ★4.2(6)",
+    "title": "Foley_Elements_Wood_Breaking-Ply_StereoSP_192000.wav",
+    "url": "https://cdn.freesound.org/previews/518/518791_8913961-hq.mp3",
+    "used": true
+  },
+  "538438": {
+    "author": "bruno.auzet",
+    "downloads": 4437,
+    "file": "horse-coach/source/fs_538438_horse-with-old-cart-wav.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/bruno.auzet/sounds/538438/",
+    "preview": "https://cdn.freesound.org/previews/538/538438_11519060-hq.mp3",
+    "sha256": "397929ddf6cb1a505d5d0a825ce54e8b8dbba248c090a1f684191f918048be8d",
+    "stats": "↓4437 ★4.8(104)",
+    "title": "horse with old cart.wav",
+    "used": true
+  },
+  "564628": {
+    "author": "D4XX",
+    "downloads": 7903,
+    "file": "horse-coach/source/fs_564628_Single-Horse-Galopp.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/D4XX/sounds/564628/",
+    "preview": "https://cdn.freesound.org/previews/564/564628_887696-hq.mp3",
+    "sha256": "d78f640c99a46b9804af12c9a9832246a11f396616e093c60e456ab7c4cb4ce4",
+    "stats": "↓7903 ★4.5(91)",
+    "title": "Single Horse Galopp",
+    "used": true
+  },
+  "569694": {
+    "author": "Sheyvan",
+    "downloads": 89,
+    "file": "ships/source/fs_569694_Wood-Break-Planks-Multiple-9.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/Sheyvan/sounds/569694/",
+    "preview": "https://cdn.freesound.org/previews/569/569694_3248005-hq.mp3",
+    "sha256": "6b2c942e7370f078bc154da541d40b3427e659d22feecca5383bdf662bf26932",
+    "stats": "↓89 ★-",
+    "title": "Wood Break Planks Multiple 9",
+    "used": true
+  },
+  "589866": {
+    "author": "TheLittleCrow",
+    "downloads": 956,
+    "file": "ships/source/fs_589866_Wooden-Planks-Dropping-on-Concrete-Break.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+    "preview": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "sha256": "deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e",
+    "stats": "↓956 ★4.9(25)",
+    "title": "Wooden Planks Dropping on Concrete, Breaking Wood",
+    "used": true
+  },
+  "59569": {
+    "author": "3bagbrew",
+    "downloads": 15816,
+    "file": "horse-coach/source/fs_59569_horse-mp3.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/3bagbrew/sounds/59569/",
+    "preview": "https://cdn.freesound.org/previews/59/59569_571436-hq.mp3",
+    "sha256": "71cdc764b1a93ab3277e4b0b44bf08c1d0fa2179c20fb522d11128a93999154b",
+    "stats": "↓15816 ★4.4(201)",
+    "title": "horse.mp3",
+    "used": true
+  },
+  "676730": {
+    "LUFS_I": -22.1,
+    "audio": {
+      "channels": 2,
+      "duration": "44.040000",
+      "sample_rate": "48000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "author": "obbus",
+    "dBTP": -0.1,
+    "desc": "Hammers and mallets on wood beams, planks and timbers",
+    "downloads": 265,
+    "dur": "44.0s",
+    "file": "ancient/source/fs_676730_Wooden-Impacts-aiff.mp3",
+    "key": "fs:676730",
+    "license": "CC0",
+    "page": "https://freesound.org/people/obbus/sounds/676730/",
+    "preview": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "sha256": "349a4c40077bdf33affed5c3052c46312794f18dc24ee45a5bab8849eff6b8e9",
+    "stats": "↓265 ★4.6(8)",
+    "title": "Wooden Impacts.aiff",
+    "url": "https://cdn.freesound.org/previews/676/676730_14730414-hq.mp3",
+    "used": true
+  },
+  "777763": {
+    "author": "TheKingOfGeeks360",
+    "downloads": 153,
+    "file": "horse-coach/source/fs_777763_Horses-Quarter-Horse-Soft-Neigh-Close-Pe.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TheKingOfGeeks360/sounds/777763/",
+    "preview": "https://cdn.freesound.org/previews/777/777763_15895934-hq.mp3",
+    "sha256": "21d833ca43d9633125789a235f8c36af0bdd6ef2b52c2bf09873f13f95cff575",
+    "stats": "↓153 ★3.3(3)",
+    "title": "Horses - Quarter Horse; Soft Neigh, Close Perspective",
+    "used": false
+  },
+  "861234": {
+    "author": "TheKingOfGeeks360",
+    "downloads": 51,
+    "file": "horse-coach/source/fs_861234_Horses-Soft-Nicker.mp3",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TheKingOfGeeks360/sounds/861234/",
+    "preview": "https://cdn.freesound.org/previews/861/861234_15895934-hq.mp3",
+    "sha256": "0974818c2e5046d3995a4da8f1e50229fe174d1aec0a2173ed65db6cb145b0f3",
+    "stats": "↓51 ★-",
+    "title": "Horses - Soft Nicker",
+    "used": true
+  }
+}

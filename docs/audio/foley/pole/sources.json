@@ -1,0 +1,71 @@
+[
+  {
+    "key": "fs:133101",
+    "title": "metal pipe foley.wav",
+    "dur": "3.9s",
+    "author": "Alternicity",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/133/133101_1313650-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/133/133101_1313650-hq.mp3",
+    "downloads": 1687,
+    "stats": "↓1687 ★4.3(16)",
+    "desc": "Some metal object dropping onto concrete in our garden.",
+    "file": "source/fs_133101_metal-pipe-foley-wav.mp3",
+    "page": "https://freesound.org/people/Alternicity/sounds/133101/",
+    "sha256": "abf077c61220db1f738f5fff61243230b31a07730fe8c43163eff89a8e5e9f25",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "3.970612",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  {
+    "key": "fs:188206",
+    "title": "Metal pole, dropping, set down, metal ring.wav",
+    "dur": "34.0s",
+    "author": "SpliceSound",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/188/188206_1480854-hq.mp3",
+    "downloads": 1733,
+    "stats": "↓1733 ★4.4(17)",
+    "desc": "Dropping a heavy metal pole on solid wood floor",
+    "file": "source/fs_188206_Metal-pole-dropping-set-down-metal-ring-.mp3",
+    "page": "https://freesound.org/people/SpliceSound/sounds/188206/",
+    "sha256": "3f0b99f29d0022ef55c40a7b56d0622bf8d15d25a72388e65c609277d74ce792",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "34.056000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  {
+    "key": "fs:244983",
+    "title": "ANI Big Pipe Hit",
+    "dur": "1.0s",
+    "author": "ani_music",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/244/244983_3008343-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/244/244983_3008343-hq.mp3",
+    "downloads": 7129,
+    "stats": "↓7129 ★4.6(61)",
+    "desc": "A heavy slightly detuned metallic ringing thud.",
+    "file": "source/fs_244983_ANI-Big-Pipe-Hit.mp3",
+    "page": "https://freesound.org/people/ani_music/sounds/244983/",
+    "sha256": "ff93844c194107290b677462bcda2c0c7fc972975a3e747a3d6fae75b181e740",
+    "audio": {
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "1.044898",
+      "side_data_list": [
+        {}
+      ]
+    }
+  }
+]

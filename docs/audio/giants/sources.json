@@ -1,0 +1,669 @@
+{
+  "25824": {
+    "title": "tram_hiroshima.wav",
+    "author": "Heigh-hoo",
+    "license": "CC0",
+    "downloads": 2575,
+    "rating": "★4.4(38)",
+    "page": "https://freesound.org/people/Heigh-hoo/sounds/25824/",
+    "preview": "https://cdn.freesound.org/previews/25/25824_21830-hq.mp3",
+    "file": "giants/source/fs_25824_tram_hiroshima-wav.mp3",
+    "sha256": "796a9448100a67eb1a21159799e26775e39409779b8ef46ea577999bfe9ca6be",
+    "usedBy": [
+      "train"
+    ]
+  },
+  "40158": {
+    "title": "crash.wav",
+    "author": "moxobna",
+    "license": "CC0",
+    "downloads": 46811,
+    "rating": "★4.2(599)",
+    "page": "https://freesound.org/people/moxobna/sounds/40158/",
+    "preview": "https://cdn.freesound.org/previews/40/40158_43834-hq.mp3",
+    "file": "giants/source/fs_40158_crash-wav.mp3",
+    "sha256": "bca4ff755425d5201a69b8562020e059251af19426906a56870a64105da2e254",
+    "usedBy": [
+      "airliner"
+    ]
+  },
+  "73678": {
+    "title": "TollBell.wav",
+    "author": "daytripper",
+    "license": "CC0",
+    "downloads": 6667,
+    "rating": "★4.5(81)",
+    "page": "https://freesound.org/people/daytripper/sounds/73678/",
+    "preview": "https://cdn.freesound.org/previews/73/73678_796067-hq.mp3",
+    "file": "giants/source/fs_73678_TollBell-wav.mp3",
+    "sha256": "b543a96bf788ac932f2dbf0a0d5fe47bad6a2ea5d23b5a56d798e8cd19f1a615",
+    "usedBy": [
+      "bell"
+    ]
+  },
+  "88449": {
+    "title": "Baleines.wav",
+    "author": "davidou",
+    "license": "CC0",
+    "downloads": 16900,
+    "rating": "★4.5(156)",
+    "page": "https://freesound.org/people/davidou/sounds/88449/",
+    "preview": "https://cdn.freesound.org/previews/88/88449_1254234-hq.mp3",
+    "file": "giants/source/fs_88449_Baleines-wav.mp3",
+    "sha256": "e90dcf6dcfe644c477899fb48c196ba52b2f97e59b990228b8170ef53364a371",
+    "usedBy": [
+      "whale"
+    ]
+  },
+  "94024": {
+    "title": "BurmaBell.aif",
+    "author": "LozKaye",
+    "license": "CC0",
+    "downloads": 2639,
+    "rating": "★4.4(41)",
+    "page": "https://freesound.org/people/LozKaye/sounds/94024/",
+    "preview": "https://cdn.freesound.org/previews/94/94024_469745-hq.mp3",
+    "file": "giants/source/fs_94024_BurmaBell-aif.mp3",
+    "sha256": "fa752a0d9ede31dca08de2c1060d4c848b5c0f3460b4f8cc6458b7371460bfc7",
+    "usedBy": [
+      "bell"
+    ]
+  },
+  "95000": {
+    "title": "cinderblockmove.wav",
+    "author": "j1987",
+    "license": "CC0",
+    "downloads": 3616,
+    "rating": "★4.9(49)",
+    "page": "https://freesound.org/people/j1987/sounds/95000/",
+    "preview": "https://cdn.freesound.org/previews/95/95000_367313-hq.mp3",
+    "file": "giants/source/fs_95000_cinderblockmove-wav.mp3",
+    "sha256": "2365a30acc9def896dee82c31f515d918791e1dae5ae84a9611104bb0f51d8b1",
+    "usedBy": [
+      "statue",
+      "triceratops"
+    ]
+  },
+  "109360": {
+    "title": "stone falls and breaks low pitch.aiff",
+    "author": "SoundCollectah",
+    "license": "CC0",
+    "downloads": 9273,
+    "rating": "★4.5(76)",
+    "page": "https://freesound.org/people/SoundCollectah/sounds/109360/",
+    "preview": "https://cdn.freesound.org/previews/109/109360_1868848-hq.mp3",
+    "file": "rock/raw/fs_109360_stone-falls-and-breaks-low-pitch-aiff.mp3",
+    "sha256": "e4527bd8cec2045f4d84fad1cb59c34c295ad748d62c538256ccf134799056aa",
+    "usedBy": [
+      "ankylosaur",
+      "statue",
+      "triceratops"
+    ]
+  },
+  "131348": {
+    "title": "Bell at Daitokuji temple,kyoto.wav",
+    "author": "nahmandub",
+    "license": "CC0",
+    "downloads": 11816,
+    "rating": "★4.6(119)",
+    "page": "https://freesound.org/people/nahmandub/sounds/131348/",
+    "preview": "https://cdn.freesound.org/previews/131/131348_1513948-hq.mp3",
+    "file": "giants/source/fs_131348_Bell-at-Daitokuji-temple-kyoto-wav.mp3",
+    "sha256": "c111ac138f867e07ea2a62ce0b75e9bf27ed9cd17fcaa6cfe0803f8252418bf2",
+    "usedBy": [
+      "bell"
+    ]
+  },
+  "133440": {
+    "title": "cloth_ripping.wav",
+    "author": "reg7783",
+    "license": "CC0",
+    "downloads": 7644,
+    "rating": "★4.8(99)",
+    "page": "https://freesound.org/people/reg7783/sounds/133440/",
+    "preview": "https://cdn.freesound.org/previews/133/133440_2394357-hq.mp3",
+    "file": "ships/source/fs_133440_cloth_ripping-wav.mp3",
+    "sha256": "35bede68d8bfd06246dd2d2491d6ebc95454e8e1dcefd91eee719edfa1105b63",
+    "usedBy": [
+      "airship"
+    ]
+  },
+  "140036": {
+    "title": "Depressurization of the brakes of a train.mp3",
+    "author": "Oscar de Ávila",
+    "license": "CC0",
+    "downloads": 1407,
+    "rating": "★4.8(9)",
+    "page": "https://freesound.org/people/Oscar de Ávila/sounds/140036/",
+    "preview": "https://cdn.freesound.org/previews/140/140036_2228523-hq.mp3",
+    "file": "giants/source/fs_140036_Depressurization-of-the-brakes-of-a-trai.mp3",
+    "sha256": "77c694ec996120b607094a3f6a1a89c924dacb75bc32e1f260d16982613932cb",
+    "usedBy": [
+      "airship",
+      "train"
+    ]
+  },
+  "157818": {
+    "title": "grazer_call.wav",
+    "author": "slugzilla",
+    "license": "CC0",
+    "downloads": 1630,
+    "rating": "★4.7(20)",
+    "page": "https://freesound.org/people/slugzilla/sounds/157818/",
+    "preview": "https://cdn.freesound.org/previews/157/157818_1330135-hq.mp3",
+    "file": "dinosaur/source/fs_157818_grazer_call-wav.mp3",
+    "sha256": "caf9b1b52207c470caca11a17866f743180502f5906e5f3f3fe25ef05e55af18",
+    "usedBy": [
+      "triceratops"
+    ]
+  },
+  "161717": {
+    "title": "waterFLOSH.wav",
+    "author": "PPWEISS",
+    "license": "CC0",
+    "downloads": 2012,
+    "rating": "★4.7(31)",
+    "page": "https://freesound.org/people/PPWEISS/sounds/161717/",
+    "preview": "https://cdn.freesound.org/previews/161/161717_720116-hq.mp3",
+    "file": "ships/source/fs_161717_waterFLOSH-wav.mp3",
+    "sha256": "2d650db5c7df18bd78cd4d1662def8fa5f8189e06d923deda0a729063a4b502d",
+    "usedBy": [
+      "mosasaur",
+      "octopus"
+    ]
+  },
+  "162674": {
+    "title": "avl05.wav",
+    "author": "blaukreuz",
+    "license": "CC0",
+    "downloads": 3704,
+    "rating": "★4.7(47)",
+    "page": "https://freesound.org/people/blaukreuz/sounds/162674/",
+    "preview": "https://cdn.freesound.org/previews/162/162674_623488-hq.mp3",
+    "file": "giants/source/fs_162674_avl05-wav.mp3",
+    "sha256": "781dc22b661600b3ec538ad7483eeb146d028e906ae5bcc8193e783ece42cc16",
+    "usedBy": [
+      "ankylosaur",
+      "elephant",
+      "meteor",
+      "rex",
+      "statue",
+      "triceratops"
+    ]
+  },
+  "215162": {
+    "title": "thud.wav",
+    "author": "OtisJames",
+    "license": "CC0",
+    "downloads": 34867,
+    "rating": "★4.4(163)",
+    "page": "https://freesound.org/people/OtisJames/sounds/215162/",
+    "preview": "https://cdn.freesound.org/previews/215/215162_4027196-hq.mp3",
+    "file": "giants/source/fs_215162_thud-wav.mp3",
+    "sha256": "75bdc3c309fd2403a6f3091d79b9a8bb5ed49762a957e7f6704999be8020d31f",
+    "usedBy": [
+      "airliner",
+      "airship",
+      "bell",
+      "elephant",
+      "meteor",
+      "mosasaur",
+      "octopus",
+      "rex",
+      "statue",
+      "triceratops",
+      "whale",
+      "wheel"
+    ]
+  },
+  "233284": {
+    "title": "Dinosaur 5.wav",
+    "author": "JarredGibb",
+    "license": "CC0",
+    "downloads": 2658,
+    "rating": "★4.8(33)",
+    "page": "https://freesound.org/people/JarredGibb/sounds/233284/",
+    "preview": "https://cdn.freesound.org/previews/233/233284_4056007-hq.mp3",
+    "file": "giants/source/fs_233284_Dinosaur-5-wav.mp3",
+    "sha256": "b4f3434bb3994c499d0eed7cbba787fc60915a31d69c17c08fd2a85497db7c91",
+    "usedBy": [
+      "ankylosaur"
+    ]
+  },
+  "257752": {
+    "title": "Wooden Ship Break",
+    "author": "Kodack",
+    "license": "CC0",
+    "downloads": 5386,
+    "rating": "★4.4(38)",
+    "page": "https://freesound.org/people/Kodack/sounds/257752/",
+    "preview": "https://cdn.freesound.org/previews/257/257752_2276808-hq.mp3",
+    "file": "ships/source/fs_257752_Wooden-Ship-Break.mp3",
+    "sha256": "41a8f21db11fd3b189374116f4b076a9a457da27a9cadd6ed1b06ed693acd348",
+    "usedBy": [
+      "dragonboat"
+    ]
+  },
+  "262755": {
+    "title": "Stereo Jet Landing Sample 2.wav",
+    "author": "bigpickle51",
+    "license": "CC0",
+    "downloads": 32336,
+    "rating": "★4.7(180)",
+    "page": "https://freesound.org/people/bigpickle51/sounds/262755/",
+    "preview": "https://cdn.freesound.org/previews/262/262755_1986349-hq.mp3",
+    "file": "giants/source/fs_262755_Stereo-Jet-Landing-Sample-2-wav.mp3",
+    "sha256": "d18d5455c9fd866adf69366e80a639098e76117e117a6108c0b3db1e1a80b643",
+    "usedBy": [
+      "airliner"
+    ]
+  },
+  "320345": {
+    "title": "Dino Hiss Dragon Roar",
+    "author": "999999990",
+    "license": "CC0",
+    "downloads": 11204,
+    "rating": "★4.6(122)",
+    "page": "https://freesound.org/people/999999990/sounds/320345/",
+    "preview": "https://cdn.freesound.org/previews/320/320345_5286377-hq.mp3",
+    "file": "giants/source/fs_320345_Dino-Hiss-Dragon-Roar.mp3",
+    "sha256": "a064c92bd5cca56b6eaa9f10e07bf309bc234b7801873005ee45d36c206efea0",
+    "usedBy": [
+      "mosasaur"
+    ]
+  },
+  "378262": {
+    "title": "rock splash.wav",
+    "author": "13GPanska_Kubinova_Karolina",
+    "license": "CC0",
+    "downloads": 870,
+    "rating": "★4.3(8)",
+    "page": "https://freesound.org/people/13GPanska_Kubinova_Karolina/sounds/378262/",
+    "preview": "https://cdn.freesound.org/previews/378/378262_7019769-hq.mp3",
+    "file": "turbine/source/fs_378262_rock-splash-wav.mp3",
+    "sha256": "d4549799b44104cbc4847127a56421e78531e47b1bfa9df4f81d19bf691e8ee1",
+    "usedBy": [
+      "dragonboat",
+      "mosasaur",
+      "octopus"
+    ]
+  },
+  "387240": {
+    "title": "chain",
+    "author": "nettimato",
+    "license": "CC0",
+    "downloads": 11106,
+    "rating": "★4.6(95)",
+    "page": "https://freesound.org/people/nettimato/sounds/387240/",
+    "preview": "https://cdn.freesound.org/previews/387/387240_1815993-hq.mp3",
+    "file": "giants/source/fs_387240_chain.mp3",
+    "sha256": "74e8b77a267ff5c155d17cf73521a292f1f26554ee3f8c37d838aa41286fe835",
+    "usedBy": [
+      "airship",
+      "bell",
+      "train",
+      "wheel"
+    ]
+  },
+  "397620": {
+    "title": "Wood Creaking.wav",
+    "author": "laft2k",
+    "license": "CC0",
+    "downloads": 4474,
+    "rating": "★4.8(57)",
+    "page": "https://freesound.org/people/laft2k/sounds/397620/",
+    "preview": "https://cdn.freesound.org/previews/397/397620_2063984-hq.mp3",
+    "file": "ships/source/fs_397620_Wood-Creaking-wav.mp3",
+    "sha256": "2f64e0c94cf97b695578ec72010d12f5f1a6d4fafe3fe9f4029f7d2c6f3a516b",
+    "usedBy": [
+      "ankylosaur",
+      "dragonboat"
+    ]
+  },
+  "436792": {
+    "title": "Large Splash",
+    "author": "roboroo",
+    "license": "CC0",
+    "downloads": 3817,
+    "rating": "★4.7(50)",
+    "page": "https://freesound.org/people/roboroo/sounds/436792/",
+    "preview": "https://cdn.freesound.org/previews/436/436792_3206727-hq.mp3",
+    "file": "giants/source/fs_436792_Large-Splash.mp3",
+    "sha256": "4c0903419998f01c1108d34e5277975c81b3d88f0c40ee3916f0ae64cf22fa2d",
+    "usedBy": [
+      "dragonboat",
+      "freighter",
+      "mosasaur",
+      "octopus",
+      "whale"
+    ]
+  },
+  "442773": {
+    "title": "Big Water Splash",
+    "author": "qubodup",
+    "license": "CC0",
+    "downloads": 16442,
+    "rating": "★4.7(199)",
+    "page": "https://freesound.org/people/qubodup/sounds/442773/",
+    "preview": "https://cdn.freesound.org/previews/442/442773_71257-hq.mp3",
+    "file": "giants/source/fs_442773_Big-Water-Splash.mp3",
+    "sha256": "b8227adae409996ceee3481c7057ceda717575fa7569cec5d9d0ee1b94a8fe33",
+    "usedBy": [
+      "dragonboat",
+      "freighter",
+      "mosasaur",
+      "whale"
+    ]
+  },
+  "445778": {
+    "title": "Metal creaking.WAV",
+    "author": "DDT197",
+    "license": "CC0",
+    "downloads": 437,
+    "rating": "★5.0(3)",
+    "page": "https://freesound.org/people/DDT197/sounds/445778/",
+    "preview": "https://cdn.freesound.org/previews/445/445778_8292592-hq.mp3",
+    "file": "ships/source/fs_445778_Metal-creaking-WAV.mp3",
+    "sha256": "837275a7468b2541a69da65e8530e4ece15c31378d8774acd4d20e735da05a59",
+    "usedBy": [
+      "airliner",
+      "airship",
+      "wheel"
+    ]
+  },
+  "457529": {
+    "title": "Opening the sarcophagus",
+    "author": "Breviceps",
+    "license": "CC0",
+    "downloads": 5732,
+    "rating": "★4.6(91)",
+    "page": "https://freesound.org/people/Breviceps/sounds/457529/",
+    "preview": "https://cdn.freesound.org/previews/457/457529_9159316-hq.mp3",
+    "file": "giants/source/fs_457529_Opening-the-sarcophagus.mp3",
+    "sha256": "4f5af3acdfd71c8a7b829f2334aa05aa2a0302fdfec047f963a6f4e715945a3f",
+    "usedBy": [
+      "statue"
+    ]
+  },
+  "457531": {
+    "title": "Dinosaur falls to the ground",
+    "author": "Breviceps",
+    "license": "CC0",
+    "downloads": 6274,
+    "rating": "★4.6(85)",
+    "page": "https://freesound.org/people/Breviceps/sounds/457531/",
+    "preview": "https://cdn.freesound.org/previews/457/457531_9159316-hq.mp3",
+    "file": "giants/source/fs_457531_Dinosaur-falls-to-the-ground.mp3",
+    "sha256": "c358a76e53f50ae549161b6f995be5b7a594df8132875d2fc5550b3afc1912b8",
+    "usedBy": [
+      "airliner",
+      "airship",
+      "ankylosaur",
+      "elephant",
+      "meteor",
+      "mosasaur",
+      "rex",
+      "statue",
+      "triceratops",
+      "whale"
+    ]
+  },
+  "512243": {
+    "title": "Rock Smash",
+    "author": "NeoSpica",
+    "license": "CC0",
+    "downloads": 8659,
+    "rating": "★4.8(130)",
+    "page": "https://freesound.org/people/NeoSpica/sounds/512243/",
+    "preview": "https://cdn.freesound.org/previews/512/512243_7704891-hq.mp3",
+    "file": "rock/raw/fs_512243_Rock-Smash.mp3",
+    "sha256": "1626b73acf51ed2dc86667bca72a7e0a916c0e0baf33768ca8a6bb1509abfe6a",
+    "usedBy": [
+      "ankylosaur",
+      "meteor",
+      "rex",
+      "statue",
+      "triceratops"
+    ]
+  },
+  "527845": {
+    "title": "Elephant Trumpets Growls.flac",
+    "author": "D.jones",
+    "license": "CC0",
+    "downloads": 10097,
+    "rating": "★4.7(147)",
+    "page": "https://freesound.org/people/D.jones/sounds/527845/",
+    "preview": "https://cdn.freesound.org/previews/527/527845_11431915-hq.mp3",
+    "file": "mammoth/source/fs_527845_Elephant-Trumpets-Growls-flac.mp3",
+    "sha256": "c785714009850d14d953eeea12136bceb33577938e3430b4c8848544c02239ae",
+    "usedBy": [
+      "elephant"
+    ]
+  },
+  "529462": {
+    "title": "T-Rex Calls",
+    "author": "CaveboyTup",
+    "license": "CC0",
+    "downloads": 2451,
+    "rating": "★4.5(45)",
+    "page": "https://freesound.org/people/CaveboyTup/sounds/529462/",
+    "preview": "https://cdn.freesound.org/previews/529/529462_4355850-hq.mp3",
+    "file": "dinosaur/source/fs_529462_T-Rex-Calls.mp3",
+    "sha256": "dfbfc662d3e0b97f9333158d762198b721f4f531227905511f1f2fd7302ab07a",
+    "usedBy": [
+      "rex"
+    ]
+  },
+  "529794": {
+    "title": "5 meters dive.wav",
+    "author": "bruno.auzet",
+    "license": "CC0",
+    "downloads": 4851,
+    "rating": "★4.8(76)",
+    "page": "https://freesound.org/people/bruno.auzet/sounds/529794/",
+    "preview": "https://cdn.freesound.org/previews/529/529794_11519060-hq.mp3",
+    "file": "ships/source/fs_529794_5-meters-dive-wav.mp3",
+    "sha256": "5df211fc32764bc738569bd2f8c58c05d1e26db93340e686f35d4062e4632c9c",
+    "usedBy": [
+      "dragonboat",
+      "freighter",
+      "mosasaur",
+      "whale"
+    ]
+  },
+  "539823": {
+    "title": "Bubbles 001.wav",
+    "author": "ristooooo1",
+    "license": "CC0",
+    "downloads": 7857,
+    "rating": "★4.8(108)",
+    "page": "https://freesound.org/people/ristooooo1/sounds/539823/",
+    "preview": "https://cdn.freesound.org/previews/539/539823_6205597-hq.mp3",
+    "file": "giants/source/fs_539823_Bubbles-001-wav.mp3",
+    "sha256": "c83007f52922d9cd8d7c07fb1c95f62bb5cdede07190634f431c0ec306387030",
+    "usedBy": [
+      "octopus"
+    ]
+  },
+  "543627": {
+    "title": "Deep Metal Hull Scrape.mp3",
+    "author": "belanhud",
+    "license": "CC0",
+    "downloads": 631,
+    "rating": "★5.0(14)",
+    "page": "https://freesound.org/people/belanhud/sounds/543627/",
+    "preview": "https://cdn.freesound.org/previews/543/543627_11979494-hq.mp3",
+    "file": "ships/source/fs_543627_Deep-Metal-Hull-Scrape-mp3.mp3",
+    "sha256": "35680dfead01422aa0f6bfa88c3f1b39d1cb2a3cdbb5dee6bb59d3bfdb0f10c7",
+    "usedBy": [
+      "freighter"
+    ]
+  },
+  "560510": {
+    "title": "Explosion_Debris_Short_Stereo.wav",
+    "author": "Nox_Sound",
+    "license": "CC0",
+    "downloads": 5524,
+    "rating": "★4.8(164)",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/560510/",
+    "preview": "https://cdn.freesound.org/previews/560/560510_9250976-hq.mp3",
+    "file": "pressure/source/fs_560510_Explosion_Debris_Short_Stereo-wav.mp3",
+    "sha256": "1dc08bbb882a0e2d1539d3cab76455eba444efc4016c9fd9607e1af256bbc909",
+    "usedBy": [
+      "meteor"
+    ]
+  },
+  "562198": {
+    "title": "snd_metal_smash.wav",
+    "author": "gristi",
+    "license": "CC0",
+    "downloads": 2218,
+    "rating": "★4.9(32)",
+    "page": "https://freesound.org/people/gristi/sounds/562198/",
+    "preview": "https://cdn.freesound.org/previews/562/562198_12618935-hq.mp3",
+    "file": "turbine/source/fs_562198_snd_metal_smash-wav.mp3",
+    "sha256": "db93667da02cd09e0ac569ffbc8a4e6521193ff657ad10985a90897ff5422dac",
+    "usedBy": [
+      "airliner"
+    ]
+  },
+  "569694": {
+    "title": "Wood Break Planks Multiple 9",
+    "author": "Sheyvan",
+    "license": "CC0",
+    "downloads": 89,
+    "rating": "★-",
+    "page": "https://freesound.org/people/Sheyvan/sounds/569694/",
+    "preview": "https://cdn.freesound.org/previews/569/569694_3248005-hq.mp3",
+    "file": "ships/source/fs_569694_Wood-Break-Planks-Multiple-9.mp3",
+    "sha256": "6b2c942e7370f078bc154da541d40b3427e659d22feecca5383bdf662bf26932",
+    "usedBy": [
+      "dragonboat"
+    ]
+  },
+  "587443": {
+    "title": "Scrap metal dropping / crashing",
+    "author": "SamsterBirdies",
+    "license": "CC0",
+    "downloads": 7792,
+    "rating": "★4.7(141)",
+    "page": "https://freesound.org/people/SamsterBirdies/sounds/587443/",
+    "preview": "https://cdn.freesound.org/previews/587/587443_5487341-hq.mp3",
+    "file": "turbine/source/fs_587443_Scrap-metal-dropping-crashing.mp3",
+    "sha256": "81f7685390fe1e17d1a9f59fbc6420fc40c27b2f2516c1ed2576990a649c9d19",
+    "usedBy": [
+      "airliner",
+      "freighter",
+      "train",
+      "wheel"
+    ]
+  },
+  "589866": {
+    "title": "Wooden Planks Dropping on Concrete, Breaking Wood",
+    "author": "TheLittleCrow",
+    "license": "CC0",
+    "downloads": 956,
+    "rating": "★4.9(25)",
+    "page": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+    "preview": "https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3",
+    "file": "ships/source/fs_589866_Wooden-Planks-Dropping-on-Concrete-Break.mp3",
+    "sha256": "deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e",
+    "usedBy": [
+      "dragonboat"
+    ]
+  },
+  "614063": {
+    "title": "Heavy Metal Impact 2",
+    "author": "magnuswaker",
+    "license": "CC0",
+    "downloads": 904,
+    "rating": "★4.6(17)",
+    "page": "https://freesound.org/people/magnuswaker/sounds/614063/",
+    "preview": "https://cdn.freesound.org/previews/614/614063_11537497-hq.mp3",
+    "file": "turbine/source/fs_614063_Heavy-Metal-Impact-2.mp3",
+    "sha256": "79efb6e40bc5d64959a3619b6d1dd2295178777f652050b70b7ff023b4aa6df0",
+    "usedBy": [
+      "airliner",
+      "bell",
+      "freighter",
+      "train",
+      "wheel"
+    ]
+  },
+  "616858": {
+    "title": "Wood, banging, breaking (2012).wav",
+    "author": "TRP",
+    "license": "CC0",
+    "downloads": 832,
+    "rating": "★4.8(15)",
+    "page": "https://freesound.org/people/TRP/sounds/616858/",
+    "preview": "https://cdn.freesound.org/previews/616/616858_97550-hq.mp3",
+    "file": "ships/source/fs_616858_Wood-banging-breaking-2012-wav.mp3",
+    "sha256": "81f08bdc8b519cd5e76b681b304167b58adcb3f76c6cdb10683ed1eda2ad83eb",
+    "usedBy": [
+      "ankylosaur",
+      "dragonboat"
+    ]
+  },
+  "680841": {
+    "title": "Metal pipe drop",
+    "author": "gamer500",
+    "license": "CC0",
+    "downloads": 607,
+    "rating": "★4.7(11)",
+    "page": "https://freesound.org/people/gamer500/sounds/680841/",
+    "preview": "https://cdn.freesound.org/previews/680/680841_14220036-hq.mp3",
+    "file": "turbine/source/fs_680841_Metal-pipe-drop.mp3",
+    "sha256": "e199502200ebdbfb63e5647960dcf6465a56640226b8ac31a5438e1b32e11333",
+    "usedBy": [
+      "wheel"
+    ]
+  },
+  "730959": {
+    "title": "Heavy Whoosh",
+    "author": "SoundBiterSFX",
+    "license": "CC0",
+    "downloads": 1324,
+    "rating": "★4.8(26)",
+    "page": "https://freesound.org/people/SoundBiterSFX/sounds/730959/",
+    "preview": "https://cdn.freesound.org/previews/730/730959_15857333-hq.mp3",
+    "file": "turbine/source/fs_730959_Heavy-Whoosh.mp3",
+    "sha256": "4fcd399e968a623ad49ca0e0ad4a09401aef3363c71e97e76f3281effe41ca33",
+    "usedBy": [
+      "airliner",
+      "airship",
+      "ankylosaur",
+      "bell",
+      "dragonboat",
+      "elephant",
+      "freighter",
+      "meteor",
+      "mosasaur",
+      "octopus",
+      "rex",
+      "statue",
+      "train",
+      "triceratops",
+      "whale",
+      "wheel"
+    ]
+  },
+  "859154": {
+    "title": "Loud Bang Crashing Metal Chunk Dropped in Metal Dumpster",
+    "author": "qubodup",
+    "license": "CC0",
+    "downloads": 582,
+    "rating": "★4.5(13)",
+    "page": "https://freesound.org/people/qubodup/sounds/859154/",
+    "preview": "https://cdn.freesound.org/previews/859/859154_71257-hq.mp3",
+    "file": "ships/source/fs_859154_Loud-Bang-Crashing-Metal-Chunk-Dropped-i.mp3",
+    "sha256": "b5bb51ef4c2a590082f111cfdc86b4454aff7aaa3fd842d243762b0d4b3c1a7e",
+    "usedBy": [
+      "airship",
+      "bell",
+      "freighter",
+      "train",
+      "wheel"
+    ]
+  }
+}

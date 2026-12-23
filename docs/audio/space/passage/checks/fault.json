@@ -1,0 +1,47 @@
+{
+  "name": "fault",
+  "sources": {
+    "342546": {
+      "file": "docs/audio/glacier/source/fs_342546_Ice-cracking.mp3",
+      "sha256": "b0fc5db758c884ed597de16c9c9093d3d91741dc02891f0f02ec0485861e8546",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "7.680000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "268055": {
+      "file": "docs/audio/rock/raw/fs_268055_two-large-cobblestone-blocks.mp3",
+      "sha256": "082112bfd653f639461ad528fe9cc270922c1257e090ca340e7a9edd4651dcb8",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "18.181224",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "567249": {
+      "file": "docs/audio/rock/raw/fs_567249_Bricks-Stones-Rocks-Gravel-Falling.mp3",
+      "sha256": "6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "4.231837",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -24.7,
+    -9.9
+  ],
+  "gain": 1.5,
+  "lufs": -23.2,
+  "dBTP": -8.4,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "0.860000",
+  "pcm": "1672689fb26351d816e722501958a2ec6e8e83121378c0d1685c0baa29c6ba2c",
+  "recipe": "c53caa7321d7cfe562956012f86005df7c6bdb8307a4dfd8341d1cbba997e9a7"
+}

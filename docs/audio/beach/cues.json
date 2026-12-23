@@ -1,0 +1,206 @@
+[
+  {
+    "label": "A",
+    "id": 564893,
+    "title": "Footsteps_Mountain_Boots_Wet_Sand_Sequence_Mono.wav",
+    "author": "Nox_Sound",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/564893/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/564/564893_9250976-hq.mp3",
+    "reportedDownloads": "3.1K",
+    "startSeconds": [
+      28.048,
+      28.416,
+      28.814,
+      29.183,
+      29.62,
+      29.982,
+      30.392,
+      30.77
+    ],
+    "durationSeconds": 0.215,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0,
+        -1
+      ],
+      "file": "preview/A.wav",
+      "gainDb": 6.3,
+      "lufs": -29.1,
+      "truePeakDbtp": -7.6,
+      "highPassHz": null
+    }
+  },
+  {
+    "label": "B",
+    "id": 852210,
+    "title": "Running then walking on sand",
+    "author": "thesynesthiser",
+    "page": "https://freesound.org/people/thesynesthiser/sounds/852210/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/852/852210_18770282-hq.mp3",
+    "reportedDownloads": "54",
+    "startSeconds": [
+      5.025,
+      5.356,
+      5.666,
+      5.983,
+      6.31,
+      6.637,
+      6.967,
+      7.285
+    ],
+    "durationSeconds": 0.185,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        0,
+        -1.5,
+        0.5,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "file": "preview/B.wav",
+      "gainDb": 7.1,
+      "lufs": -29.1,
+      "truePeakDbtp": -2.0,
+      "highPassHz": 65
+    }
+  },
+  {
+    "label": "C",
+    "id": 777609,
+    "title": "Footsteps on beach, sand and water",
+    "author": "YannSauvin",
+    "page": "https://freesound.org/people/YannSauvin/sounds/777609/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/777/777609_6921828-hq.mp3",
+    "reportedDownloads": "611",
+    "startSeconds": [
+      96.475,
+      97.289,
+      98.011,
+      99.785,
+      100.252,
+      100.749,
+      101.702,
+      103.099
+    ],
+    "durationSeconds": 0.188,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -1.5,
+        -2
+      ],
+      "file": "preview/C.wav",
+      "gainDb": 4.1,
+      "lufs": -29.1,
+      "truePeakDbtp": -5.4,
+      "highPassHz": null
+    }
+  },
+  {
+    "label": "D",
+    "id": 264474,
+    "title": "Footsteps Dirt 02",
+    "author": "aglinder",
+    "page": "https://freesound.org/people/aglinder/sounds/264474/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "preview": "https://cdn.freesound.org/previews/264/264474_1042839-hq.mp3",
+    "reportedDownloads": "3.6K",
+    "startSeconds": [
+      44.803,
+      45.174,
+      45.534,
+      45.904,
+      46.274,
+      46.662,
+      47.014,
+      47.404
+    ],
+    "durationSeconds": 0.194,
+    "audition": {
+      "cadence": [
+        2.7,
+        4.5,
+        6
+      ],
+      "stepCounts": [
+        6,
+        9,
+        12
+      ],
+      "leadSeconds": 0.12,
+      "fadeInMs": 5,
+      "fadeOutMs": 35,
+      "trimDb": [
+        -2,
+        1,
+        -0.5,
+        1,
+        0,
+        1.5,
+        0,
+        1
+      ],
+      "file": "preview/D.wav",
+      "gainDb": 0.1,
+      "lufs": -29.1,
+      "truePeakDbtp": -5.3,
+      "highPassHz": 65
+    }
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "name": "ring",
+  "sources": {
+    "737896": {
+      "file": "docs/audio/glacier/source/fs_737896_Ice-Lake-fractures.mp3",
+      "sha256": "54e53658a5feb0e4667b9f691d82f9cd7055a21230b4a3ab94a51cf12eceebe5",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": "58.174694",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "625740": {
+      "file": "docs/audio/glacier/source/fs_625740_Foley_Natural_Ice_Breaking_Sequence_Ster.mp3",
+      "sha256": "388b6988c4cc021bbecce195e2c067edf721fd245064c4a895f4c03d54b16ff1",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "43.440000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "621138": {
+      "file": "docs/audio/glacier/source/fs_621138_Ice_Bending_01-flac.mp3",
+      "sha256": "59b56f21fd5ac539bc1b5ec1323ebe8ac0e86ea3f7a1ce31ceff729d1aa4ca5d",
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "0.480000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  "raw": [
+    -22.9,
+    -7.1
+  ],
+  "gain": -3.2,
+  "lufs": -26.1,
+  "dBTP": -10.3,
+  "sample_rate": "48000",
+  "channels": 1,
+  "duration": "2.320000",
+  "pcm": "c22d137550fb1c37f250b73568393efa2efb816c3abf0ec787999ef79d98a245",
+  "recipe": "6d0bf65a5f561df187cfe40851012ed79d8a8568decfcc7349edad2a3e813f02"
+}

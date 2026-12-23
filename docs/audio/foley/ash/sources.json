@@ -1,0 +1,48 @@
+[
+  {
+    "key": "fs:419181",
+    "title": "14-Man fast walking dirt.wav",
+    "dur": "11.0s",
+    "author": "14GPanskaHonc_Petr",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/419/419181_8353567-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/419/419181_8353567-hq.mp3",
+    "downloads": 3333,
+    "stats": "↓3333 ★4.5(42)",
+    "desc": "Man fast walking on dirt in working boots. Multiple steps.",
+    "file": "source/fs_419181_14-Man-fast-walking-dirt-wav.mp3",
+    "page": "https://freesound.org/people/14GPanskaHonc_Petr/sounds/419181/",
+    "sha256": "098793526a97374a06f1f7d793cf448d13606ca357d7e4b1eb65b5064c19eead",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "11.040000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  },
+  {
+    "key": "fs:480668",
+    "title": "R19-19-Slow Footsteps Deep Dirt.wav",
+    "dur": "24.5s",
+    "author": "craigsmith",
+    "license": "CC0",
+    "preview": "https://cdn.freesound.org/previews/480/480668_2524442-hq.mp3",
+    "url": "https://cdn.freesound.org/previews/480/480668_2524442-hq.mp3",
+    "downloads": 299,
+    "stats": "↓299 ★4.4(7)",
+    "desc": "Oddly slow footsteps in deep dirt or sand. Miked very closely. Might work for something fa",
+    "file": "source/fs_480668_R19-19-Slow-Footsteps-Deep-Dirt-wav.mp3",
+    "page": "https://freesound.org/people/craigsmith/sounds/480668/",
+    "sha256": "cfd3aed73d4799e498845514884af89b578dc9ec0dc803c306eef93b5d22c86e",
+    "audio": {
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": "24.576000",
+      "side_data_list": [
+        {}
+      ]
+    }
+  }
+]
